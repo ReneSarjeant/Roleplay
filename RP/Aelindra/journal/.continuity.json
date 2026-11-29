@@ -5,7 +5,8 @@
   "last_published_story": {
     "date": "2026-11-28",
     "title": "The Relic and the Eye of Mugg",
-    "path": "RP/Aelindra/journal/2026-11-28/index.html"
+    "path": "RP/Aelindra/journal/2026-11-28/index.html",
+    "illustration": "RP/Aelindra/journal/2026-11-28/dire-maul.jpg"
   },
   "last_reconciled_session": {
     "live_dates": [
@@ -462,7 +463,7 @@
     "player_account": "Approved narrative and explicit Dire Maul correction. Global chat, character chronology, quest statuses and screenshots not fully independently reconciled."
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "November 28 story published; illustration upload pending verification; primary-source reconciliation partial.",
+  "status": "November 28 story and illustration published in repository; primary-source reconciliation partial.",
   "next_session_review": {
     "date": "2026-11-29",
     "timezone": "America/New_York",

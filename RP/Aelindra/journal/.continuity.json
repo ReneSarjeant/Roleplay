@@ -3,31 +3,31 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-11-27",
-    "title": "The Four Fish and the Fall of the Coldbringer",
-    "path": "RP/Aelindra/journal/2026-11-27/index.html"
+    "date": "2026-11-28",
+    "title": "The Relic and the Eye of Mugg",
+    "path": "RP/Aelindra/journal/2026-11-28/index.html"
   },
   "last_reconciled_session": {
     "live_dates": [
-      "2026-11-27"
+      "2026-11-28"
     ],
-    "story_date": "2026-11-27",
+    "story_date": "2026-11-28",
     "sources": [
-      "User-approved supplied narrative based on prior log and journal review",
-      "Razorfen Downs screenshot WoWScrnShot_112726_152739.jpg"
+      "Approved journal draft and user's Dire Maul clarification",
+      "Five combat logs dated November 28, 14:12:54–16:10:07 Eastern"
     ],
-    "scope": "Approved narrative covers Hinterlands, fishing across two continents, Nethergarde, Razorfen Downs, Stormwind, Dalaran, Riverglades and Goldshire. Complete primary logs and RoadToSixty not independently reconciled during publication."
+    "scope": "Five successful encounters independently confirmed from encounter headers; other quests, dialogue and progression from approved narrative, with full primary-source reconciliation outstanding."
   },
   "last_known_position": {
     "zone": "Elwynn Forest",
     "landmark": "Lion's Pride Inn, Goldshire",
     "observed_at": null,
-    "confidence": "Player explicitly reported end of day in Goldshire; approved narrative places her at the inn."
+    "confidence": "Approved narrative; exact final timestamp not independently verified."
   },
   "last_interaction": {
-    "name": "No exact final interaction verified",
+    "name": "Farley and Dobbins",
     "observed_at": null,
-    "confidence": "Unresolved"
+    "confidence": "Approved narrative; final interaction and exact time not independently verified."
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -361,7 +361,8 @@
     "Check outstanding Powderfuse Port and Twilight’s Shroud quests before marking them complete.",
     "Recheck exact names and turn-ins of other November 24–25 quests, and Uldaman preparations; do not infer completion from narrative.",
     "November 26: recheck exact five quest turn-ins, Mallet of Zul'Farrak and mechanical distress beacon acquisition, and any outstanding Hinterlands quests; narrative alone is not verification.",
-    "November 27: approved story reports four fish delivered to Nat Pagle, Coldbringer turn-ins to Benedictus and Lan'dalock, and Hinterlands tasks; exact quest IDs and completion records require independent reconciliation. Sharpbeak still unresolved."
+    "November 27: approved story reports four fish delivered to Nat Pagle, Coldbringer turn-ins to Benedictus and Lan'dalock, and Hinterlands tasks; exact quest IDs and completion records require independent reconciliation. Sharpbeak still unresolved.",
+    "November 28: recheck Noxious Lair obligation, Hatecrest naga and Shalzaru relic, missing courier chain, yeti hides, Ohk'zi staff, Daryn Lightwind errand, Eye of Mugg, Zalfan Moonshadow and other Krol'dok turn-ins against primary quest records. Do not mark completion solely from approved narrative."
   ],
   "confirmed_progress": [
     "Joined Mid Life Aggro",
@@ -415,7 +416,8 @@
     "November 24: reached level 44, defeated Gul’gash after repeated attempts, fished near Farholde Keep and ended in Goldshire, per published journal.",
     "November 25: reached level 45 in Tanaris; defeated Caliph Scorpidsting and Andre Firebeard; reached Friendly with Powderfuse and Gadgetzan, and turned in twenty pirate hats.",
     "November 25: gained Neutral standing with the Shen’dralar and acquired a Siamese cat, per reviewed journal draft.",
-    "November 27: RFD screenshot confirms completion in 30:56 with zero party deaths; approved narrative reports victory over Amnennar."
+    "November 27: RFD screenshot confirms completion in 30:56 with zero party deaths; approved narrative reports victory over Amnennar.",
+    "November 28 combat logs confirm victories over Slavecrusher Grox, Twilight Commander Zarmok, Nar'gurk, Handler Ashka and Overseer Mugg at Krol'dok Stronghold."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -449,21 +451,23 @@
     "November 25: adventured with Izriel Lightborn, Lizzy Regina, Damer Flinne, Ellarosa Moonsong, Mylianne Telbrenique, Partypower Hc and guildmate Torbjorn Grymbeard; the latter two helped collect pirate hats.",
     "November 25: ended the day with Sylthara at the inn in Gadgetzan, Tanaris.",
     "November 26 approved story: Aelindra names her Siamese companion Sammie and reflects on the Wildhammer affinity for gryphons and her Skyborne heritage; returns to Goldshire for Thanksgiving.",
-    "November 27 approved story: artisan fishing, Friendly with Booty Bay, deathless Razorfen Downs expedition with Deliah Greyholme, Maludos Shadewatcher, Yoggii Bear and Lamia Devlin, level 47 in Riverglades, and return to Goldshire. Sharpbeak remains unresolved."
+    "November 27 approved story: artisan fishing, Friendly with Booty Bay, deathless Razorfen Downs expedition with Deliah Greyholme, Maludos Shadewatcher, Yoggii Bear and Lamia Devlin, level 47 in Riverglades, and return to Goldshire. Sharpbeak remains unresolved.",
+    "November 28: user confirmed Aelindra encountered Dire Maul, ancient Eldre'Thalas, the city of her ancestors. Approved narrative describes her desire to return; no interior exploration claimed.",
+    "November 28 approved story describes travels in Tanaris and Feralas, the naga relic, missing courier, group expedition to Krol'dok Stronghold, level 48, further training for Sylthara, and an evening at Lion's Pride Inn with Farley and Dobbins. Exact quest states and additional encounters await independent reconciliation."
   ],
-  "next_story_handoff": "Start the next session review on 2026-11-28 (America/New_York), using November 27 only as continuity context. Expected starting point: Lion's Pride Inn, Goldshire, level 47, with Sylthara and Sammie, unless today's synced records establish otherwise. Review all new November 28 handwritten ForeverJournal notes, chat, combat logs, RoadToSixty, relevant screenshots and Spoken location lore; do not retell already published November 27 events. Keep Sharpbeak unresolved until verified and reconcile outstanding quest states.",
+  "next_story_handoff": "Begin November 29 (America/New_York) review with new session records. Expected start: Lion's Pride Inn, Goldshire, level 48 per approved narrative, with Sylthara and Sammie. Dire Maul ancestry and a wish to return are established; Sharpbeak remains unresolved. Verify quest states, level, and route from synced records; avoid retelling the published November 28 story.",
   "updated_through": {
-    "story_date": "2026-11-27",
-    "combat_log": "Prior draft reports review; screenshot corroborates dungeon completion; full logs not independently rechecked during publication.",
-    "player_account": "User approved supplied narrative and illustration; reported Goldshire endpoint."
+    "story_date": "2026-11-28",
+    "combat_log": "Five successful encounter headers verified across five November 28 files; 14:12:54–16:10:07 Eastern.",
+    "player_account": "Approved narrative and explicit Dire Maul correction. Global chat, character chronology, quest statuses and screenshots not fully independently reconciled."
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "November 27 story and illustration published. Ready for November 28 session review; prior underlying source reconciliation remains partial.",
+  "status": "November 28 story published; illustration upload pending verification; primary-source reconciliation partial.",
   "next_session_review": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "timezone": "America/New_York",
     "status": "awaiting new session evidence",
-    "prior_published_through": "2026-11-27",
-    "scope": "New November 28 events only; earlier records may be consulted for continuity or unresolved quests. No November 28 gameplay is asserted or marked reconciled."
+    "prior_published_through": "2026-11-28",
+    "scope": "New November 29 events only; earlier records may be consulted for unresolved quests and continuity."
   }
 }

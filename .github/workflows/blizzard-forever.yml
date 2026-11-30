@@ -1,0 +1,100 @@
+name: Blizzard Forever snapshots
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/blizzard-forever.yml'
+  schedule:
+    - cron: '23 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: blizzard-forever-snapshots
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch public Blizzard data
+        env:
+          BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
+          BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, urllib.request, urllib.parse, urllib.error
+          from pathlib import Path
+          from datetime import datetime, timezone
+          from collections import defaultdict
+          client = os.environ['BLIZZARD_CLIENT_ID']
+          secret = os.environ['BLIZZARD_CLIENT_SECRET']
+          if not client or not secret:
+              raise SystemExit('Missing Blizzard repository secrets')
+          auth = base64.b64encode((client + ':' + secret).encode()).decode()
+          req = urllib.request.Request('https://oauth.battle.net/token', data=b'grant_type=client_credentials', headers={'Authorization':'Basic '+auth,'Content-Type':'application/x-www-form-urlencoded'})
+          with urllib.request.urlopen(req, timeout=60) as response:
+              token = json.load(response)['access_token']
+          print('OAuth authentication succeeded')
+          def get(path, ns):
+              url = 'https://us.api.blizzard.com' + path + '?' + urllib.parse.urlencode({'namespace':ns+'-forever-us','locale':'en_US'})
+              req = urllib.request.Request(url, headers={'Authorization':'Bearer '+token})
+              with urllib.request.urlopen(req, timeout=90) as response:
+                  return json.load(response), response.headers.get('Last-Modified')
+          now = datetime.now(timezone.utc).isoformat()
+          out = Path('Forever/API')
+          out.mkdir(parents=True, exist_ok=True)
+          failures = []
+          def save(name, data):
+              (out / name).write_text(json.dumps(data, ensure_ascii=False, separators=(',',':'))+'\n', encoding='utf-8')
+          base = '/profile/wow/character/aelindra-sarjeant'
+          sections = {}
+          try:
+              profile, _ = get(base,'profile')
+              if profile.get('ruleset',{}).get('id') != 3:
+                  raise ValueError('Character ruleset did not match RP-PvE')
+              sections['profile'] = {k:profile[k] for k in ('id','name','surname','level','race','character_class','faction','guild','ruleset','average_item_level','equipped_item_level','last_login_timestamp') if k in profile}
+              for section in ('equipment','statistics','specializations','professions','reputations'):
+                  try:
+                      sections[section], _ = get(base+'/'+section,'profile')
+                  except urllib.error.HTTPError as e:
+                      failures.append(section+': HTTP '+str(e.code))
+              save('aelindra-sarjeant.json',{'source':'Blizzard API','retrieved_at':now,'sections':sections})
+              print('Character profile retrieved')
+          except (urllib.error.HTTPError, ValueError) as e:
+              failures.append('character: '+str(e))
+          try:
+              path = '/data/wow/ruleset/3/auctions/119'
+              house, modified = get(path,'dynamic')
+              commodities, cmodified = get(path+'/commodities','dynamic')
+              if house.get('id',119)!=119 or 'Alliance' not in str(house.get('name','')):
+                  raise ValueError('Unexpected auction house identity')
+              items = defaultdict(lambda: defaultdict(int))
+              for row in house.get('auctions',[]):
+                  qty = row.get('quantity',0)
+                  buyout = row.get('buyout',0)
+                  if qty>0 and buyout>0:
+                      items[row['item']['id']][(buyout+qty-1)//qty] += qty
+              for row in commodities.get('auctions',[]):
+                  qty, price = row.get('quantity',0), row.get('unit_price',0)
+                  if qty>0 and price>0:
+                      items[row['item']['id']][price] += qty
+              if not items:
+                  raise ValueError('Empty auction snapshot')
+              data = {str(item):[[p,q] for p,q in sorted(tiers.items())] for item,tiers in items.items()}
+              save('us-rp-alliance-auctions.json',{'source':'Blizzard API','retrieved_at':now,'last_modified':modified,'commodities_last_modified':cmodified,'region':'US','ruleset_id':3,'house_id':119,'faction':'Alliance','price_unit':'copper per item; noncommodity stack prices rounded up','tier_format':['unit_price','quantity'],'items':data})
+              print('Auction snapshot retrieved:',len(items),'items')
+          except (urllib.error.HTTPError, ValueError) as e:
+              failures.append('auctions: '+str(e))
+          save('status.json',{'source':'Blizzard API','retrieved_at':now,'failures':failures})
+          if failures:
+              print('Partial failures:', '; '.join(failures))
+          PY
+      - name: Commit public snapshots
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add Forever/API/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh Blizzard Forever snapshots"
+          git push

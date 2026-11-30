@@ -16,7 +16,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
       - name: Fetch public Blizzard data
         env:
           BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
@@ -97,4 +100,17 @@ jobs:
           git add Forever/API/
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Refresh Blizzard Forever snapshots"
-          git push
+          for attempt in 1 2 3; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort
+              echo "Concurrent edits conflict with snapshot refresh; stopping without overwriting."
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 3
+          done
+          echo "Unable to push snapshots after three attempts."
+          exit 1

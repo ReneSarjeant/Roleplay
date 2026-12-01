@@ -3,36 +3,36 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-11-29",
-    "title": "The Gong of Zul’Farrak",
-    "path": "RP/Aelindra/journal/2026-11-29/index.html",
-    "illustration": "RP/Aelindra/journal/2026-11-29/gahzrilla.jpg"
+    "date": "2026-11-30",
+    "title": "The Stones Beneath the Sky",
+    "path": "RP/Aelindra/journal/2026-11-30/index.html"
   },
   "last_reconciled_session": {
     "live_dates": [
-      "2026-11-29"
+      "2026-11-30"
     ],
-    "story_date": "2026-11-29",
+    "story_date": "2026-11-30",
     "sources": [
       "ForeverJournal handwritten notes and event records",
-      "November 29 combat log",
-      "WoWChatLog and BetterForeverChat",
-      "Road to Sixty and Social Diary partial reconciliation",
+      "Road to Sixty",
+      "Social Diary",
+      "BetterForeverChat saved chat",
+      "ForeverDungeonJournal",
       "Spoken location lore",
-      "Screenshot WoWScrnShot_112926_144122.jpg"
+      "Screenshot WoWScrnShot_113026_151859.jpg"
     ],
-    "scope": "Approved narrative; compressed route data and Social Diary sightings not fully reconciled; exact combat log boundaries not established."
+    "scope": "Standalone chat and combat logs could not be read directly."
   },
   "last_known_position": {
     "zone": "Elwynn Forest",
-    "landmark": "Lion’s Pride Inn, Goldshire",
-    "observed_at": null,
-    "confidence": "Handwritten journal and approved narrative; final timestamp unverified."
+    "landmark": null,
+    "observed_at": "2026-11-30T16:40:55-05:00",
+    "confidence": "Road to Sixty logout and saved chat zone departure. Exact landmark unverified."
   },
   "last_interaction": {
     "name": null,
     "observed_at": null,
-    "confidence": "Final interaction not established."
+    "confidence": "Last observed local speech was Majisto Dragonmaster’s campfire invitation at 16:40 Eastern. Direct interaction unverified."
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -329,7 +329,33 @@
     "Something's in the Water",
     "Upstream Contamination",
     "Pirate Hats Ahoy!",
-    "Gahz’rilla"
+    "Gahz’rilla",
+    "Forging the Shaft",
+    "Our Man in Theramore",
+    "Watch Yer Back",
+    "The Return of the King?",
+    "Strange Pylons",
+    "Fragments of the Pylons",
+    "Powering the Pylons",
+    "A Brief History Lesson",
+    "Meeting the Magister",
+    "Phantasmal Problems",
+    "Spectral Iron Ore",
+    "A Heart of Crystal",
+    "Forlorn Gardens",
+    "Partially Digested Collar",
+    "Word of the Woods",
+    "What They've Done to My Peonies",
+    "Mana Mania",
+    "Tempered Expectations",
+    "A Call to Arms: The Plaguelands!",
+    "Argent Dawn Commission",
+    "Clear the Way",
+    "Legends of Maraudon",
+    "The Scepter of Celebras",
+    "Twisted Evils",
+    "Corruption of Earth and Seed",
+    "The Pariah's Instructions"
   ],
   "confirmed_accepted_not_completed": [
     "Oh Brother...",
@@ -354,7 +380,8 @@
     "In Need of Relief",
     "WANTED: Old Rot-Chum",
     "A Taste of the Sea",
-    "Song of the Strider"
+    "Song of the Strider",
+    "Seed of Life"
   ],
   "quest_status_needs_recheck": [
     "Wetlands Excavation Site cleared November 15. Recheck the separate In Search of the Excavation Team quest state.",
@@ -425,7 +452,10 @@
     "November 25: gained Neutral standing with the Shen’dralar and acquired a Siamese cat, per reviewed journal draft.",
     "November 27: RFD screenshot confirms completion in 30:56 with zero party deaths; approved narrative reports victory over Amnennar.",
     "November 28 combat logs confirm victories over Slavecrusher Grox, Twilight Commander Zarmok, Nar'gurk, Handler Ashka and Overseer Mugg at Krol'dok Stronghold.",
-    "November 29: reached level 49; skinning 300; taught Sylthara Claw Rank 7 and Bite Rank 7; defeated Gahz’rilla after summoning it with the Mallet of Zul’Farrak; Friendly with Ratchet and Everlook."
+    "November 29: reached level 49; skinning 300; taught Sylthara Claw Rank 7 and Bite Rank 7; defeated Gahz’rilla after summoning it with the Mallet of Zul’Farrak; Friendly with Ratchet and Everlook.",
+    "Level 50 at 08:06 Eastern in Shen’dralas after returning the Partially Digested Collar.",
+    "Gryphonwing Long Bow recorded in Goldshire before departure. Trained hunter and pet skills in Stormwind.",
+    "Completed Maraudon and obtained the Scepter of Celebras after retrying the ritual."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -462,21 +492,21 @@
     "November 27 approved story: artisan fishing, Friendly with Booty Bay, deathless Razorfen Downs expedition with Deliah Greyholme, Maludos Shadewatcher, Yoggii Bear and Lamia Devlin, level 47 in Riverglades, and return to Goldshire. Sharpbeak remains unresolved.",
     "November 28: user confirmed Aelindra encountered Dire Maul, ancient Eldre'Thalas, the city of her ancestors. Approved narrative describes her desire to return; no interior exploration claimed.",
     "November 28 approved story describes travels in Tanaris and Feralas, the naga relic, missing courier, group expedition to Krol'dok Stronghold, level 48, further training for Sylthara, and an evening at Lion's Pride Inn with Farley and Dobbins. Exact quest states and additional encounters await independent reconciliation.",
-    "November 29: explored Ravenwind in Feralas, worked with the Thorium Brotherhood and adventured with Dizzle Dazzel and Alric Holloway. Zul’Farrak party: Kali Sae, Lloydd Frontera, Maltharion Tallgeese and Thalassarah Tinuvial. Returned to Lion’s Pride Inn with Sylthara and Sammie."
+    "November 29: explored Ravenwind in Feralas, worked with the Thorium Brotherhood and adventured with Dizzle Dazzel and Alric Holloway. Zul’Farrak party: Kali Sae, Lloydd Frontera, Maltharion Tallgeese and Thalassarah Tinuvial. Returned to Lion’s Pride Inn with Sylthara and Sammie.",
+    "Shen’dralas renewed the connection to Eldre’Thalas and the ancestral ruins seen from Feralas. Maraudon company: September Bravura, Arvus Havencroft, Creighton Kerwyn, and Gnat Stormcaller."
   ],
-  "next_story_handoff": "Begin November 30 review from Lion’s Pride Inn, Goldshire, level 49, with Sylthara and Sammie. Mallet used successfully and Gahz’rilla quest completed. Recheck outstanding Searing Gorge and Hinterlands quests; preserve Dire Maul ancestry and unresolved Sharpbeak thread.",
+  "next_story_handoff": "Resume after the November 30 Elwynn Forest logout at level 50 with Sylthara and Sammie. The Scepter of Celebras is acquired. Verify whether the Seed of Life has reached Remulos and keep unresolved prior threads open.",
   "updated_through": {
-    "story_date": "2026-11-29",
-    "combat_log": "Gahz’rilla defeated approximately 14:41 Eastern; exact full coverage not established.",
-    "player_account": "Approved journal, handwritten notes and partial cross-source review."
+    "story_date": "2026-11-30",
+    "combat_log": "Standalone file exists but was unreadable; dungeon journal records the Maraudon boss sequence.",
+    "player_account": "Handwritten notes, saved chat, route, social and dungeon evidence reconciled."
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "November 29 story and illustration committed; some route and quest reconciliation remains outstanding.",
+  "status": "November 30 story published.",
   "next_session_review": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "timezone": "America/New_York",
     "status": "awaiting new session evidence",
-    "prior_published_through": "2026-11-29",
-    "scope": "New November 30 events only; consult prior records for unresolved quests."
+    "prior_published_through": "2026-11-30"
   }
 }

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Lone Wolf — Marksmanship PvP Field Guide — Aelindra Sarjeant</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; min-height: 100%; }
+  body {
+    background: #0c1a28 url('./aelindra-bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    color: #e8f4f8;
+    line-height: 1.65;
+  }
+  .overlay {
+    background: rgba(8, 20, 32, 0.72);
+    min-height: 100vh;
+    padding: 2rem 1rem;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: rgba(12, 28, 42, 0.86);
+    border: 1px solid rgba(120, 190, 220, 0.35);
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.55);
+  }
+  h1 {
+    font-family: 'Palatino', 'Georgia', serif;
+    font-size: 2.4rem;
+    text-align: center;
+    color: #b8e8f8;
+    margin: 0 0 0.3rem 0;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+    letter-spacing: 0.5px;
+  }
+  .subtitle {
+    text-align: center;
+    font-style: italic;
+    color: #a0d0e0;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+  }
+  h2 {
+    color: #7ec8e0;
+    border-bottom: 1px solid rgba(126, 200, 224, 0.4);
+    padding-bottom: 0.4rem;
+    margin-top: 2.2rem;
+    font-size: 1.6rem;
+  }
+  p { margin: 0.9rem 0; }
+  ul, ol { margin: 0.5rem 0 1rem 1.5rem; }
+  li { margin: 0.4rem 0; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    background: rgba(0,0,0,0.25);
+  }
+  th, td {
+    padding: 0.55rem 0.8rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(120, 190, 220, 0.25);
+  }
+  th { color: #7ec8e0; font-weight: normal; }
+  .note {
+    background: rgba(0,0,0,0.25);
+    border-left: 4px solid #7ec8e0;
+    padding: 0.8rem 1rem;
+    margin: 1rem 0;
+  }
+  .footer {
+    text-align: center;
+    margin-top: 3rem;
+    font-size: 0.9rem;
+    color: #90b8c8;
+    font-style: italic;
+  }
+  a { color: #7ec8e0; }
+  strong { color: #b8e8f8; }
+  @media (max-width: 600px) {
+    .container { padding: 1.5rem 1rem; }
+    h1 { font-size: 1.9rem; }
+  }
+  .build-summary { display:flex; flex-wrap:wrap; gap:.75rem; }
+  .build-summary div { flex:1 1 130px; padding:1rem; background:rgba(0,0,0,.25); border:1px solid rgba(120,190,220,.3); border-radius:6px; text-align:center; }
+  .build-summary strong { display:block; font-size:1.7rem; }
+  pre { white-space:pre-wrap; overflow-wrap:anywhere; background:rgba(0,0,0,.3); padding:1rem; border-radius:6px; }
+  .table-wrap { overflow-x:auto; }
+</style>
+</head>
+<body>
+<div class="overlay"><main class="container">
+<nav aria-label="Character guides"><a href="./index.html">← Return to Aelindra Sarjeant</a> · <a href="./hunter-leveling.html">Beast Mastery &amp; Sylthara</a></nav>
+<h1>The Lone Wolf</h1>
+<div class="subtitle">Marksmanship PvP Field Guide · Aelindra Sarjeant · WoW Forever</div>
+<p>This secondary specialization is for battlegrounds and open-world PvP. Aelindra remains a Beast Master with Sylthara for questing and dungeons; when fighting as a Lone Wolf, dismiss Sylthara rather than abandoning her. This is a practical ranged-control build, not a raid damage rotation.</p>
+<div class="build-summary"><div>Beast Mastery<strong>0</strong></div><div>Marksmanship<strong>32</strong></div><div>Survival<strong>19</strong></div></div>
+<p class="note"><strong>Level 52: 0/32/11 (43 points).</strong> At level 60: 0/32/19 (51 points). Assumes the standard one talent point per level from 10; adjust the timing if additional Legacy talent points are unlocked.</p>
+<h2>Talent allocation</h2>
+<h3>Marksmanship — 32 points</h3>
+<div class="table-wrap"><table><thead><tr><th>Talent</th><th>Rank</th><th>Purpose</th></tr></thead><tbody><tr><td>Hawk Eye</td><td>3/3</td><td>Increases ranged reach; important for keeping enemies at distance.</td></tr>
+<tr><td>Lethal Attacks</td><td>5/5</td><td>Adds critical strike chance.</td></tr>
+<tr><td>Improved Concussive Shot</td><td>5/5</td><td>Adds a chance to stun with your slowing shot.</td></tr>
+<tr><td>Careful Aim</td><td>5/5</td><td>Converts intellect into attack power; prerequisite for Mortal Shots.</td></tr>
+<tr><td>Lone Wolf</td><td>1/1</td><td>20% increased damage without an active pet.</td></tr>
+<tr><td>Trueshot Aura</td><td>1/1</td><td>Ranged attack power support; prerequisite for Sniper Shot.</td></tr>
+<tr><td>Mortal Shots</td><td>5/5</td><td>Increases ranged critical strike damage bonus.</td></tr>
+<tr><td>Scatter Shot</td><td>1/1</td><td>Short-range disorient for retreat or control; damage breaks it.</td></tr>
+<tr><td>Ranged Weapon Specialization</td><td>5/5</td><td>Increases ranged weapon damage.</td></tr>
+<tr><td>Sniper Shot</td><td>1/1</td><td>Long-range burst and temporary extra range on subsequent shots.</td></tr></tbody></table></div>
+<h3>Survival — 19 points</h3>
+<div class="table-wrap"><table><thead><tr><th>Talent</th><th>Rank at 60</th><th>Purpose</th></tr></thead><tbody><tr><td>Improved Tracking</td><td>5/5</td><td>Track Humanoids for damage against most enemy players.</td></tr>
+<tr><td>Entrapment</td><td>5/5</td><td>Roots opponents affected by traps.</td></tr>
+<tr><td>Deterrence</td><td>1/1</td><td>Emergency dodge and parry against melee.</td></tr>
+<tr><td>Surefooted</td><td>3/3</td><td>Hit chance and shorter movement impairment.</td></tr>
+<tr><td>Survivalist</td><td>5/5</td><td>Additional health.</td></tr></tbody></table></div>
+<h2>Spend your points at level 52</h2>
+<p>Allocate in the following order to meet the tree gates and prerequisites. The three first-row Marksmanship talents can be taken in any order listed; complete Careful Aim before Mortal Shots and Trueshot Aura before Sniper Shot.</p>
+<ol><li>Hawk Eye 3, Lethal Attacks 5, Improved Concussive Shot 5 (13 total).</li><li>Careful Aim 5, Lone Wolf 1, Trueshot Aura 1, Mortal Shots 5 (25 total).</li><li>Scatter Shot 1, Ranged Weapon Specialization 5, Sniper Shot 1 (32 total).</li><li>Switch to Survival: Improved Tracking 5, Entrapment 5, Deterrence 1 (11 Survival points).</li></ol>
+<table><thead><tr><th>Level</th><th>New points</th><th>Build</th></tr></thead><tbody><tr><td>52</td><td>Starting allocation above</td><td>0/32/11</td></tr><tr><td>53–55</td><td>Surefooted 1–3/3</td><td>0/32/14</td></tr><tr><td>56–60</td><td>Survivalist 1–5/5</td><td>0/32/19</td></tr></tbody></table>
+<h2>Fieldcraft: range, control, burst</h2>
+<ul><li><strong>Prepare:</strong> dismiss the combat pet, select Aspect of the Hawk, activate Trueshot Aura, Track Humanoids where appropriate, and stock ammo. Hunter's Mark is useful when it does not spoil an ambush.</li><li><strong>Opening from cover:</strong> use Sniper Shot when a safe four-second cast is possible, then Aimed Shot and Arcane Shot as range, mana, and line of sight permit. Allow Auto Shot to fire between movements.</li><li><strong>Under pressure:</strong> use Concussive Shot and move; let Aimed or Sniper casts go rather than stand still into a melee charge or interrupt. Wing Clip at close range, then create distance.</li><li><strong>Control:</strong> Scatter Shot can buy room for Freezing Trap or escape. Stop attacking a controlled target and avoid damage-over-time effects when planning a freeze. Frost Trap plus Entrapment is useful for controlling groups or escape routes. Traps share a cooldown; choose one deliberately.</li><li><strong>Mana:</strong> use Viper Sting against mana-dependent enemies when pressure allows; use Aspect of the Viper for recovery and switch back to Hawk before burst. Avoid wasting mana on long casts that opponents can easily interrupt.</li><li><strong>Survival:</strong> Deterrence is a melee defensive, not magic immunity. Use line of sight, teammates and terrain. Do not rely on a modern leap-back Disengage or a retail interrupt.</li></ul>
+<h2>Matchups</h2>
+<table><thead><tr><th>Opponent</th><th>Field plan</th></tr></thead><tbody>
+<tr><td>Rogue</td><td>Flare likely approaches; use Deterrence against melee pressure and Scatter or a trap to regain range.</td></tr>
+<tr><td>Warrior</td><td>Concussive Shot, terrain and frost control; keep a retreat route and expect charge or intercept.</td></tr>
+<tr><td>Mage</td><td>Break line of sight during dangerous casts; respond to Blink before spending control when possible.</td></tr>
+<tr><td>Warlock / Priest</td><td>Avoid prolonged exposure to fear and damage-over-time effects; pressure mana, use cover, and coordinate crowd control.</td></tr>
+<tr><td>Healers</td><td>Concentrate fire with allies; use Viper Sting for attrition or a clean burst window against a vulnerable target.</td></tr>
+<tr><td>Other hunters</td><td>Use cover, spacing and timing. Do not assume the same petless setup or range.</td></tr>
+</tbody></table>
+<h2>Alterac Valley — defensive overwatch</h2>
+<p>Fight from ridgelines and the sides of choke points, not alone at the front. Cover friendly healers, deny approaches with Frost Trap, reveal stealth near flags with Flare, and concentrate burst on exposed enemies. Guard towers and objectives with teammates; retreat before enemies cut off the route. Winning the objective matters more than the scoreboard.</p>
+<h2>Recommended mouse bindings and macros</h2>
+<p>Keep movement and instant controls easy to reach: Concussive Shot and Scatter Shot on accessible buttons, Freezing Trap and Frost Trap on separate buttons, Arcane Shot and Wing Clip close at hand. Leave Sniper Shot and Aimed Shot on comfortable keyboard binds. Keep Claw on a separate bind for Beast Mastery; no pet attacks in this specialization.</p>
+<p><strong>Mouseover Concussive Shot:</strong> test with hostile mouseovers and your ordinary target in the Forever client.</p>
+<pre>#showtooltip Concussive Shot
+/cast [@mouseover,harm,nodead][] Concussive Shot</pre>
+<p><strong>Scatter without continuing auto attacks:</strong> use only when you want to stop damaging the controlled target.</p>
+<pre>#showtooltip Scatter Shot
+/stopattack
+/cast Scatter Shot</pre>
+<p><strong>Emergency melee slow:</strong></p><pre>#showtooltip Wing Clip
+/cast Wing Clip</pre>
+<p>Macros remain one-button, player-triggered actions; test on a safe target before a battleground. Avoid combining damaging shots with control macros.</p>
+<h2>Gear and weapon plan</h2>
+<p>Keep the Gryphonwing Long Bow and its +7 Sniper Scope. Prioritize weapon damage, agility, adequate stamina and hit, and consider intellect because of Careful Aim. Avoid spending on marginal auction upgrades while leveling.</p>
+<div class="table-wrap"><table><thead><tr><th>Weapon</th><th>Damage with +7 scope</th><th>Speed</th><th>Scoped weapon DPS</th></tr></thead><tbody><tr><td>Gryphonwing Long Bow</td><td>60–107</td><td>2.70</td><td>30.93</td></tr><tr><td>Bloodseeker</td><td>92–135</td><td>3.30</td><td>34.39</td></tr></tbody></table></div>
+<p>Bloodseeker is the planned Alterac Valley reward at level 58 under Bryan's current Forever progression information. Verify quest availability in-game, accept the victory quest before queueing, and follow the turn-in chain. Train crossbow skill before relying on it in PvP. The slower weapon improves damage per shot and also raises base sustained weapon DPS; these figures exclude ammo, attack power, critical strikes and talents.</p>
+<h2>References and revision notes</h2>
+<ul><li><a href="https://talentsforever.com/hunter/talents">Talents Forever — Hunter talent ranks and prerequisites</a></li><li><a href="https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps">Wowhead — Forever Marksmanship builds</a></li><li><a href="https://thetirisfalen.com/wow-forever/guides/hunter-mm-bm-pvp/">The Tirisfalen — Hunter PvP mechanics and matchups</a> (early-build research; live behavior may differ)</li><li><a href="https://www.wowhead.com/forever/item=19107/bloodseeker">Wowhead — Bloodseeker</a></li></ul>
+<p class="note">Prepared December 2, 2026 for WoW Forever 1.60.1. Custom allocation; practical recommendations are not a live-tested optimal build. Recheck tooltips and PvP crowd-control behavior after patches.</p>
+<footer class="footer">Aelindra Sarjeant · <a href="./index.html">Character sheet</a> · <a href="./hunter-leveling.html">Beast Mastery guide</a></footer>
+</main></div>
+</body></html>

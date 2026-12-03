@@ -3,36 +3,35 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-01",
-    "title": "The Spirits and the Secret Prison",
-    "path": "RP/Aelindra/journal/2026-12-01/index.html"
+    "date": "2026-12-02",
+    "title": "The Roads That Lead Home",
+    "path": "RP/Aelindra/journal/2026-12-02/index.html"
   },
   "last_reconciled_session": {
     "live_dates": [
-      "2026-12-01"
+      "2026-12-02"
     ],
-    "story_date": "2026-12-01",
+    "story_date": "2026-12-02",
     "sources": [
-      "ForeverJournal account and character notes",
+      "ForeverJournal character and account records",
       "Road to Sixty",
       "Social Diary",
-      "BetterForeverChat",
-      "ForeverDungeonJournal",
-      "Spoken location lore",
-      "Victory screenshot WoWScrnShot_120126_152255.jpg"
+      "December 2 standalone chat",
+      "Spoken zone and subzone lore",
+      "Original victory screenshot"
     ],
-    "scope": "Standalone chat and combat logs retrieved as references but not parsed."
+    "scope": "Main chat parsed; archived secondary chat and standalone combat unavailable."
   },
   "last_known_position": {
     "zone": "Elwynn Forest",
     "landmark": "Lion’s Pride Inn, Goldshire",
-    "observed_at": "2026-12-01T16:04:53-05:00",
-    "confidence": "Handwritten journal note and character dungeon journal hearth location."
+    "observed_at": "2026-12-02T22:16:21.000Z",
+    "confidence": "Handwritten journal and hearthstone route."
   },
   "last_interaction": {
-    "name": "Innkeeper Farley",
-    "observed_at": "2026-12-01T16:04:53-05:00",
-    "confidence": "Handwritten journal confirms check-in and hearthstone reset."
+    "name": "Sammie",
+    "observed_at": "2026-12-02T17:12:27-05:00",
+    "confidence": "Recorded emote sharing reward; later inn presence is verified."
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -392,7 +391,8 @@
     "In Need of Relief",
     "WANTED: Old Rot-Chum",
     "A Taste of the Sea",
-    "Song of the Strider"
+    "Song of the Strider",
+    "The Ancient Egg"
   ],
   "quest_status_needs_recheck": [
     "Wetlands Excavation Site cleared November 15. Recheck the separate In Search of the Excavation Team quest state.",
@@ -409,7 +409,8 @@
     "November 28: recheck Noxious Lair obligation, Hatecrest naga and Shalzaru relic, missing courier chain, yeti hides, Ohk'zi staff, Daryn Lightwind errand, Eye of Mugg, Zalfan Moonshadow and other Krol'dok turn-ins against primary quest records. Do not mark completion solely from approved narrative.",
     "November 29: reconcile exact completion states for Stave of Equinex, Morrow Stone, Shay, Prophecy of Mosh’aru, Nekrum’s medallion and Thorium Brotherhood tasks; do not infer turn-ins. Sharpbeak remains unresolved.",
     "Azshara Highborne spirit quest accepted; completion unverified.",
-    "December 1: dungeon completion summaries report zero deaths but Social Diary records two deaths before first clear; standalone combat log not parsed."
+    "December 1: dungeon completion summaries report zero deaths but Social Diary records two deaths before first clear; standalone combat log not parsed.",
+    "December 2: all but one intended Sunken Temple preparation completed per handwritten note; verify exact turn-ins and Felwood quest states, including Cleansing Felwood, A Sampling of Putrescence and The Corruption of the Jadefire."
   ],
   "confirmed_progress": [
     "Joined Mid Life Aggro",
@@ -472,7 +473,10 @@
     "Reached level 51 at Deadwood Village in Felwood; Timbermaw Hold standing Unfriendly.",
     "Delivered Seed of Life to Keeper Remulos in Moonglade.",
     "Two Alcaz Prison clears: first 37:36, second 25:26; each of five bosses defeated twice. Party was entirely Mid Life Aggro.",
-    "Obtained Seascale Bracers, Sentimental Locket and Katerina's Shanker; turned in Zarla's Journal and reported to Mathias Shaw."
+    "Obtained Seascale Bracers, Sentimental Locket and Katerina's Shanker; turned in Zarla's Journal and reported to Mathias Shaw.",
+    "Reached level 52 at Lakkari Tar Pits, Un’Goro Crater; trained Aimed Shot 5, Arcane Shot 7, Mend Pet 6.",
+    "Paid 50 gold for dual specialization and trained Lone Wolf marksmanship, including Sniper Shot, Scatter Shot, Deterrence and Trueshot Aura.",
+    "Won Alterac Valley at 15:21 Eastern: 2 killing blows, 19 kills, 8 deaths, 12,406 player damage and 298 honor."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -512,20 +516,21 @@
     "November 29: explored Ravenwind in Feralas, worked with the Thorium Brotherhood and adventured with Dizzle Dazzel and Alric Holloway. Zul’Farrak party: Kali Sae, Lloydd Frontera, Maltharion Tallgeese and Thalassarah Tinuvial. Returned to Lion’s Pride Inn with Sylthara and Sammie.",
     "Shen’dralas renewed the connection to Eldre’Thalas and the ancestral ruins seen from Feralas. Maraudon company: September Bravura, Arvus Havencroft, Creighton Kerwyn, and Gnat Stormcaller.",
     "December 1: Aelindra chose full guild company of Timmay Birch, Torbjorn Grymbeard, Gamdorn Grayward and Nor Umberforge; Timmay tanked and Torbjorn healed. Returned to Goldshire and reset hearthstone at Lion's Pride Inn.",
-    "She intends to return to Felwood to earn Timbermaw trust and wonders why the Skyborne escaped the fate of the Highborne spirits in Azshara."
+    "She intends to return to Felwood to earn Timbermaw trust and wonders why the Skyborne escaped the fate of the Highborne spirits in Azshara.",
+    "December 2: Rhapsody Shindigger told his tale after the Kalimdor Kocktail; obtained Atal’ai Tablet Fragment. Ancient Egg attempt at Jintha’Alor unsuccessful after four deaths. Discussed training expenses with Grudas Lachrymore; returned to Sylthara for Felwood and ended at Lion’s Pride Inn."
   ],
-  "next_story_handoff": "Resume after December 1 at Lion's Pride Inn, Goldshire, level 51, Sylthara and Sammie. Seed of Life delivered; Timbermaw Unfriendly; Azshara Highborne spirit quest unresolved. Alcaz Prison and Shaw report completed.",
+  "next_story_handoff": "Resume from Lion’s Pride Inn, Goldshire, level 52, Sylthara and Sammie; investigate Blackfathom Deeps quests, finish Ancient Egg and continue Timbermaw/Felwood work.",
   "updated_through": {
-    "story_date": "2026-12-01",
-    "combat_log": "Standalone logs not parsed; ten boss victories verified via dungeon and social records.",
-    "player_account": "Handwritten notes, saved party chat, social records, route, lore and victory screenshot reconciled."
+    "story_date": "2026-12-02",
+    "combat_log": "Standalone combat log unparsed; Social Diary and original scoreboard confirm Alterac Valley results.",
+    "player_account": "Handwritten note, route, chat, Social Diary, Spoken lore and screenshot reconciled."
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 1 story published.",
+  "status": "December 2 story published.",
   "next_session_review": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "timezone": "America/New_York",
     "status": "awaiting new session evidence",
-    "prior_published_through": "2026-12-01"
+    "prior_published_through": "2026-12-02"
   }
 }

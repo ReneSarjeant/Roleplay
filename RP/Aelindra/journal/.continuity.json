@@ -3,36 +3,35 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-05",
-    "title": "The Mountain of Fire and the Island of Winds",
-    "path": "RP/Aelindra/journal/2026-12-05/index.html"
+    "date": "2026-12-06",
+    "title": "The Snows of an Unfinished War",
+    "path": "RP/Aelindra/journal/2026-12-06/index.html"
   },
   "last_reconciled_session": {
     "live_dates": [
-      "2026-12-05"
+      "2026-12-06"
     ],
-    "story_date": "2026-12-05",
+    "story_date": "2026-12-06",
     "sources": [
       "ForeverJournal account and character",
       "Road to Sixty",
       "Social Diary",
-      "Both chat logs",
-      "ForeverDungeonJournal",
-      "Spoken location and quest lore",
-      "Questie screenshots and Atlas references",
+      "Main chat log",
+      "Screenshots",
+      "Spoken Winterspring lore",
+      "Classic Alterac Valley lore",
       "Player confirmation"
     ],
-    "scope": "Combat log excluded at player request; no December 5 handwritten note confirmed; English gossip data not located. BRD preparation completed per player; no full BRD clear recorded."
+    "scope": "December 6 combat log not available; archived chat ends December 1. Screenshot verifies death at Frostsaber Rock and Alliance victory at Frostwolf Keep; illustration transfer pending."
   },
   "last_known_position": {
     "zone": "Elwynn Forest",
     "landmark": "Lion’s Pride Inn, Goldshire",
-    "confidence": "End-of-day location confirmed by player."
+    "confidence": "Confirmed by handwritten journal."
   },
   "last_interaction": {
-    "name": "Helendis Riverhorn",
-    "observed_at": "2026-12-05T17:13:48-05:00",
-    "confidence": "Last recorded salute in main chat; final inn location confirmed by player."
+    "name": "Not established",
+    "confidence": "Last confirmed personal journal note at Lion’s Pride Inn; no named final interaction verified."
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -530,7 +529,9 @@
     "Tamed Scarshield Worg and taught Sylthara Dash III per player and chat.",
     "Defeated Overmaster Pyron with Craven Johnsons after two deaths; accepted Incendius! and other BRD assignments; no full BRD clear recorded.",
     "Reached First Aid 300 and learned Major Healing Potion with manual provided at cost by Kenney Ken.",
-    "Defeated Araj the Summoner at 16:17 Eastern after initial failed assault."
+    "Defeated Araj the Summoner at 16:17 Eastern after initial failed assault.",
+    "December 6: level 55; tamed Frostsaber Cub after defeat at Frostsaber Rock; Cower VI learned and pet trained at 06:56 Eastern.",
+    "December 6: Alterac Valley afternoon 3 victories and 4 defeats, plus two morning defeats; completed Remember Alterac Valley! repeat turn-ins."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -578,20 +579,21 @@
     "December 5: Thaurissan relic visions recalled elemental dependence of her Skyborne ancestors; prepared for Blackrock Depths.",
     "Returned to Zephras Isle to assist guildmate Keisari Stargrave with Aamelia Windfield near orchard; quest issue remained unresolved, gratitude exchanged.",
     "Andorhal party Timmay Birch, Bic Wii, Darsheeva Doomwhisper and Frellya Twilight; regrouped after failed first assault and defeated Araj.",
-    "Ended at Lion's Pride Inn, Goldshire, per player."
+    "Ended at Lion's Pride Inn, Goldshire, per player.",
+    "December 6: returned to Lion’s Pride Inn after back-and-forth fighting at Alterac Valley; reflected on both factions’ claims, loyalty to Alliance and the possibility of unity."
   ],
-  "next_story_handoff": "Resume at Lion’s Pride Inn, Goldshire, level 55, with Sylthara (Dash III). BRD pre-quests complete per player; dungeon assignments and Shadowforge Key outstanding. Check next session for BRD run.",
+  "next_story_handoff": "Resume at Lion’s Pride Inn, Goldshire, level 55, with Sylthara (Dash III, Cower VI). BRD assignments remain outstanding; no BRD clear confirmed.",
   "updated_through": {
-    "story_date": "2026-12-05",
-    "combat_log": "Excluded at player request.",
-    "player_account": "Player confirms preparations and final location; journal, chat, travel records and screenshots reconciled."
+    "story_date": "2026-12-06",
+    "combat_log": "No December 6 combat log found.",
+    "player_account": "Handwritten journal confirms final location; chat and screenshots confirm battleground results and pet training."
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 5 story published.",
+  "status": "December 6 story published; JPEG illustration transfer pending.",
   "next_session_review": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "timezone": "America/New_York",
     "status": "awaiting new session evidence",
-    "prior_published_through": "2026-12-05"
+    "prior_published_through": "2026-12-06"
   }
 }

@@ -5,7 +5,8 @@
   "last_published_story": {
     "date": "2026-12-06",
     "title": "The Snows of an Unfinished War",
-    "path": "RP/Aelindra/journal/2026-12-06/index.html"
+    "path": "RP/Aelindra/journal/2026-12-06/index.html",
+    "illustration": "RP/Aelindra/journal/2026-12-06/frostwolf-keep-victory.jpg"
   },
   "last_reconciled_session": {
     "live_dates": [
@@ -22,7 +23,7 @@
       "Classic Alterac Valley lore",
       "Player confirmation"
     ],
-    "scope": "December 6 combat log not available; archived chat ends December 1. Screenshot verifies death at Frostsaber Rock and Alliance victory at Frostwolf Keep; illustration transfer pending."
+    "scope": "December 6 combat log not available; archived chat ends December 1. Screenshot verifies death at Frostsaber Rock and Alliance victory at Frostwolf Keep; JPEG illustration uploaded and verified."
   },
   "last_known_position": {
     "zone": "Elwynn Forest",
@@ -589,7 +590,7 @@
     "player_account": "Handwritten journal confirms final location; chat and screenshots confirm battleground results and pet training."
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 6 story published; JPEG illustration transfer pending.",
+  "status": "December 6 story published with verified JPEG illustration.",
   "next_session_review": {
     "date": "2026-12-07",
     "timezone": "America/New_York",

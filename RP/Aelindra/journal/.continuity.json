@@ -3,36 +3,34 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-08",
-    "title": "Beneath the Mountain of Fire",
-    "path": "RP/Aelindra/journal/2026-12-08/index.html",
-    "illustration": "RP/Aelindra/journal/2026-12-08/Aelindra Before the Fallen Magmus.png"
+    "date": "2026-12-09",
+    "title": "From the World Tree to the Throne of Fire",
+    "path": "RP/Aelindra/journal/2026-12-09/index.html",
+    "illustration": "RP/Aelindra/journal/2026-12-09/Torchlit Elf and Striped Saber-Tooth.png"
   },
   "last_reconciled_session": {
     "live_dates": [
-      "2026-12-08"
+      "2026-12-09"
     ],
-    "story_date": "2026-12-08",
+    "story_date": "2026-12-09",
     "sources": [
       "ForeverJournal account and character",
       "Road to Sixty",
       "ForeverDungeonJournal",
       "Spoken lore",
-      "Screenshot",
-      "WoWChatLog.txt",
-      "WoWCombatLog-120826_131440.txt",
-      "Player confirmation"
+      "Player confirmation",
+      "Three player-supplied gameplay screenshots"
     ],
-    "scope": "Combat log 13:14–16:05 ET and chat through 18:18 ET; 19 dungeon encounters, eight player deaths and four Sylthara deaths."
+    "scope": "Quest records through 14:52 ET (19:52 UTC); chat and combat log files identified but contents inaccessible. Player confirms overnight stay."
   },
   "last_known_position": {
-    "zone": "Elwynn Forest",
-    "landmark": "Lion’s Pride Inn, Goldshire",
-    "confidence": "Player confirms end of day."
+    "zone": "Western Plaguelands",
+    "landmark": "Chillwind Camp",
+    "confidence": "Player confirms sleeping bag overnight; screenshots corroborate camp."
   },
   "last_interaction": {
-    "name": "Marshal Maxwell",
-    "confidence": "Named evening interaction confirmed; later turn-ins occurred, final NPC not established."
+    "name": "Fraxinus",
+    "confidence": "Last verified named quest interaction, Bark Bite turn-in at 14:52 ET; later interactions not verified."
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -424,7 +422,18 @@
     "A Taste of Flame (dungeon stage)",
     "The Heart of the Mountain",
     "Ribbly Screwspigot",
-    "Incendius!"
+    "Incendius!",
+    "The Battle of Alterac",
+    "Hero of the Stormpike",
+    "Shroud of the Winter Wilds",
+    "A Cousin Abroad",
+    "Venom Maws",
+    "One Person's Trash",
+    "The Fate of the Kingdom",
+    "The Princess's Surprise",
+    "Rub Some Dirt In It",
+    "Leaves to Ligatures",
+    "Bark Bite"
   ],
   "confirmed_accepted_not_completed": [
     "Oh Brother...",
@@ -449,7 +458,6 @@
     "The Essence of Eranikus",
     "A Little Slime Goes a Long Way",
     "FIFTY! YEP!",
-    "The Fate of the Kingdom",
     "The Love Potion",
     "Blackmaw Magic"
   ],
@@ -473,7 +481,8 @@
     "December 3 supersedes prior unresolved Ancient Egg and Sharpbeak entries: both completed; verify other pending Sunken Temple quest IDs before marking complete.",
     "December 4: Tooth of Morphaz recovered; exact hunter quest turn-in not independently confirmed. Essence of Eranikus accepted, completion unverified. Shadra killed Aelindra, no victory established.",
     "December 5: Marshal Windsor and Kharan Mighthammer appeared ready for turn-in on quest tracker but actual turn-ins not confirmed; Dark Iron Legacy key not yet acquired. Outdoor A Taste of Flame completed, dungeon stage pending.",
-    "December 8 resolves December 5 outstanding Marshal Windsor, Kharan Mighthammer, Dark Iron Legacy and dungeon A Taste of Flame: all completed, per chat."
+    "December 8 resolves December 5 outstanding Marshal Windsor, Kharan Mighthammer, Dark Iron Legacy and dungeon A Taste of Flame: all completed, per chat.",
+    "December 9: Sunderbark objective accepted; completion not established. Ketharas's untainted seeds, owl eggs and spare-part delivery accepted; precise quest titles and completion need recheck. Chat and combat logs unavailable."
   ],
   "confirmed_progress": [
     "Joined Mid Life Aggro",
@@ -552,7 +561,8 @@
     "December 6: level 55; tamed Frostsaber Cub after defeat at Frostsaber Rock; Cower VI learned and pet trained at 06:56 Eastern.",
     "December 6: Alterac Valley afternoon 3 victories and 4 defeats, plus two morning defeats; completed Remember Alterac Valley! repeat turn-ins.",
     "December 7: reached level 56 at the Writhing Haunt; Ironforge Honored; Stormpike Revered; Insignia ranks 1–4, Harpy Hide Quiver and Ice Threaded Arrows acquired. Learned Aspect of the Wild II, Immolation Trap V, Raptor Strike VIII, Viper Sting III, Great Stamina IX and Natural Armor IX; learned Smoked Sagefish and Sagefish Delight recipes.",
-    "December 8: level 57 in Western Plaguelands; learned Surgical Tourniquet and Powerful Poultice. First BRD run: 19 encounters through Emperor Dagran Thaurissan, eight player deaths, four Sylthara deaths, including direct lava deaths for Aelindra and Sylthara. Shadowforge Key and Heart of the Mountain obtained; turned in 12 recorded quests. The Fate of the Kingdom accepted."
+    "December 8: level 57 in Western Plaguelands; learned Surgical Tourniquet and Powerful Poultice. First BRD run: 19 encounters through Emperor Dagran Thaurissan, eight player deaths, four Sylthara deaths, including direct lava deaths for Aelindra and Sylthara. Shadowforge Key and Heart of the Mountain obtained; turned in 12 recorded quests. The Fate of the Kingdom accepted.",
+    "December 9: level 58 in Western Plaguelands; Alterac Valley victory and Hero of the Stormpike completed. Trained Aspect of the Hawk VI, Hunter's Mark IV, Mongoose Bite IV, Serpent Sting VIII and Volley III. Entered Mount Hyjal after Shroud of the Winter Wilds; defeated Emperor Dagran Thaurissan again, spared Moira, reported to Magni; returned to Hyjal and treated Fraxinus."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -603,20 +613,22 @@
     "Ended at Lion's Pride Inn, Goldshire, per player.",
     "December 6: returned to Lion’s Pride Inn after back-and-forth fighting at Alterac Valley; reflected on both factions’ claims, loyalty to Alliance and the possibility of unity.",
     "December 7: eleven recorded Alterac Valley battles, recovered Stormpike Banner, captured mine and delivered ram at Dun Baldar (screenshot verified). Delivered Everlook Report to Pureheart and Studies in Spirit Speaking to Duke Nicholas Zverenhoff; returned to Lion’s Pride Inn, postponing Winterspring.",
-    "December 8 BRD companions Phoenix Silverdragon, Serethis Thornward, Folki Direbrew and Tobias Hallowmere. Party returned for Aelindra after lava death and summoned her; she apologized and expressed gratitude. Moira spared but rescue quest not yet accepted at the time; King Magni subsequently assigned it. Returned to Lion’s Pride Inn."
+    "December 8 BRD companions Phoenix Silverdragon, Serethis Thornward, Folki Direbrew and Tobias Hallowmere. Party returned for Aelindra after lava death and summoned her; she apologized and expressed gratitude. Moira spared but rescue quest not yet accepted at the time; King Magni subsequently assigned it. Returned to Lion’s Pride Inn.",
+    "December 9: tamed Felthara, green red-striped saber cat from Mount Hyjal, per player and screenshots. Sylthara remains dungeon companion, Felthara is currently PvP companion and intended later raid pet; bonding and training ongoing. Hyjal restoration recalls Zephras' elemental troubles. Ended in a sleeping bag at Chillwind Camp."
   ],
-  "next_story_handoff": "Resume in Goldshire at Lion’s Pride Inn, level 57, with Sylthara, Shadowforge Key, and The Fate of the Kingdom pending. Return to BRD to rescue Moira; The Love Potion and Blackmaw Magic also accepted.",
+  "next_story_handoff": "Resume at Chillwind Camp, Western Plaguelands, level 58. Felthara bonding ongoing; Sylthara remains dungeon companion. Princess rescue completed; Hyjal restoration and Sunderbark remain unresolved. Recheck other accepted Hyjal quests and Windsor chain.",
   "updated_through": {
-    "story_date": "2026-12-08",
-    "combat_log": "December 8 16:05 ET",
-    "player_account": "Goldshire ending confirmed"
+    "story_date": "2026-12-09",
+    "quest_records": "December 9 14:52 ET",
+    "combat_log": "December 9 file identified but content inaccessible",
+    "player_account": "Chillwind Camp sleeping bag confirmed"
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 8 story published with verified PNG illustration.",
+  "status": "December 9 story published with screenshot-based PNG illustration.",
   "next_session_review": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "timezone": "America/New_York",
     "status": "awaiting new session evidence",
-    "prior_published_through": "2026-12-08"
+    "prior_published_through": "2026-12-09"
   }
 }

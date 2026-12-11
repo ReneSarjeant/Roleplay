@@ -5,7 +5,8 @@
   "last_published_story": {
     "date": "2026-12-10",
     "title": "From the Ashes, New Roots",
-    "path": "RP/Aelindra/journal/2026-12-10/index.html"
+    "path": "RP/Aelindra/journal/2026-12-10/index.html",
+    "illustration": "RP/Aelindra/journal/2026-12-10/Artisan Engineer at Gadgetzan Anvil.png"
   },
   "last_reconciled_session": {
     "live_dates": [
@@ -668,10 +669,10 @@
     "quest_records": "December 10 17:19 ET",
     "chat": "December 10 17:24 ET (BetterForeverChat)",
     "combat_log": "Primary log unavailable",
-    "screenshot": "AV defeat at 16:34 ET verified"
+    "screenshot": "AV defeat and Artisan Engineer achievement at 15:45 ET verified"
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 10 story published without embedded illustration.",
+  "status": "December 10 story published with screenshot-based Artisan Engineer illustration.",
   "next_session_review": {
     "date": "2026-12-11",
     "timezone": "America/New_York",

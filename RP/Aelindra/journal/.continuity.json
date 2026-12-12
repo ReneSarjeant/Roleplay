@@ -3,32 +3,34 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-10",
-    "title": "From the Ashes, New Roots",
-    "path": "RP/Aelindra/journal/2026-12-10/index.html",
-    "illustration": "RP/Aelindra/journal/2026-12-10/Artisan Engineer at Gadgetzan Anvil.png"
+    "date": "2026-12-11",
+    "title": "The Broken Cannon",
+    "path": "RP/Aelindra/journal/2026-12-11/index.html"
   },
   "last_reconciled_session": {
     "live_dates": [
-      "2026-12-10"
+      "2026-12-11"
     ],
-    "story_date": "2026-12-10",
+    "story_date": "2026-12-11",
     "sources": [
       "ForeverJournal account and character",
       "Road to Sixty",
       "BetterForeverChat",
       "Social Diary",
-      "December 10 battleground screenshot"
+      "gameplay screenshots",
+      "player corrections"
     ],
-    "scope": "Secondary chat through 17:24 ET; primary chat and combat logs inaccessible."
+    "scope": "Addon chat through 16:59 ET. Primary chat and combat logs inaccessible."
   },
   "last_known_position": {
     "zone": "Elwynn Forest",
-    "confidence": "Chat records return from Stormwind at 17:23 ET and logout at 17:24; exact inn unconfirmed."
+    "subzone": "Goldshire",
+    "location": "Lion’s Pride Inn",
+    "confidence": "Player confirmed hearthstone return and logout in Goldshire. Exact time unverified."
   },
   "last_interaction": {
-    "name": "Reyne Couture",
-    "confidence": "Mutual greetings at 17:21–17:22 ET."
+    "name": "Frellya Twilight",
+    "confidence": "Confirmed conversation about fishing and a past group at 12:42–12:45 ET. Later interactions not fully reconciled."
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -475,7 +477,22 @@
     "Heading Up the Mountain",
     "Anywhere But Here",
     "Battle Recall",
-    "Wake Memories"
+    "Wake Memories",
+    "Praise",
+    "Ends Meet",
+    "Soldier's Solace",
+    "Last Wishes",
+    "Balance Through Strength",
+    "Beads for Brerufa",
+    "Of Friend and Fur",
+    "Sweetpaw Jam",
+    "Meet the Elders",
+    "Barkbound Blessings",
+    "Deal Dread to Deadwood",
+    "Past Wing and Claw",
+    "Fetid Corruption",
+    "Highfeather Helper",
+    "Tarnished Treasures"
   ],
   "confirmed_accepted_not_completed": [
     "Oh Brother...",
@@ -503,7 +520,9 @@
     "The Love Potion",
     "Blackmaw Magic",
     "You're Hired!",
-    "Praise"
+    "Kits and Cats",
+    "Sacred Refreshment",
+    "Spear of the Skylord"
   ],
   "quest_status_needs_recheck": [
     "Wetlands Excavation Site cleared November 15. Recheck the separate In Search of the Excavation Team quest state.",
@@ -608,7 +627,8 @@
     "December 7: reached level 56 at the Writhing Haunt; Ironforge Honored; Stormpike Revered; Insignia ranks 1–4, Harpy Hide Quiver and Ice Threaded Arrows acquired. Learned Aspect of the Wild II, Immolation Trap V, Raptor Strike VIII, Viper Sting III, Great Stamina IX and Natural Armor IX; learned Smoked Sagefish and Sagefish Delight recipes.",
     "December 8: level 57 in Western Plaguelands; learned Surgical Tourniquet and Powerful Poultice. First BRD run: 19 encounters through Emperor Dagran Thaurissan, eight player deaths, four Sylthara deaths, including direct lava deaths for Aelindra and Sylthara. Shadowforge Key and Heart of the Mountain obtained; turned in 12 recorded quests. The Fate of the Kingdom accepted.",
     "December 9: level 58 in Western Plaguelands; Alterac Valley victory and Hero of the Stormpike completed. Trained Aspect of the Hawk VI, Hunter's Mark IV, Mongoose Bite IV, Serpent Sting VIII and Volley III. Entered Mount Hyjal after Shroud of the Winter Wilds; defeated Emperor Dagran Thaurissan again, spared Moira, reported to Magni; returned to Hyjal and treated Fraxinus.",
-    "December 10: level 59, Engineering 300 in Gadgetzan; defeated Sunderbark and Awakened Fel Ash Slime; Guardians of Hyjal Neutral; Alterac Valley defeat at 16:34 ET, 14 honorable kills, 3 deaths, 22,757 damage."
+    "December 10: level 59, Engineering 300 in Gadgetzan; defeated Sunderbark and Awakened Fel Ash Slime; Guardians of Hyjal Neutral; Alterac Valley defeat at 16:34 ET, 14 honorable kills, 3 deaths, 22,757 damage.",
+    "December 11: level 60 at Mourning’s Rest at 04:40 ET. Sylthara reached 58 on Hyjal and 59 in Western Plaguelands. Felthara retrained for dungeon work in Stormwind, learned Claw Rank 8 after Aelindra learned it from a Winterspring bear, and remained well short of 60. Explore Mount Hyjal and Highfeather Bangle verified."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -663,20 +683,20 @@
     "December 9: tamed Felthara, green red-striped saber cat from Mount Hyjal, per player and screenshots. Sylthara remains dungeon companion, Felthara is currently PvP companion and intended later raid pet; bonding and training ongoing. Hyjal restoration recalls Zephras' elemental troubles. Ended in a sleeping bag at Chillwind Camp.",
     "December 10: returned Belle's ring to Michelle Belle, heard the Third War veteran's story and recovered the anchor at Lake Everstill; exchanged greetings with Reyne Couture; returned to Elwynn Forest. Sylthara remains dungeon companion; Felthara training plans unchanged."
   ],
-  "next_story_handoff": "Resume in Elwynn Forest, level 59, Engineering 300. Exact resting place unconfirmed. Continue veteran's Praise quest, You're Hired!, and Hyjal restoration.",
+  "next_story_handoff": "Resume at Lion’s Pride Inn, Goldshire. Aelindra is level 60 and working on pre-raid gear. Sylthara is 59. Felthara is training toward dungeon work and still well short of 60. Continue open Hyjal quests, including Spear of the Skylord.",
   "updated_through": {
-    "story_date": "2026-12-10",
-    "quest_records": "December 10 17:19 ET",
-    "chat": "December 10 17:24 ET (BetterForeverChat)",
+    "story_date": "2026-12-11",
+    "quest_records": "16:22 ET",
+    "chat": "16:59 ET (BetterForeverChat)",
     "combat_log": "Primary log unavailable",
-    "screenshot": "AV defeat and Artisan Engineer achievement at 15:45 ET verified"
+    "screenshot": "Felthara at Shrine of Aviana and Explore Mount Hyjal at 15:58 ET"
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
   "status": "December 10 story published with screenshot-based Artisan Engineer illustration.",
   "next_session_review": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "timezone": "America/New_York",
     "status": "awaiting new session evidence",
-    "prior_published_through": "2026-12-10"
+    "prior_published_through": "2026-12-11"
   }
 }

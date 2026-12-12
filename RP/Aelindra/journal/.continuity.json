@@ -24,10 +24,9 @@
     "scope": "Addon chat through 16:59 ET. Primary chat and combat logs inaccessible."
   },
   "last_known_position": {
-    "zone": "Elwynn Forest",
-    "subzone": "Goldshire",
-    "location": "Lion’s Pride Inn",
-    "confidence": "Player confirmed hearthstone return and logout in Goldshire. Exact time unverified."
+    "zone": "Mount Hyjal",
+    "location": "Inn on Mount Hyjal",
+    "confidence": "Player confirmed ending the December 11 session at the inn on Mount Hyjal."
   },
   "last_interaction": {
     "name": "Frellya Twilight",
@@ -684,7 +683,7 @@
     "December 9: tamed Felthara, green red-striped saber cat from Mount Hyjal, per player and screenshots. Sylthara remains dungeon companion, Felthara is currently PvP companion and intended later raid pet; bonding and training ongoing. Hyjal restoration recalls Zephras' elemental troubles. Ended in a sleeping bag at Chillwind Camp.",
     "December 10: returned Belle's ring to Michelle Belle, heard the Third War veteran's story and recovered the anchor at Lake Everstill; exchanged greetings with Reyne Couture; returned to Elwynn Forest. Sylthara remains dungeon companion; Felthara training plans unchanged."
   ],
-  "next_story_handoff": "Resume at Lion’s Pride Inn, Goldshire. Aelindra is level 60 and working on pre-raid gear. Sylthara is 59. Felthara is training toward dungeon work and still well short of 60. Continue open Hyjal quests, including Spear of the Skylord.",
+  "next_story_handoff": "Resume at the inn on Mount Hyjal. Aelindra is level 60 and working on pre-raid gear. Sylthara is 59. Felthara is training toward dungeon work and still well short of 60. Continue open Hyjal quests, including Spear of the Skylord.",
   "updated_through": {
     "story_date": "2026-12-11",
     "quest_records": "16:22 ET",

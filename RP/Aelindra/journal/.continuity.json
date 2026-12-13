@@ -3,34 +3,33 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-11",
-    "title": "The Broken Cannon",
-    "path": "RP/Aelindra/journal/2026-12-11/index.html",
-    "illustration": "RP/Aelindra/journal/2026-12-11/Hooded Huntress at Mourning’s Rest.png"
+    "date": "2026-12-12",
+    "title": "Two Cats, One Hearth",
+    "path": "RP/Aelindra/journal/2026-12-12/index.html",
+    "illustration": "RP/Aelindra/journal/2026-12-12/Quiet Training in Ironforge’s Hall.png"
   },
   "last_reconciled_session": {
     "live_dates": [
-      "2026-12-11"
+      "2026-12-12"
     ],
-    "story_date": "2026-12-11",
+    "story_date": "2026-12-12",
     "sources": [
       "ForeverJournal account and character",
       "Road to Sixty",
       "BetterForeverChat",
-      "Social Diary",
-      "gameplay screenshots",
-      "player corrections"
+      "gameplay screenshot",
+      "player-confirmed ending"
     ],
-    "scope": "Addon chat through 16:59 ET. Primary chat and combat logs inaccessible."
+    "scope": "Addon chat through 17:07 ET. Raw chat could not be opened and no overlapping combat log was found."
   },
   "last_known_position": {
-    "zone": "Mount Hyjal",
-    "location": "Inn on Mount Hyjal",
-    "confidence": "Player confirmed ending the December 11 session at the inn on Mount Hyjal."
+    "zone": "Elwynn Forest",
+    "location": "Lion’s Pride Inn, Goldshire",
+    "confidence": "Player confirmed the Goldshire ending. Addon chat records the return to Elwynn at 17:04 ET and logout at 17:07 ET."
   },
   "last_interaction": {
-    "name": "Frellya Twilight",
-    "confidence": "Confirmed conversation about fishing and a past group at 12:42–12:45 ET. Later interactions not fully reconciled."
+    "name": "Nina Fletcher",
+    "confidence": "Last documented substantive conversation used in the story, 08:53–08:58 ET in Mount Hyjal. Discussed companion animals and Bite VIII. Later incidental interactions are not fully reconciled."
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -492,7 +491,8 @@
     "Past Wing and Claw",
     "Fetid Corruption",
     "Highfeather Helper",
-    "Tarnished Treasures"
+    "Tarnished Treasures",
+    "Windswept Wards"
   ],
   "confirmed_accepted_not_completed": [
     "Oh Brother...",
@@ -522,7 +522,10 @@
     "You're Hired!",
     "Kits and Cats",
     "Sacred Refreshment",
-    "Spear of the Skylord"
+    "Spear of the Skylord",
+    "Craftsman's Writ: Masterwork Target Dummy",
+    "Show Me the Money!",
+    "In Demand - Blackrock Legal Records"
   ],
   "quest_status_needs_recheck": [
     "Wetlands Excavation Site cleared November 15. Recheck the separate In Search of the Excavation Team quest state.",
@@ -628,7 +631,8 @@
     "December 8: level 57 in Western Plaguelands; learned Surgical Tourniquet and Powerful Poultice. First BRD run: 19 encounters through Emperor Dagran Thaurissan, eight player deaths, four Sylthara deaths, including direct lava deaths for Aelindra and Sylthara. Shadowforge Key and Heart of the Mountain obtained; turned in 12 recorded quests. The Fate of the Kingdom accepted.",
     "December 9: level 58 in Western Plaguelands; Alterac Valley victory and Hero of the Stormpike completed. Trained Aspect of the Hawk VI, Hunter's Mark IV, Mongoose Bite IV, Serpent Sting VIII and Volley III. Entered Mount Hyjal after Shroud of the Winter Wilds; defeated Emperor Dagran Thaurissan again, spared Moira, reported to Magni; returned to Hyjal and treated Fraxinus.",
     "December 10: level 59, Engineering 300 in Gadgetzan; defeated Sunderbark and Awakened Fel Ash Slime; Guardians of Hyjal Neutral; Alterac Valley defeat at 16:34 ET, 14 honorable kills, 3 deaths, 22,757 damage.",
-    "December 11: level 60 at Mourning’s Rest at 04:40 ET. Sylthara reached 58 on Hyjal and 59 in Western Plaguelands. Felthara retrained for dungeon work in Stormwind, learned Claw Rank 8 after Aelindra learned it from a Winterspring bear, and remained well short of 60. Explore Mount Hyjal and Highfeather Bangle verified."
+    "December 11: level 60 at Mourning’s Rest at 04:40 ET. Sylthara reached 58 on Hyjal and 59 in Western Plaguelands. Felthara retrained for dungeon work in Stormwind, learned Claw Rank 8 after Aelindra learned it from a Winterspring bear, and remained well short of 60. Explore Mount Hyjal and Highfeather Bangle verified.",
+    "December 12: Felthara reached 60 at 07:16 ET in the Western Plaguelands, with 500 shared fights logged, and learned Great Stamina Rank 10. Aelindra learned Bite in the Cradle of Tranquility on Mount Hyjal. Sylthara learned Bite Rank 8 at 09:00 ET and reached 60 at 11:02 ET in the Western Plaguelands."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -681,22 +685,23 @@
     "December 7: eleven recorded Alterac Valley battles, recovered Stormpike Banner, captured mine and delivered ram at Dun Baldar (screenshot verified). Delivered Everlook Report to Pureheart and Studies in Spirit Speaking to Duke Nicholas Zverenhoff; returned to Lion’s Pride Inn, postponing Winterspring.",
     "December 8 BRD companions Phoenix Silverdragon, Serethis Thornward, Folki Direbrew and Tobias Hallowmere. Party returned for Aelindra after lava death and summoned her; she apologized and expressed gratitude. Moira spared but rescue quest not yet accepted at the time; King Magni subsequently assigned it. Returned to Lion’s Pride Inn.",
     "December 9: tamed Felthara, green red-striped saber cat from Mount Hyjal, per player and screenshots. Sylthara remains dungeon companion, Felthara is currently PvP companion and intended later raid pet; bonding and training ongoing. Hyjal restoration recalls Zephras' elemental troubles. Ended in a sleeping bag at Chillwind Camp.",
-    "December 10: returned Belle's ring to Michelle Belle, heard the Third War veteran's story and recovered the anchor at Lake Everstill; exchanged greetings with Reyne Couture; returned to Elwynn Forest. Sylthara remains dungeon companion; Felthara training plans unchanged."
+    "December 10: returned Belle's ring to Michelle Belle, heard the Third War veteran's story and recovered the anchor at Lake Everstill; exchanged greetings with Reyne Couture; returned to Elwynn Forest. Sylthara remains dungeon companion; Felthara training plans unchanged.",
+    "December 12: Both cats reached 60. Sylthara remains Aelindra’s longtime companion from Zephras Isle. Aelindra returned to Goldshire at the day’s end."
   ],
-  "next_story_handoff": "Resume at the inn on Mount Hyjal. Aelindra is level 60 and working on pre-raid gear. Sylthara is 59. Felthara is training toward dungeon work and still well short of 60. Continue open Hyjal quests, including Spear of the Skylord.",
+  "next_story_handoff": "Resume from Goldshire. Aelindra, Felthara, and Sylthara are level 60. Sylthara knows Bite VIII, and Felthara finished her stamina training. Carry forward the open Hyjal quests and the two jobs accepted in Booty Bay.",
   "updated_through": {
-    "story_date": "2026-12-11",
-    "quest_records": "16:22 ET",
-    "chat": "16:59 ET (BetterForeverChat)",
-    "combat_log": "Primary log unavailable",
-    "screenshot": "Felthara at Shrine of Aviana and Explore Mount Hyjal at 15:58 ET"
+    "story_date": "2026-12-12",
+    "quest_records": "December 12 reconciled from journal and addon chat",
+    "chat": "17:07 ET (BetterForeverChat)",
+    "combat_log": "No overlapping log found",
+    "screenshot": "08:21:54 ET, Sylthara and Belia Thundergranite in Ironforge’s Hall of Arms"
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 10 story published with screenshot-based Artisan Engineer illustration.",
+  "status": "December 12 story published with screenshot-based Ironforge illustration.",
   "next_session_review": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "timezone": "America/New_York",
     "status": "awaiting new session evidence",
-    "prior_published_through": "2026-12-11"
+    "prior_published_through": "2026-12-12"
   }
 }

@@ -3,33 +3,35 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-12",
-    "title": "Two Cats, One Hearth",
-    "path": "RP/Aelindra/journal/2026-12-12/index.html",
-    "illustration": "RP/Aelindra/journal/2026-12-12/Quiet Training in Ironforge’s Hall.png"
+    "date": "2026-12-13",
+    "title": "The Fields That Fed Lordaeron",
+    "path": "RP/Aelindra/journal/2026-12-13/index.html",
+    "illustration": "RP/Aelindra/journal/2026-12-13/Chillwind Camp at Dusk.png"
   },
   "last_reconciled_session": {
     "live_dates": [
-      "2026-12-12"
+      "2026-12-13"
     ],
-    "story_date": "2026-12-12",
+    "story_date": "2026-12-13",
     "sources": [
       "ForeverJournal account and character",
       "Road to Sixty",
       "BetterForeverChat",
+      "ForeverDungeonJournal",
+      "Spoken location lore",
       "gameplay screenshot",
       "player-confirmed ending"
     ],
-    "scope": "Addon chat through 17:07 ET. Raw chat could not be opened and no overlapping combat log was found."
+    "scope": "Road to Sixty covers 04:29–16:57 ET. Raw chat contents unavailable. No overlapping combat log found."
   },
   "last_known_position": {
     "zone": "Elwynn Forest",
     "location": "Lion’s Pride Inn, Goldshire",
-    "confidence": "Player confirmed the Goldshire ending. Addon chat records the return to Elwynn at 17:04 ET and logout at 17:07 ET."
+    "confidence": "Handwritten journal and player confirm the inn. Road to Sixty records return to Elwynn at 16:55 ET and logout at 16:57 ET."
   },
   "last_interaction": {
-    "name": "Nina Fletcher",
-    "confidence": "Last documented substantive conversation used in the story, 08:53–08:58 ET in Mount Hyjal. Discussed companion animals and Bite VIII. Later incidental interactions are not fully reconciled."
+    "name": "Commander Ashlam Valorfist",
+    "confidence": "Chillwind Camp screenshot and addon chat confirm Mission Accomplished! at 16:44 ET, the last substantive interaction used in the story."
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -492,7 +494,25 @@
     "Fetid Corruption",
     "Highfeather Helper",
     "Tarnished Treasures",
-    "Windswept Wards"
+    "Windswept Wards",
+    "The Scourge Cauldrons",
+    "Target: Felstone Field",
+    "Return to Chillwind Camp",
+    "Better Late Than Never",
+    "All Along the Watchtowers",
+    "Scholomance",
+    "Skeletal Fragments",
+    "Alas, Andorhal",
+    "Good Natured Emma",
+    "Mold Rhymes With...",
+    "Fire Plume Forged",
+    "Target: Dalson's Tears",
+    "Target: Writhing Haunt",
+    "Araj's Scarab",
+    "The Key to Scholomance",
+    "Minion's Scourgestones",
+    "Target: Gahrron's Withering",
+    "Mission Accomplished!"
   ],
   "confirmed_accepted_not_completed": [
     "Oh Brother...",
@@ -525,7 +545,9 @@
     "Spear of the Skylord",
     "Craftsman's Writ: Masterwork Target Dummy",
     "Show Me the Money!",
-    "In Demand - Blackrock Legal Records"
+    "In Demand - Blackrock Legal Records",
+    "Barov Family Fortune",
+    "A Plague Upon Thee"
   ],
   "quest_status_needs_recheck": [
     "Wetlands Excavation Site cleared November 15. Recheck the separate In Search of the Excavation Team quest state.",
@@ -632,7 +654,8 @@
     "December 9: level 58 in Western Plaguelands; Alterac Valley victory and Hero of the Stormpike completed. Trained Aspect of the Hawk VI, Hunter's Mark IV, Mongoose Bite IV, Serpent Sting VIII and Volley III. Entered Mount Hyjal after Shroud of the Winter Wilds; defeated Emperor Dagran Thaurissan again, spared Moira, reported to Magni; returned to Hyjal and treated Fraxinus.",
     "December 10: level 59, Engineering 300 in Gadgetzan; defeated Sunderbark and Awakened Fel Ash Slime; Guardians of Hyjal Neutral; Alterac Valley defeat at 16:34 ET, 14 honorable kills, 3 deaths, 22,757 damage.",
     "December 11: level 60 at Mourning’s Rest at 04:40 ET. Sylthara reached 58 on Hyjal and 59 in Western Plaguelands. Felthara retrained for dungeon work in Stormwind, learned Claw Rank 8 after Aelindra learned it from a Winterspring bear, and remained well short of 60. Explore Mount Hyjal and Highfeather Bangle verified.",
-    "December 12: Felthara reached 60 at 07:16 ET in the Western Plaguelands, with 500 shared fights logged, and learned Great Stamina Rank 10. Aelindra learned Bite in the Cradle of Tranquility on Mount Hyjal. Sylthara learned Bite Rank 8 at 09:00 ET and reached 60 at 11:02 ET in the Western Plaguelands."
+    "December 12: Felthara reached 60 at 07:16 ET in the Western Plaguelands, with 500 shared fights logged, and learned Great Stamina Rank 10. Aelindra learned Bite in the Cradle of Tranquility on Mount Hyjal. Sylthara learned Bite Rank 8 at 09:00 ET and reached 60 at 11:02 ET in the Western Plaguelands.",
+    "December 13: Argent Dawn Friendly at 16:44 ET after Mission Accomplished! at Chillwind Camp. Completed the four Scourge cauldron targets and obtained the Scholomance key. Sylthara accompanied Aelindra on the hunt."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -688,20 +711,20 @@
     "December 10: returned Belle's ring to Michelle Belle, heard the Third War veteran's story and recovered the anchor at Lake Everstill; exchanged greetings with Reyne Couture; returned to Elwynn Forest. Sylthara remains dungeon companion; Felthara training plans unchanged.",
     "December 12: Both cats reached 60. Sylthara remains Aelindra’s longtime companion from Zephras Isle. Aelindra returned to Goldshire at the day’s end."
   ],
-  "next_story_handoff": "Resume from Goldshire. Aelindra, Felthara, and Sylthara are level 60. Sylthara knows Bite VIII, and Felthara finished her stamina training. Carry forward the open Hyjal quests and the two jobs accepted in Booty Bay.",
+  "next_story_handoff": "Resume at the Lion’s Pride Inn in Goldshire. Aelindra is Friendly with the Argent Dawn and has the Scholomance key. Barov Family Fortune and A Plague Upon Thee remain open. Carry forward unresolved Hyjal and Booty Bay work.",
   "updated_through": {
-    "story_date": "2026-12-12",
-    "quest_records": "December 12 reconciled from journal and addon chat",
-    "chat": "17:07 ET (BetterForeverChat)",
+    "story_date": "2026-12-13",
+    "quest_records": "December 13 journal and addon chat",
+    "chat": "December 13 BetterForeverChat, with Road to Sixty logout at 16:57 ET",
     "combat_log": "No overlapping log found",
-    "screenshot": "08:21:54 ET, Sylthara and Belia Thundergranite in Ironforge’s Hall of Arms"
+    "screenshot": "16:44:24 ET at Chillwind Camp, Argent Dawn Friendly"
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 12 story published with screenshot-based Ironforge illustration.",
+  "status": "December 13 story published with screenshot-based Chillwind Camp illustration.",
   "next_session_review": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "timezone": "America/New_York",
     "status": "awaiting new session evidence",
-    "prior_published_through": "2026-12-12"
+    "prior_published_through": "2026-12-13"
   }
 }

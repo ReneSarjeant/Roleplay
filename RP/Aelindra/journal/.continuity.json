@@ -3,35 +3,34 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-13",
-    "title": "The Fields That Fed Lordaeron",
-    "path": "RP/Aelindra/journal/2026-12-13/index.html",
-    "illustration": "RP/Aelindra/journal/2026-12-13/Chillwind Camp at Dusk.png"
+    "date": "2026-12-14",
+    "title": "The Snow and the Blank Map",
+    "path": "RP/Aelindra/journal/2026-12-14/index.html",
+    "illustration": "RP/Aelindra/journal/2026-12-14/alterac-valley-between-battles.png"
   },
   "last_reconciled_session": {
     "live_dates": [
-      "2026-12-13"
+      "2026-12-14"
     ],
-    "story_date": "2026-12-13",
+    "story_date": "2026-12-14",
     "sources": [
       "ForeverJournal account and character",
       "Road to Sixty",
       "BetterForeverChat",
-      "ForeverDungeonJournal",
       "Spoken location lore",
-      "gameplay screenshot",
+      "gameplay screenshots",
       "player-confirmed ending"
     ],
-    "scope": "Road to Sixty covers 04:29–16:57 ET. Raw chat contents unavailable. No overlapping combat log found."
+    "scope": "Screenshots confirm one Alliance victory and two Horde victories at Frostwolf Keep. Journal records deaths in Alterac Valley. Addon chat and journal confirm two Shaper’s Terrace quests. Last synced activity is in the Western Plaguelands at 17:18 ET. No overlapping combat log or handwritten entry found."
   },
   "last_known_position": {
     "zone": "Elwynn Forest",
     "location": "Lion’s Pride Inn, Goldshire",
-    "confidence": "Handwritten journal and player confirm the inn. Road to Sixty records return to Elwynn at 16:55 ET and logout at 16:57 ET."
+    "confidence": "Goldshire ending confirmed by player. The last synced position is in the Western Plaguelands."
   },
   "last_interaction": {
-    "name": "Commander Ashlam Valorfist",
-    "confidence": "Chillwind Camp screenshot and addon chat confirm Mission Accomplished! at 16:44 ET, the last substantive interaction used in the story."
+    "name": "Curator Thorius",
+    "confidence": "Quest and addon chat records confirm the Shaper’s Terrace assignments at the Ironforge library around 15:18 ET."
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -547,7 +546,9 @@
     "Show Me the Money!",
     "In Demand - Blackrock Legal Records",
     "Barov Family Fortune",
-    "A Plague Upon Thee"
+    "A Plague Upon Thee",
+    "Mapping the Way Forward",
+    "Panic at the Digsite"
   ],
   "quest_status_needs_recheck": [
     "Wetlands Excavation Site cleared November 15. Recheck the separate In Search of the Excavation Team quest state.",
@@ -711,20 +712,20 @@
     "December 10: returned Belle's ring to Michelle Belle, heard the Third War veteran's story and recovered the anchor at Lake Everstill; exchanged greetings with Reyne Couture; returned to Elwynn Forest. Sylthara remains dungeon companion; Felthara training plans unchanged.",
     "December 12: Both cats reached 60. Sylthara remains Aelindra’s longtime companion from Zephras Isle. Aelindra returned to Goldshire at the day’s end."
   ],
-  "next_story_handoff": "Resume at the Lion’s Pride Inn in Goldshire. Aelindra is Friendly with the Argent Dawn and has the Scholomance key. Barov Family Fortune and A Plague Upon Thee remain open. Carry forward unresolved Hyjal and Booty Bay work.",
+  "next_story_handoff": "Resume in Goldshire and head to Shaper’s Terrace in Un’Goro Crater with the Explorers’ League Cartographer’s Kit. Map the landmarks for Mapping the Way Forward and deal with the Ravasaur Matriarchs, Ironhide Ravasaurs and Venomridge for Panic at the Digsite. Carry forward the prior unresolved quests.",
   "updated_through": {
-    "story_date": "2026-12-13",
-    "quest_records": "December 13 journal and addon chat",
-    "chat": "December 13 BetterForeverChat, with Road to Sixty logout at 16:57 ET",
+    "story_date": "2026-12-14",
+    "quest_records": "December 14 ForeverJournal and BetterForeverChat",
+    "chat": "December 14 BetterForeverChat through 17:18 ET",
     "combat_log": "No overlapping log found",
-    "screenshot": "16:44:24 ET at Chillwind Camp, Argent Dawn Friendly"
+    "screenshot": "12:47:22 ET HUD-hidden staging tunnel frame and Alterac Valley result screenshots"
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 13 story published with screenshot-based Chillwind Camp illustration.",
+  "status": "December 14 story published with a screenshot-based Alterac Valley illustration.",
   "next_session_review": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "timezone": "America/New_York",
     "status": "awaiting new session evidence",
-    "prior_published_through": "2026-12-13"
+    "prior_published_through": "2026-12-14"
   }
 }

@@ -3,37 +3,36 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-15",
-    "title": "Snow, Stone, and a Trident",
-    "path": "RP/Aelindra/journal/2026-12-15/index.html",
-    "illustration": "RP/Aelindra/journal/2026-12-15/nanaya-felthara.png"
+    "date": "2026-12-16",
+    "title": "The Last Coin, the Last Cast",
+    "path": "RP/Aelindra/journal/2026-12-16/index.html",
+    "illustration": "RP/Aelindra/journal/2026-12-16/Rain-soaked hunt beside the fallen direhorn.png"
   },
   "last_reconciled_session": {
     "live_dates": [
-      "2026-12-15"
+      "2026-12-16"
     ],
-    "story_date": "2026-12-15",
+    "story_date": "2026-12-16",
     "sources": [
       "ForeverJournal",
       "Road to Sixty",
-      "raw chat",
-      "BetterForeverChat",
+      "chat",
       "combat log",
       "Dungeon Journal",
       "Spoken lore",
-      "screenshots",
+      "screenshot",
       "player-confirmed ending"
     ],
-    "scope": "Chat records one Alliance victory and three Horde victories. Combat log 14:51–16:24 ET confirms two Blackmaw bosses and all ten Shaper’s Terrace encounters. Dungeon Journal reports a 51:14 Terrace clear with zero deaths. Ironforge turn-ins recorded at 16:57 ET. No dated handwritten entry found."
+    "scope": "Combat log 13:55–15:14 ET records five Sunken Temple encounters and ten Shaper’s Terrace encounters. Earlier farming and Alterac Valley are corroborated by quest, route and chat records. No dated handwritten note found in the saved files."
   },
   "last_known_position": {
     "zone": "Elwynn Forest",
-    "location": "Lion’s Pride Inn, Goldshire",
-    "confidence": "End of session confirmed by player. Last recorded quest turn-in was in Ironforge at 16:57 ET."
+    "location": "Fishing in Goldshire",
+    "confidence": "Player-confirmed end of day"
   },
   "last_interaction": {
-    "name": "Curator Thorius",
-    "confidence": "Last verified named interaction, Ironforge library quest turn-ins at 16:57 ET."
+    "name": "Sylthara",
+    "confidence": "Chat records Aelindra greeting Sylthara at 19:21 ET. Player confirms the Goldshire fishing ending."
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -518,7 +517,11 @@
     "Show Me the Money!",
     "Panic at the Digsite",
     "Mapping the Way Forward",
-    "Digestible Research"
+    "Digestible Research",
+    "Swift as the Wind",
+    "An Epic Ride",
+    "The Essence of Eranikus",
+    "In Demand - Titan Relics"
   ],
   "confirmed_accepted_not_completed": [
     "Oh Brother...",
@@ -540,7 +543,6 @@
     "WANTED: Old Rot-Chum",
     "Dousing the Flames of Protection",
     "Super Sticky",
-    "The Essence of Eranikus",
     "A Little Slime Goes a Long Way",
     "FIFTY! YEP!",
     "The Love Potion",
@@ -552,8 +554,7 @@
     "Craftsman's Writ: Masterwork Target Dummy",
     "In Demand - Blackrock Legal Records",
     "Barov Family Fortune",
-    "A Plague Upon Thee",
-    "In Demand - Titan Relics"
+    "A Plague Upon Thee"
   ],
   "quest_status_needs_recheck": [
     "Wetlands Excavation Site cleared November 15. Recheck the separate In Search of the Excavation Team quest state.",
@@ -573,12 +574,11 @@
     "December 1: dungeon completion summaries report zero deaths but Social Diary records two deaths before first clear; standalone combat log not parsed.",
     "December 2: all but one intended Sunken Temple preparation completed per handwritten note; verify exact turn-ins and Felwood quest states, including Cleansing Felwood, A Sampling of Putrescence and The Corruption of the Jadefire.",
     "December 3 supersedes prior unresolved Ancient Egg and Sharpbeak entries: both completed; verify other pending Sunken Temple quest IDs before marking complete.",
-    "December 4: Tooth of Morphaz recovered; exact hunter quest turn-in not independently confirmed. Essence of Eranikus accepted, completion unverified. Shadra killed Aelindra, no victory established.",
+    "December 4: Tooth of Morphaz recovered; exact hunter quest turn-in not independently confirmed. Essence of Eranikus completed December 16. Shadra killed Aelindra, no victory established.",
     "December 5: Marshal Windsor and Kharan Mighthammer appeared ready for turn-in on quest tracker but actual turn-ins not confirmed; Dark Iron Legacy key not yet acquired. Outdoor A Taste of Flame completed, dungeon stage pending.",
     "December 8 resolves December 5 outstanding Marshal Windsor, Kharan Mighthammer, Dark Iron Legacy and dungeon A Taste of Flame: all completed, per chat.",
     "December 9: Sunderbark objective accepted; completion not established. Ketharas's untainted seeds, owl eggs and spare-part delivery accepted; precise quest titles and completion need recheck. Chat and combat logs unavailable.",
-    "December 10: Sunderbark, seeds, eggs, spare part completed; Praise and You're Hired! accepted, completion unverified. Primary chat and combat logs inaccessible.",
-    "In Demand - Titan Relics: Aelindra looted Mark of Xavius. Party chat confirms Freya’s Sigil for other members. Aelindra’s personal Sigil pickup and weekly turn-in remain unverified. Check Ysera’s Tear progress."
+    "December 10: Sunderbark, seeds, eggs, spare part completed; Praise and You're Hired! accepted, completion unverified. Primary chat and combat logs inaccessible."
   ],
   "confirmed_progress": [
     "Joined Mid Life Aggro",
@@ -663,7 +663,8 @@
     "December 11: level 60 at Mourning’s Rest at 04:40 ET. Sylthara reached 58 on Hyjal and 59 in Western Plaguelands. Felthara retrained for dungeon work in Stormwind, learned Claw Rank 8 after Aelindra learned it from a Winterspring bear, and remained well short of 60. Explore Mount Hyjal and Highfeather Bangle verified.",
     "December 12: Felthara reached 60 at 07:16 ET in the Western Plaguelands, with 500 shared fights logged, and learned Great Stamina Rank 10. Aelindra learned Bite in the Cradle of Tranquility on Mount Hyjal. Sylthara learned Bite Rank 8 at 09:00 ET and reached 60 at 11:02 ET in the Western Plaguelands.",
     "December 13: Argent Dawn Friendly at 16:44 ET after Mission Accomplished! at Chillwind Camp. Completed the four Scourge cauldron targets and obtained the Scholomance key. Sylthara accompanied Aelindra on the hunt.",
-    "Obtained Beastslayer’s Trident from Mapping the Way Forward after clearing Shaper’s Terrace with Felthara."
+    "Obtained Beastslayer’s Trident from Mapping the Way Forward after clearing Shaper’s Terrace with Felthara.",
+    "December 16: Journeyman Riding and Swift Empyrean Galestrider at Fairweather Stables. Reached Exalted with Stormpike Guard at 12:20 ET. Recovered Ysera’s Tear and Freya’s Sigil, then turned in In Demand - Titan Relics for an Undermine Satchel."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -717,22 +718,23 @@
     "December 8 BRD companions Phoenix Silverdragon, Serethis Thornward, Folki Direbrew and Tobias Hallowmere. Party returned for Aelindra after lava death and summoned her; she apologized and expressed gratitude. Moira spared but rescue quest not yet accepted at the time; King Magni subsequently assigned it. Returned to Lion’s Pride Inn.",
     "December 9: tamed Felthara, green red-striped saber cat from Mount Hyjal, per player and screenshots. Sylthara remains dungeon companion, Felthara is currently PvP companion and intended later raid pet; bonding and training ongoing. Hyjal restoration recalls Zephras' elemental troubles. Ended in a sleeping bag at Chillwind Camp.",
     "December 10: returned Belle's ring to Michelle Belle, heard the Third War veteran's story and recovered the anchor at Lake Everstill; exchanged greetings with Reyne Couture; returned to Elwynn Forest. Sylthara remains dungeon companion; Felthara training plans unchanged.",
-    "December 12: Both cats reached 60. Sylthara remains Aelindra’s longtime companion from Zephras Isle. Aelindra returned to Goldshire at the day’s end."
+    "December 12: Both cats reached 60. Sylthara remains Aelindra’s longtime companion from Zephras Isle. Aelindra returned to Goldshire at the day’s end.",
+    "December 16: Sylthara fought beside Aelindra in Sunken Temple and Shaper’s Terrace. The day ended fishing in Goldshire."
   ],
-  "next_story_handoff": "Resume from the Lion’s Pride Inn in Goldshire. Check Aelindra’s weekly relic progress before returning to Pix Xizzix. Carry forward other unresolved quests.",
+  "next_story_handoff": "Resume from Goldshire, where Aelindra ended the day fishing. The Titan Relics commission and The Essence of Eranikus are complete. Carry forward other unresolved quests.",
   "updated_through": {
-    "story_date": "2026-12-15",
-    "quest_records": "December 15 ForeverJournal and chat through 16:57 ET turn-ins",
-    "chat": "December 15 raw and addon chat",
-    "combat_log": "December 15, 14:51–16:24 ET",
-    "screenshot": "16:15:49 ET Nanaya victory frame and 16:18:20 ET Direhorn Matriarch victory frame"
+    "story_date": "2026-12-16",
+    "quest_records": "December 16, including the 15:46 ET Booty Bay turn-in",
+    "chat": "December 16, including the 19:21 ET Sylthara greeting",
+    "combat_log": "December 16, 13:55–15:14 ET",
+    "screenshot": "15:13:43 ET Direhorn Matriarch aftermath"
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 15 story published with the corrected Felthara illustration.",
+  "status": "December 16 story and Sylthara illustration published to GitHub.",
   "next_session_review": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "timezone": "America/New_York",
     "status": "awaiting new session evidence",
-    "prior_published_through": "2026-12-15"
+    "prior_published_through": "2026-12-16"
   }
 }

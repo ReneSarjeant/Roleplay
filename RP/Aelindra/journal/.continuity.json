@@ -5,7 +5,8 @@
   "last_published_story": {
     "date": "2026-12-17",
     "title": "Of Love and Family",
-    "path": "RP/Aelindra/journal/2026-12-17/index.html"
+    "path": "RP/Aelindra/journal/2026-12-17/index.html",
+    "illustration": "RP/Aelindra/journal/2026-12-17/Aelindra’s Elven Hunter Helm.png"
   },
   "last_reconciled_session": {
     "live_dates": [
@@ -741,7 +742,7 @@
     "screenshot": "16:45:23 ET in Elders’ Square"
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 17 story published to GitHub.",
+  "status": "December 17 story and corrected Elders’ Square illustration published to GitHub.",
   "next_session_review": {
     "date": "2026-12-18",
     "timezone": "America/New_York",

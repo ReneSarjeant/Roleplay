@@ -3,36 +3,34 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-16",
-    "title": "The Last Coin, the Last Cast",
-    "path": "RP/Aelindra/journal/2026-12-16/index.html",
-    "illustration": "RP/Aelindra/journal/2026-12-16/Rain-soaked hunt beside the fallen direhorn.png"
+    "date": "2026-12-17",
+    "title": "Of Love and Family",
+    "path": "RP/Aelindra/journal/2026-12-17/index.html"
   },
   "last_reconciled_session": {
     "live_dates": [
-      "2026-12-16"
+      "2026-12-17"
     ],
-    "story_date": "2026-12-16",
+    "story_date": "2026-12-17",
     "sources": [
       "ForeverJournal",
       "Road to Sixty",
       "chat",
-      "combat log",
-      "Dungeon Journal",
       "Spoken lore",
-      "screenshot",
-      "player-confirmed ending"
+      "screenshot"
     ],
-    "scope": "Combat log 13:55–15:14 ET records five Sunken Temple encounters and ten Shaper’s Terrace encounters. Earlier farming and Alterac Valley are corroborated by quest, route and chat records. No dated handwritten note found in the saved files."
+    "scope": "Chat records the quest chain, party roster, Stratholme run and final hearth through 17:27 ET. ForeverJournal records the bosses. No dated handwritten entry was found. The combat log was listed but unreadable."
   },
   "last_known_position": {
     "zone": "Elwynn Forest",
-    "location": "Fishing in Goldshire",
-    "confidence": "Player-confirmed end of day"
+    "location": "Goldshire",
+    "time_local": "17:25 ET",
+    "confidence": "Chat records the Goldshire hearth and subsequent channel change. Exact logout position unconfirmed."
   },
   "last_interaction": {
-    "name": "Sylthara",
-    "confidence": "Chat records Aelindra greeting Sylthara at 19:21 ET. Player confirms the Goldshire fishing ending."
+    "name": "Tirion Fordring",
+    "time_local": "17:22 ET",
+    "confidence": "Returned the family portrait and accepted Find Myranda before hearthing."
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -521,7 +519,17 @@
     "Swift as the Wind",
     "An Epic Ride",
     "The Essence of Eranikus",
-    "In Demand - Titan Relics"
+    "In Demand - Titan Relics",
+    "Legendary Heroes",
+    "Demon Dogs",
+    "Blood Tinged Skies",
+    "Carrion Grubbage",
+    "Redemption",
+    "Of Forgotten Memories",
+    "Of Lost Honor",
+    "Of Love and Family",
+    "Corruptor's Scourgestones",
+    "Invader's Scourgestones"
   ],
   "confirmed_accepted_not_completed": [
     "Oh Brother...",
@@ -554,7 +562,8 @@
     "Craftsman's Writ: Masterwork Target Dummy",
     "In Demand - Blackrock Legal Records",
     "Barov Family Fortune",
-    "A Plague Upon Thee"
+    "A Plague Upon Thee",
+    "Find Myranda"
   ],
   "quest_status_needs_recheck": [
     "Wetlands Excavation Site cleared November 15. Recheck the separate In Search of the Excavation Team quest state.",
@@ -664,7 +673,8 @@
     "December 12: Felthara reached 60 at 07:16 ET in the Western Plaguelands, with 500 shared fights logged, and learned Great Stamina Rank 10. Aelindra learned Bite in the Cradle of Tranquility on Mount Hyjal. Sylthara learned Bite Rank 8 at 09:00 ET and reached 60 at 11:02 ET in the Western Plaguelands.",
     "December 13: Argent Dawn Friendly at 16:44 ET after Mission Accomplished! at Chillwind Camp. Completed the four Scourge cauldron targets and obtained the Scholomance key. Sylthara accompanied Aelindra on the hunt.",
     "Obtained Beastslayer’s Trident from Mapping the Way Forward after clearing Shaper’s Terrace with Felthara.",
-    "December 16: Journeyman Riding and Swift Empyrean Galestrider at Fairweather Stables. Reached Exalted with Stormpike Guard at 12:20 ET. Recovered Ysera’s Tear and Freya’s Sigil, then turned in In Demand - Titan Relics for an Undermine Satchel."
+    "December 16: Journeyman Riding and Swift Empyrean Galestrider at Fairweather Stables. Reached Exalted with Stormpike Guard at 12:20 ET. Recovered Ysera’s Tear and Freya’s Sigil, then turned in In Demand - Titan Relics for an Undermine Satchel.",
+    "Reached Fishing mastery at Crystal Lake and won the Key to the City after Magistrate Barthilas on December 17."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -719,22 +729,23 @@
     "December 9: tamed Felthara, green red-striped saber cat from Mount Hyjal, per player and screenshots. Sylthara remains dungeon companion, Felthara is currently PvP companion and intended later raid pet; bonding and training ongoing. Hyjal restoration recalls Zephras' elemental troubles. Ended in a sleeping bag at Chillwind Camp.",
     "December 10: returned Belle's ring to Michelle Belle, heard the Third War veteran's story and recovered the anchor at Lake Everstill; exchanged greetings with Reyne Couture; returned to Elwynn Forest. Sylthara remains dungeon companion; Felthara training plans unchanged.",
     "December 12: Both cats reached 60. Sylthara remains Aelindra’s longtime companion from Zephras Isle. Aelindra returned to Goldshire at the day’s end.",
-    "December 16: Sylthara fought beside Aelindra in Sunken Temple and Shaper’s Terrace. The day ended fishing in Goldshire."
+    "December 16: Sylthara fought beside Aelindra in Sunken Temple and Shaper’s Terrace. The day ended fishing in Goldshire.",
+    "On December 17, recovered Taelan’s hammer with Bruinor Frostbeard and Tirion’s family portrait in Stratholme with Dawiz Cletus, Mae Foxsong, Luana Stargazer, Knero Qtpuhtwote and Felthara."
   ],
-  "next_story_handoff": "Resume from Goldshire, where Aelindra ended the day fishing. The Titan Relics commission and The Essence of Eranikus are complete. Carry forward other unresolved quests.",
+  "next_story_handoff": "Goldshire hearth after returning Tirion’s family portrait. Find Myranda is open and Aelindra received Tirion’s Gift. She mastered Fishing at Crystal Lake and won the Key to the City after Magistrate Barthilas. Bruinor Frostbeard helped recover Taelan’s hammer. Dawiz Cletus, Mae Foxsong, Luana Stargazer, and Knero Qtpuhtwote accompanied her in Stratholme, with Felthara.",
   "updated_through": {
-    "story_date": "2026-12-16",
-    "quest_records": "December 16, including the 15:46 ET Booty Bay turn-in",
-    "chat": "December 16, including the 19:21 ET Sylthara greeting",
-    "combat_log": "December 16, 13:55–15:14 ET",
-    "screenshot": "15:13:43 ET Direhorn Matriarch aftermath"
+    "story_date": "2026-12-17",
+    "quest_records": "December 17 through Find Myranda at 17:22 ET",
+    "chat": "December 17 through 17:27 ET",
+    "combat_log": "Listed but unreadable",
+    "screenshot": "16:45:23 ET in Elders’ Square"
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 16 story and Sylthara illustration published to GitHub.",
+  "status": "December 17 story published to GitHub.",
   "next_session_review": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "timezone": "America/New_York",
     "status": "awaiting new session evidence",
-    "prior_published_through": "2026-12-16"
+    "prior_published_through": "2026-12-17"
   }
 }

@@ -6,7 +6,7 @@
     "date": "2026-12-18",
     "title": "The Orc Who Waited His Turn",
     "path": "RP/Aelindra/journal/2026-12-18/index.html",
-    "illustration": null
+    "illustration": "RP/Aelindra/journal/2026-12-18/ironforge-winter-veil.png"
   },
   "last_reconciled_session": {
     "live_dates": [
@@ -739,7 +739,8 @@
     "December 12: Both cats reached 60. Sylthara remains Aelindra’s longtime companion from Zephras Isle. Aelindra returned to Goldshire at the day’s end.",
     "December 16: Sylthara fought beside Aelindra in Sunken Temple and Shaper’s Terrace. The day ended fishing in Goldshire.",
     "On December 17, recovered Taelan’s hammer with Bruinor Frostbeard and Tirion’s family portrait in Stratholme with Dawiz Cletus, Mae Foxsong, Luana Stargazer, Knero Qtpuhtwote and Felthara.",
-    "Xandria Blackthorn helped with In Dreams. Galeyan Kemsyt, an orc rogue, shared the Ghostfang Alpha hunt. BRD with Marzia Bartalottì, Auxesi Oliveira, Aegis Belgarden and Satyaya Vaswanee, followed by Harrowhark Nonagessimus then Eoghli Glimmerwel in the fifth slot."
+    "Xandria Blackthorn helped with In Dreams. Galeyan Kemsyt, an orc rogue, shared the Ghostfang Alpha hunt. BRD with Marzia Bartalottì, Auxesi Oliveira, Aegis Belgarden and Satyaya Vaswanee, followed by Harrowhark Nonagessimus then Eoghli Glimmerwel in the fifth slot.",
+    "December 18 — Aelindra collected Felthara from the Ironforge stable master before Blackrock Depths. The corrupted kitten accompanied them on the steps."
   ],
   "next_story_handoff": "Start at the Stonefire Tavern in Ironforge. Plans to return to Goldshire. Jail Break! remains unfinished. Field Repair Bot 74A listed, sale unconfirmed.",
   "updated_through": {
@@ -749,7 +750,7 @@
     "combat_log": "December 18 unavailable at review"
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 18 story committed without illustration.",
+  "status": "December 18 story illustrated with Aelindra, Felthara and the corrupted kitten in Ironforge.",
   "next_session_review": {
     "date": "2026-12-19",
     "timezone": "America/New_York",

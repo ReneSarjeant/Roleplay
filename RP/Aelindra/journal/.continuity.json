@@ -3,35 +3,36 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-17",
-    "title": "Of Love and Family",
-    "path": "RP/Aelindra/journal/2026-12-17/index.html",
-    "illustration": "RP/Aelindra/journal/2026-12-17/Aelindra’s Elven Hunter Helm.png"
+    "date": "2026-12-18",
+    "title": "The Orc Who Waited His Turn",
+    "path": "RP/Aelindra/journal/2026-12-18/index.html",
+    "illustration": null
   },
   "last_reconciled_session": {
     "live_dates": [
-      "2026-12-17"
+      "2026-12-18"
     ],
-    "story_date": "2026-12-17",
+    "story_date": "2026-12-18",
     "sources": [
       "ForeverJournal",
       "Road to Sixty",
-      "chat",
-      "Spoken lore",
-      "screenshot"
+      "Social Diary",
+      "ForeverDungeonJournal",
+      "morning chat and screenshots",
+      "player account"
     ],
-    "scope": "Chat records the quest chain, party roster, Stratholme run and final hearth through 17:27 ET. ForeverJournal records the bosses. No dated handwritten entry was found. The combat log was listed but unreadable."
+    "scope": "Afternoon reconstructed from addon records and player account. Jail Break! explicitly unfinished."
   },
   "last_known_position": {
-    "zone": "Elwynn Forest",
-    "location": "Goldshire",
-    "time_local": "17:25 ET",
-    "confidence": "Chat records the Goldshire hearth and subsequent channel change. Exact logout position unconfirmed."
+    "zone": "Ironforge",
+    "location": "Stonefire Tavern",
+    "time_local": "18:42 ET",
+    "confidence": "Handwritten closing note, called Stone Tavern in the note."
   },
   "last_interaction": {
-    "name": "Tirion Fordring",
-    "time_local": "17:22 ET",
-    "confidence": "Returned the family portrait and accepted Find Myranda before hearthing."
+    "name": "Marshal Reginald Windsor",
+    "time_local": "17:50 ET",
+    "confidence": "Last confirmed named quest contact in BRD. Later ammunition exchange in Ironforge at 18:39 ET."
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -530,7 +531,12 @@
     "Of Lost Honor",
     "Of Love and Family",
     "Corruptor's Scourgestones",
-    "Invader's Scourgestones"
+    "Invader's Scourgestones",
+    "Find Myranda",
+    "Scarlet Subterfuge",
+    "In Dreams",
+    "A Crumpled Up Note",
+    "A Shred of Hope"
   ],
   "confirmed_accepted_not_completed": [
     "Oh Brother...",
@@ -564,7 +570,7 @@
     "In Demand - Blackrock Legal Records",
     "Barov Family Fortune",
     "A Plague Upon Thee",
-    "Find Myranda"
+    "Jail Break!"
   ],
   "quest_status_needs_recheck": [
     "Wetlands Excavation Site cleared November 15. Recheck the separate In Search of the Excavation Team quest state.",
@@ -675,7 +681,8 @@
     "December 13: Argent Dawn Friendly at 16:44 ET after Mission Accomplished! at Chillwind Camp. Completed the four Scourge cauldron targets and obtained the Scholomance key. Sylthara accompanied Aelindra on the hunt.",
     "Obtained Beastslayer’s Trident from Mapping the Way Forward after clearing Shaper’s Terrace with Felthara.",
     "December 16: Journeyman Riding and Swift Empyrean Galestrider at Fairweather Stables. Reached Exalted with Stormpike Guard at 12:20 ET. Recovered Ysera’s Tear and Freya’s Sigil, then turned in In Demand - Titan Relics for an Undermine Satchel.",
-    "Reached Fishing mastery at Crystal Lake and won the Key to the City after Magistrate Barthilas on December 17."
+    "Reached Fishing mastery at Crystal Lake and won the Key to the City after Magistrate Barthilas on December 17.",
+    "December 18 — Mark of Fordring, Tender Wolf Steak, Flank au Poivre, Field Repair Bot 74A and 18 BRD encounters including Emperor Dagran Thaurissan."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -731,22 +738,22 @@
     "December 10: returned Belle's ring to Michelle Belle, heard the Third War veteran's story and recovered the anchor at Lake Everstill; exchanged greetings with Reyne Couture; returned to Elwynn Forest. Sylthara remains dungeon companion; Felthara training plans unchanged.",
     "December 12: Both cats reached 60. Sylthara remains Aelindra’s longtime companion from Zephras Isle. Aelindra returned to Goldshire at the day’s end.",
     "December 16: Sylthara fought beside Aelindra in Sunken Temple and Shaper’s Terrace. The day ended fishing in Goldshire.",
-    "On December 17, recovered Taelan’s hammer with Bruinor Frostbeard and Tirion’s family portrait in Stratholme with Dawiz Cletus, Mae Foxsong, Luana Stargazer, Knero Qtpuhtwote and Felthara."
+    "On December 17, recovered Taelan’s hammer with Bruinor Frostbeard and Tirion’s family portrait in Stratholme with Dawiz Cletus, Mae Foxsong, Luana Stargazer, Knero Qtpuhtwote and Felthara.",
+    "Xandria Blackthorn helped with In Dreams. Galeyan Kemsyt, an orc rogue, shared the Ghostfang Alpha hunt. BRD with Marzia Bartalottì, Auxesi Oliveira, Aegis Belgarden and Satyaya Vaswanee, followed by Harrowhark Nonagessimus then Eoghli Glimmerwel in the fifth slot."
   ],
-  "next_story_handoff": "Goldshire hearth after returning Tirion’s family portrait. Find Myranda is open and Aelindra received Tirion’s Gift. She mastered Fishing at Crystal Lake and won the Key to the City after Magistrate Barthilas. Bruinor Frostbeard helped recover Taelan’s hammer. Dawiz Cletus, Mae Foxsong, Luana Stargazer, and Knero Qtpuhtwote accompanied her in Stratholme, with Felthara.",
+  "next_story_handoff": "Start at the Stonefire Tavern in Ironforge. Plans to return to Goldshire. Jail Break! remains unfinished. Field Repair Bot 74A listed, sale unconfirmed.",
   "updated_through": {
-    "story_date": "2026-12-17",
-    "quest_records": "December 17 through Find Myranda at 17:22 ET",
-    "chat": "December 17 through 17:27 ET",
-    "combat_log": "Listed but unreadable",
-    "screenshot": "16:45:23 ET in Elders’ Square"
+    "story_date": "2026-12-18",
+    "quest_records": "December 18 through the Ironforge ammunition exchange",
+    "chat": "December 18 through 11:18 ET",
+    "combat_log": "December 18 unavailable at review"
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 17 story and corrected Elders’ Square illustration published to GitHub.",
+  "status": "December 18 story committed without illustration.",
   "next_session_review": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "timezone": "America/New_York",
     "status": "awaiting new session evidence",
-    "prior_published_through": "2026-12-17"
+    "prior_published_through": "2026-12-18"
   }
 }

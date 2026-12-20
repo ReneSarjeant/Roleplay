@@ -2,17 +2,61 @@
   "schema_version": 1,
   "character": "Roric Stonehearth",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
-  "last_published_story": null,
-  "last_reconciled_session": null,
-  "last_known_position": null,
-  "last_interaction": null,
-  "confirmed_completed_quests": [],
-  "confirmed_accepted_not_completed": [],
+  "last_published_story": {
+    "date": "2026-12-19",
+    "title": "Chapter I — Beyond the Landing Strip",
+    "path": "RP/Roric/journal/2026-12-19/index.html"
+  },
+  "last_reconciled_session": {
+    "story_date": "2026-12-19",
+    "live_dates": [
+      "2026-11-21",
+      "2026-12-01"
+    ],
+    "sources": [
+      "ForeverJournal",
+      "RoadToSixty",
+      "Player correction"
+    ],
+    "scope": "Levels 1–5. December 19 is the requested story date. December 20 Anvilmar location observed separately."
+  },
+  "last_known_position": {
+    "zone": "Dun Morogh",
+    "location": "Anvilmar, Coldridge Valley",
+    "confidence": "Journal chapter marker December 20, 06:17 ET."
+  },
+  "last_interaction": {
+    "name": "Felix Whindlebolt",
+    "quest": "A Refugee's Quandary",
+    "confidence": "Last verified quest hand-in. The rivet conversation is fictional."
+  },
+  "confirmed_completed_quests": [
+    "Dwarven Outfitters",
+    "Consecrated Rune",
+    "A New Threat",
+    "Coldridge Valley Mail Delivery (Talin Keeneye)",
+    "The Boar Hunter",
+    "Coldridge Valley Mail Delivery (Grelin Whitebeard)",
+    "Scalding Mornbrew Delivery",
+    "Grund and Gozwin",
+    "Bring Back the Mug",
+    "The Troll Cave",
+    "A Refugee's Quandary"
+  ],
+  "confirmed_accepted_not_completed": [
+    "The Stolen Journal"
+  ],
   "quest_status_needs_recheck": [],
-  "confirmed_progress": [],
-  "character_continuity": [],
-  "next_story_handoff": null,
-  "unprocessed_play_note": "No gameplay has been reconciled to a completed, published story in this continuity file. A prewritten placeholder is not evidence of gameplay; inspect synced logs before establishing where to begin.",
-  "updated_through": "2026-11-04",
+  "confirmed_progress": [
+    "Level 5, 11 turn-ins, 60 kills, 0 recorded deaths.",
+    "Apprentice Mining 3/75, Find Minerals, Smelt Copper. Blacksmithing not yet learned in this chapter.",
+    "Devotion Aura, Blessing of Might, Judgement, Seal of Righteousness."
+  ],
+  "character_continuity": [
+    "Former Ironforge Airfield mechanic. His nephew Brenn’s death on a caravan run led him to the Silver Hand. Brenn’s knife remains on the workshop shelf.",
+    "Roric sees the value of Felix’s salvaged hardware. His promise to watch over the roads starts in Coldridge Valley."
+  ],
+  "next_story_handoff": "At Anvilmar. Grik’nir the Cold remains alive. Quest 218 requires his defeat and the return of his journal to Grelin Whitebeard. Do not assume bag reward or departure for Kharanos.",
+  "updated_through": "2026-12-19",
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory."
 }

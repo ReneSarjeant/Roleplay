@@ -3,32 +3,25 @@
   "character": "Roric Stonehearth",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-19",
-    "title": "Chapter I — Beyond the Landing Strip",
-    "path": "RP/Roric/journal/2026-12-19/index.html"
+    "date": "2026-12-20",
+    "title": "Chapter II — A Road Worth Walking",
+    "path": "RP/Roric/journal/2026-12-20/index.html"
   },
   "last_reconciled_session": {
-    "story_date": "2026-12-19",
-    "live_dates": [
-      "2026-11-21",
-      "2026-12-01"
-    ],
+    "story_date": "2026-12-20",
     "sources": [
-      "ForeverJournal",
-      "RoadToSixty",
-      "Player correction"
+      "Player account and correction"
     ],
-    "scope": "Levels 1–5. December 19 is the requested story date. December 20 Anvilmar location observed separately."
+    "scope": "Quest completion, journey, tabard and level 6 training. No new log review."
   },
   "last_known_position": {
     "zone": "Dun Morogh",
-    "location": "Anvilmar, Coldridge Valley",
-    "confidence": "Journal chapter marker December 20, 06:17 ET."
+    "location": "Kharanos",
+    "confidence": "Player account. Thunderbrew Distillery is the narrative ending."
   },
   "last_interaction": {
-    "name": "Felix Whindlebolt",
-    "quest": "A Refugee's Quandary",
-    "confidence": "Last verified quest hand-in. The rivet conversation is fictional."
+    "name": "Level 6 paladin training",
+    "confidence": "Player confirmed training. Trainer and spells are narrative details."
   },
   "confirmed_completed_quests": [
     "Dwarven Outfitters",
@@ -41,22 +34,22 @@
     "Grund and Gozwin",
     "Bring Back the Mug",
     "The Troll Cave",
-    "A Refugee's Quandary"
-  ],
-  "confirmed_accepted_not_completed": [
+    "A Refugee's Quandary",
     "The Stolen Journal"
   ],
+  "confirmed_accepted_not_completed": [],
   "quest_status_needs_recheck": [],
   "confirmed_progress": [
     "Level 5, 11 turn-ins, 60 kills, 0 recorded deaths.",
     "Apprentice Mining 3/75, Find Minerals, Smelt Copper. Blacksmithing not yet learned in this chapter.",
-    "Devotion Aura, Blessing of Might, Judgement, Seal of Righteousness."
+    "Devotion Aura, Blessing of Might, Judgement, Seal of Righteousness.",
+    "Level 6 training completed. Received Mid Life Aggro tabard by mail."
   ],
   "character_continuity": [
     "Former Ironforge Airfield mechanic. His nephew Brenn’s death on a caravan run led him to the Silver Hand. Brenn’s knife remains on the workshop shelf.",
     "Roric sees the value of Felix’s salvaged hardware. His promise to watch over the roads starts in Coldridge Valley."
   ],
-  "next_story_handoff": "At Anvilmar. Grik’nir the Cold remains alive. Quest 218 requires his defeat and the return of his journal to Grelin Whitebeard. Do not assume bag reward or departure for Kharanos.",
-  "updated_through": "2026-12-19",
+  "next_story_handoff": "Kharanos, wearing guild colors. The Stolen Journal was completed at the start of Chapter II.",
+  "updated_through": "2026-12-20",
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory."
 }

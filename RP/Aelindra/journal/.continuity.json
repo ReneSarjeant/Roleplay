@@ -3,34 +3,33 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-19",
-    "title": "Of Explosive Sheep and Fishing Poles",
-    "path": "RP/Aelindra/journal/2026-12-19/index.html",
-    "illustration": "RP/Aelindra/journal/2026-12-19/A Huntress’s Vigil by the River.png"
+    "date": "2026-12-20",
+    "title": "Of Goblin Engineering, Old Friends, and Forty Fish",
+    "path": "RP/Aelindra/journal/2026-12-20/index.html"
   },
   "last_reconciled_session": {
     "live_dates": [
-      "2026-12-19"
+      "2026-12-20"
     ],
-    "story_date": "2026-12-19",
+    "story_date": "2026-12-20",
     "sources": [
-      "ForeverJournal notes and quest history",
+      "ForeverJournal",
       "WoWChatLog",
+      "RoadToSixty",
       "Spoken Places",
-      "player account"
+      "Player corrections"
     ],
-    "scope": "Ironforge through Southshore and the afternoon through Goldshire. No combat log for this date."
+    "scope": "Stormwind through Booty Bay and return to Stormwind. No matching combat log."
   },
   "last_known_position": {
-    "zone": "Elwynn Forest",
-    "location": "Lion’s Pride Inn, Goldshire",
-    "time_local": "17:03 ET",
-    "confidence": "Closing journal note"
+    "zone": "Stormwind City",
+    "time_local": "17:40 ET",
+    "confidence": "Last recorded zone in RoadToSixty"
   },
   "last_interaction": {
-    "name": "Siamese",
-    "time_local": "17:01 ET",
-    "confidence": "Companion chirped when Aelindra crouched beside it. Last named quest contact was Saera Wirraway in The Park, Stormwind, at 16:40 ET."
+    "name": "Mid Life Aggro",
+    "time_local": "17:33 ET",
+    "confidence": "Guild greeting in chat"
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -542,7 +541,8 @@
     "Rapid Escape",
     "Argent Arbiter",
     "Bleeding Edge",
-    "Stormwind's High Order"
+    "Stormwind's High Order",
+    "Rare Fish - Dezian Queenfish"
   ],
   "confirmed_accepted_not_completed": [
     "Oh Brother...",
@@ -689,7 +689,8 @@
     "December 16: Journeyman Riding and Swift Empyrean Galestrider at Fairweather Stables. Reached Exalted with Stormpike Guard at 12:20 ET. Recovered Ysera’s Tear and Freya’s Sigil, then turned in In Demand - Titan Relics for an Undermine Satchel.",
     "Reached Fishing mastery at Crystal Lake and won the Key to the City after Magistrate Barthilas on December 17.",
     "December 18 — Mark of Fordring, Tender Wolf Steak, Flank au Poivre, Field Repair Bot 74A and 18 BRD encounters including Emperor Dagran Thaurissan.",
-    "December 19 — Qualified as a Goblin Engineer in Gadgetzan, learned Goblin Jumper Cables XL, acquired Mithril Spurs and a Big Iron Fishing Pole, and received the Shen’dorei Signet from Saera Wirraway."
+    "December 19 — Qualified as a Goblin Engineer in Gadgetzan, learned Goblin Jumper Cables XL, acquired Mithril Spurs and a Big Iron Fishing Pole, and received the Shen’dorei Signet from Saera Wirraway.",
+    "December 20 — Built and used Dimensional Ripper - Everlook. Caught 40 Speckled Tastyfish and a Dezian Queenfish. Did not win. Applied High Test Eternium Fishing Line to the Big Iron Fishing Pole in Booty Bay."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -748,21 +749,22 @@
     "On December 17, recovered Taelan’s hammer with Bruinor Frostbeard and Tirion’s family portrait in Stratholme with Dawiz Cletus, Mae Foxsong, Luana Stargazer, Knero Qtpuhtwote and Felthara.",
     "Xandria Blackthorn helped with In Dreams. Galeyan Kemsyt, an orc rogue, shared the Ghostfang Alpha hunt. BRD with Marzia Bartalottì, Auxesi Oliveira, Aegis Belgarden and Satyaya Vaswanee, followed by Harrowhark Nonagessimus then Eoghli Glimmerwel in the fifth slot.",
     "December 18 — Aelindra collected Felthara from the Ironforge stable master before Blackrock Depths. The corrupted kitten accompanied them on the steps.",
-    "December 19 — Jakob Stoneheart helped with the spurs. Sylthara and the Siamese accompanied Aelindra. The fallen Skyborne at the Thondroril reminded her of the heritage they shared across faction lines. Their exact deaths remain uncertain."
+    "December 19 — Jakob Stoneheart helped with the spurs. Sylthara and the Siamese accompanied Aelindra. The fallen Skyborne at the Thondroril reminded her of the heritage they shared across faction lines. Their exact deaths remain uncertain.",
+    "December 20 — Sylthara accompanied Aelindra. Remember Arafel Starwind and their extended conversation about hunter tactics."
   ],
-  "next_story_handoff": "Last seen beside the fire at the Lion’s Pride Inn in Goldshire. Plans an early hunt, the Stranglethorn Fishing Extravaganza and rare fish on December 20. Verify results. Jail Break! remains unfinished. Field Repair Bot 74A sale unconfirmed.",
+  "next_story_handoff": "Last seen in Stormwind. Sylthara accompanied her. High Test Eternium Fishing Line already installed in Booty Bay. Jail Break! remains unfinished. Field Repair Bot 74A sale unconfirmed.",
   "updated_through": {
-    "story_date": "2026-12-19",
-    "quest_records": "December 19 through Stormwind’s High Order",
-    "chat": "December 19 through 17:04 ET",
-    "combat_log": "No December 19 combat log found"
+    "story_date": "2026-12-20",
+    "quest_records": "December 20 through Rare Fish - Dezian Queenfish",
+    "chat": "December 20 through 17:42 ET",
+    "combat_log": "No matching December 20 log found"
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 19 story complete in two parts, illustrated with Aelindra and Sylthara beside the fallen Skyborne at the Thondroril River.",
+  "status": "December 20 story complete.",
   "next_session_review": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "timezone": "America/New_York",
     "status": "awaiting new session evidence",
-    "prior_published_through": "2026-12-19"
+    "prior_published_through": "2026-12-20"
   }
 }

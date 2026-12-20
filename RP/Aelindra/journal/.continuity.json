@@ -6,7 +6,7 @@
     "date": "2026-12-19",
     "title": "Of Explosive Sheep and Fishing Poles",
     "path": "RP/Aelindra/journal/2026-12-19/index.html",
-    "illustration": null
+    "illustration": "RP/Aelindra/journal/2026-12-19/A Huntress’s Vigil by the River.png"
   },
   "last_reconciled_session": {
     "live_dates": [
@@ -758,7 +758,7 @@
     "combat_log": "No December 19 combat log found"
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 19 story complete in two parts. River illustration pending upload.",
+  "status": "December 19 story complete in two parts, illustrated with Aelindra and Sylthara beside the fallen Skyborne at the Thondroril River.",
   "next_session_review": {
     "date": "2026-12-20",
     "timezone": "America/New_York",

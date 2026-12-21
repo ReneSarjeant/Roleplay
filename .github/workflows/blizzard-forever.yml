@@ -14,7 +14,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
         with:
@@ -42,7 +42,7 @@ jobs:
           def get(path, ns):
               url = 'https://us.api.blizzard.com' + path + '?' + urllib.parse.urlencode({'namespace':ns+'-forever-us','locale':'en_US'})
               req = urllib.request.Request(url, headers={'Authorization':'Bearer '+token})
-              with urllib.request.urlopen(req, timeout=90) as response:
+              with urllib.request.urlopen(req, timeout=35 if ns == "profile" else 90) as response:
                   return json.load(response), response.headers.get('Last-Modified')
           now = datetime.now(timezone.utc).isoformat()
           out = Path('Forever/API')
@@ -50,22 +50,37 @@ jobs:
           failures = []
           def save(name, data):
               (out / name).write_text(json.dumps(data, ensure_ascii=False, separators=(',',':'))+'\n', encoding='utf-8')
-          base = '/profile/wow/character/aelindra-sarjeant'
-          sections = {}
-          try:
-              profile, _ = get(base,'profile')
-              if profile.get('ruleset',{}).get('id') != 3:
-                  raise ValueError('Character ruleset did not match RP-PvE')
-              sections['profile'] = {k:profile[k] for k in ('id','name','surname','level','race','character_class','faction','guild','ruleset','average_item_level','equipped_item_level','last_login_timestamp') if k in profile}
-              for section in ('equipment','statistics','specializations','professions','reputations'):
+          characters = {}
+          for slug in ('aelindra-sarjeant', 'brinn-sarjeant', 'roric-stonehearth'):
+              base = '/profile/wow/character/' + slug
+              sections = {}
+              try:
                   try:
-                      sections[section], _ = get(base+'/'+section,'profile')
+                      profile, _ = get(base, 'profile')
                   except urllib.error.HTTPError as e:
-                      failures.append(section+': HTTP '+str(e.code))
-              save('aelindra-sarjeant.json',{'source':'Blizzard API','retrieved_at':now,'sections':sections})
-              print('Character profile retrieved')
-          except (urllib.error.HTTPError, ValueError) as e:
-              failures.append('character: '+str(e))
+                      if e.code == 404 and slug == 'roric-stonehearth' and not (out / (slug + '.json')).exists():
+                          characters[slug] = 'waiting for profile (HTTP 404)'
+                          continue
+                      raise
+                  if profile.get('ruleset', {}).get('id') != 3:
+                      raise ValueError('Unexpected ruleset')
+                  if (profile['name'] + '-' + profile['surname']).lower() != slug:
+                      raise ValueError('Unexpected character')
+                  if slug == 'roric-stonehearth' and profile['level'] < 10:
+                      characters[slug] = 'waiting for level 10'
+                      continue
+                  sections['profile'] = {k:profile[k] for k in ('id','name','surname','level','race','character_class','faction','guild','ruleset','average_item_level','equipped_item_level','last_login_timestamp') if k in profile}
+                  for section in ('equipment','statistics','specializations','professions','reputations'):
+                      try:
+                          sections[section], _ = get(base + '/' + section, 'profile')
+                      except Exception as e:
+                          failures.append(f"{slug}/{section}: {type(e).__name__} {getattr(e, 'code', '')}".strip())
+                  save(slug + '.json', {'source':'Blizzard API','retrieved_at':now,'sections':sections})
+                  characters[slug] = 'updated' if len(sections) == 6 else 'partial'
+              except Exception as e:
+                  characters[slug] = 'failed'
+                  failures.append(f"{slug}: {type(e).__name__} {getattr(e, 'code', '')}".strip())
+          print('Character results:', characters)
           try:
               path = '/data/wow/ruleset/3/auctions/119'
               house, modified = get(path,'dynamic')
@@ -89,7 +104,7 @@ jobs:
               print('Auction snapshot retrieved:',len(items),'items')
           except (urllib.error.HTTPError, ValueError) as e:
               failures.append('auctions: '+str(e))
-          save('status.json',{'source':'Blizzard API','retrieved_at':now,'failures':failures})
+          save('status.json',{'source':'Blizzard API','retrieved_at':now,'failures':failures,'characters':characters})
           if failures:
               print('Partial failures:', '; '.join(failures))
           PY

@@ -3,33 +3,35 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-20",
-    "title": "Of Goblin Engineering, Old Friends, and Forty Fish",
-    "path": "RP/Aelindra/journal/2026-12-20/index.html"
+    "date": "2026-12-21",
+    "title": "The Last Claw",
+    "path": "RP/Aelindra/journal/2026-12-21/index.html"
   },
   "last_reconciled_session": {
     "live_dates": [
-      "2026-12-20"
+      "2026-12-21"
     ],
-    "story_date": "2026-12-20",
+    "story_date": "2026-12-21",
     "sources": [
       "ForeverJournal",
       "WoWChatLog",
       "RoadToSixty",
+      "WoWCombatLog",
       "Spoken Places",
-      "Player corrections"
+      "Screenshots",
+      "Player correction"
     ],
-    "scope": "Stormwind through Booty Bay and return to Stormwind. No matching combat log."
+    "scope": "Western Plaguelands to Goldshire. Combat 12:49–16:39 ET."
   },
   "last_known_position": {
-    "zone": "Stormwind City",
-    "time_local": "17:40 ET",
-    "confidence": "Last recorded zone in RoadToSixty"
+    "zone": "Lion's Pride Inn, Goldshire",
+    "time_local": "17:15 ET",
+    "confidence": "Journal note, final zone Elwynn Forest"
   },
   "last_interaction": {
-    "name": "Mid Life Aggro",
-    "time_local": "17:33 ET",
-    "confidence": "Guild greeting in chat"
+    "name": "Stormwind quest turn-ins",
+    "time_local": "17:11 ET",
+    "confidence": "Quest log and chat. NPC names unconfirmed."
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -542,7 +544,11 @@
     "Argent Arbiter",
     "Bleeding Edge",
     "Stormwind's High Order",
-    "Rare Fish - Dezian Queenfish"
+    "Rare Fish - Dezian Queenfish",
+    "You're Hired!",
+    "Craftsman's Writ: Minor Recombobulator",
+    "Scourge: Undead Menace or Misunderstood?",
+    "A Study of the Light"
   ],
   "confirmed_accepted_not_completed": [
     "Oh Brother...",
@@ -690,7 +696,8 @@
     "Reached Fishing mastery at Crystal Lake and won the Key to the City after Magistrate Barthilas on December 17.",
     "December 18 — Mark of Fordring, Tender Wolf Steak, Flank au Poivre, Field Repair Bot 74A and 18 BRD encounters including Emperor Dagran Thaurissan.",
     "December 19 — Qualified as a Goblin Engineer in Gadgetzan, learned Goblin Jumper Cables XL, acquired Mithril Spurs and a Big Iron Fishing Pole, and received the Shen’dorei Signet from Saera Wirraway.",
-    "December 20 — Built and used Dimensional Ripper - Everlook. Caught 40 Speckled Tastyfish and a Dezian Queenfish. Did not win. Applied High Test Eternium Fishing Line to the Big Iron Fishing Pole in Booty Bay."
+    "December 20 — Built and used Dimensional Ripper - Everlook. Caught 40 Speckled Tastyfish and a Dezian Queenfish. Did not win. Applied High Test Eternium Fishing Line to the Big Iron Fishing Pole in Booty Bay.",
+    "Dec 21: Friendly with Azeroth Commerce Authority. Learned Minor Recombobulator. Three Stratholme runs, two Rivendare kills."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -750,21 +757,22 @@
     "Xandria Blackthorn helped with In Dreams. Galeyan Kemsyt, an orc rogue, shared the Ghostfang Alpha hunt. BRD with Marzia Bartalottì, Auxesi Oliveira, Aegis Belgarden and Satyaya Vaswanee, followed by Harrowhark Nonagessimus then Eoghli Glimmerwel in the fifth slot.",
     "December 18 — Aelindra collected Felthara from the Ironforge stable master before Blackrock Depths. The corrupted kitten accompanied them on the steps.",
     "December 19 — Jakob Stoneheart helped with the spurs. Sylthara and the Siamese accompanied Aelindra. The fallen Skyborne at the Thondroril reminded her of the heritage they shared across faction lines. Their exact deaths remain uncertain.",
-    "December 20 — Sylthara accompanied Aelindra. Remember Arafel Starwind and their extended conversation about hunter tactics."
+    "December 20 — Sylthara accompanied Aelindra. Remember Arafel Starwind and their extended conversation about hunter tactics.",
+    "Felthara killed Rivendare in the last run. Stabled in Ironforge with Ulbrek Firehand. Thalendir present. Stable dialogue imagined."
   ],
-  "next_story_handoff": "Last seen in Stormwind. Sylthara accompanied her. High Test Eternium Fishing Line already installed in Booty Bay. Jail Break! remains unfinished. Field Repair Bot 74A sale unconfirmed.",
+  "next_story_handoff": "Home in Goldshire. Felthara stabled in Ironforge. Plans leather and silk hunt and possible marksmanship with pet. Still short of reels. Jail Break! unfinished. Verify next pet and spec.",
   "updated_through": {
-    "story_date": "2026-12-20",
-    "quest_records": "December 20 through Rare Fish - Dezian Queenfish",
-    "chat": "December 20 through 17:42 ET",
-    "combat_log": "No matching December 20 log found"
+    "story_date": "2026-12-21",
+    "quest_records": "17:11 ET",
+    "chat": "December 21, Aelindra session",
+    "combat_log": "12:49–16:39 ET"
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 20 story complete.",
+  "status": "December 21 story complete.",
   "next_session_review": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "timezone": "America/New_York",
     "status": "awaiting new session evidence",
-    "prior_published_through": "2026-12-20"
+    "prior_published_through": "2026-12-21"
   }
 }

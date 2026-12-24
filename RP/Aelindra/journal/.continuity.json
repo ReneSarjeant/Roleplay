@@ -3,31 +3,33 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-22",
-    "title": "The Seal of the Dawn",
-    "path": "RP/Aelindra/journal/2026-12-22/index.html"
+    "date": "2026-12-23",
+    "title": "The Measure of Trust",
+    "path": "RP/Aelindra/journal/2026-12-23/index.html"
   },
   "last_reconciled_session": {
     "live_dates": [
-      "2026-12-22"
+      "2026-12-23"
     ],
-    "story_date": "2026-12-22",
+    "story_date": "2026-12-23",
     "sources": [
-      "ForeverJournal",
-      "WoWChatLog",
+      "ForeverJournal (handwritten and quest notes)",
+      "Road to Sixty",
       "WoWCombatLog",
+      "Dungeon records",
       "Screenshots",
-      "Player confirmation"
+      "Spoken location lore",
+      "Player-approved story"
     ],
-    "scope": "Hunting, engineering, Stratholme and Light’s Hope Chapel. Combat logs have gaps including the end of Rivendare."
+    "scope": "Light’s Hope Chapel to Goldshire for ammunition, Thondroril River and Weeping Cave hunting, commerce writ deliveries, Stratholme Living, Scholomance, Booty Bay and Goldshire. Full chat and Social Diary were inaccessible; do not treat dramatized dialogue or illustrated kitten placement as recorded events."
   },
   "last_known_position": {
-    "zone": "Light’s Hope Chapel, Eastern Plaguelands",
-    "confidence": "Player confirmed"
+    "zone": "Lion’s Pride Inn, Goldshire, Elwynn Forest",
+    "confidence": "Handwritten ForeverJournal closing note, confirmed in player-approved story; precise logout time unverified"
   },
   "last_interaction": {
-    "name": "The Active Agent turned in, Seal of the Dawn received",
-    "time_local": "17:04 ET"
+    "name": "Returned to Lion’s Pride Inn; closing journal note: Back at Lions Pride for the end of the day. Until tomorrow.",
+    "time_local": "Evening, December 23 ET (exact time unverified)"
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -604,7 +606,8 @@
     "December 5: Marshal Windsor and Kharan Mighthammer appeared ready for turn-in on quest tracker but actual turn-ins not confirmed; Dark Iron Legacy key not yet acquired. Outdoor A Taste of Flame completed, dungeon stage pending.",
     "December 8 resolves December 5 outstanding Marshal Windsor, Kharan Mighthammer, Dark Iron Legacy and dungeon A Taste of Flame: all completed, per chat.",
     "December 9: Sunderbark objective accepted; completion not established. Ketharas's untainted seeds, owl eggs and spare-part delivery accepted; precise quest titles and completion need recheck. Chat and combat logs unavailable.",
-    "December 10: Sunderbark, seeds, eggs, spare part completed; Praise and You're Hired! accepted, completion unverified. Primary chat and combat logs inaccessible."
+    "December 10: Sunderbark, seeds, eggs, spare part completed; Praise and You're Hired! accepted, completion unverified. Primary chat and combat logs inaccessible.",
+    "December 23: three artisan contracts fulfilled and plague records delivered to Pix Xizzix per approved story. Fire Protection Potions delivered to Durganon and Greater Fire Protection Potions to Gorzeeki Wildeyes; recheck exact quest IDs/titles and Marcy Baker’s contract, separate Felcloth Boots writ delivery to Egan, and any remaining writ materials. Do not mark exact quest completions without matching quest records."
   ],
   "confirmed_progress": [
     "Joined Mid Life Aggro",
@@ -696,7 +699,8 @@
     "December 19 — Qualified as a Goblin Engineer in Gadgetzan, learned Goblin Jumper Cables XL, acquired Mithril Spurs and a Big Iron Fishing Pole, and received the Shen’dorei Signet from Saera Wirraway.",
     "December 20 — Built and used Dimensional Ripper - Everlook. Caught 40 Speckled Tastyfish and a Dezian Queenfish. Did not win. Applied High Test Eternium Fishing Line to the Big Iron Fishing Pole in Booty Bay.",
     "Dec 21: Friendly with Azeroth Commerce Authority. Learned Minor Recombobulator. Three Stratholme runs, two Rivendare kills.",
-    "December 22 — Learned nine engineering schematics and received Seal of the Dawn."
+    "December 22 — Learned nine engineering schematics and received Seal of the Dawn.",
+    "December 23 — Honored with the Azeroth Commerce Authority and Argent Dawn; thirty Merchant’s Favors from three completed artisan contracts. First successful Scholomance expedition, including Kirtonos, Rattlegore, Ras Frostwhisper and Darkmaster Gandling. Headmaster’s Records and a green Winter Veil hat recovered. Purchased Cutthroat’s Signet from Pix Xizzix for 75 Tarnished Undermine Reals; delivered plague records."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -757,19 +761,20 @@
     "December 18 — Aelindra collected Felthara from the Ironforge stable master before Blackrock Depths. The corrupted kitten accompanied them on the steps.",
     "December 19 — Jakob Stoneheart helped with the spurs. Sylthara and the Siamese accompanied Aelindra. The fallen Skyborne at the Thondroril reminded her of the heritage they shared across faction lines. Their exact deaths remain uncertain.",
     "December 20 — Sylthara accompanied Aelindra. Remember Arafel Starwind and their extended conversation about hunter tactics.",
-    "Felthara killed Rivendare in the last run. Stabled in Ironforge with Ulbrek Firehand. Thalendir present. Stable dialogue imagined."
+    "Felthara killed Rivendare in the last run. Stabled in Ironforge with Ulbrek Firehand. Thalendir present. Stable dialogue imagined.",
+    "December 23 — Sylthara and little Sammie accompanied Aelindra on the outdoor hunt. Stratholme Living party: Venora Azuresol, Lykant Lunarglow, Elovastus Highvale and Lil Mae. Felthara fell in the Scarlet stronghold, was revived, and fought through Willey, Galford and Balnazzar; 14:52 ET victory screenshot verified. Scholomance party: Ceridwyn Silverleaf, Daezuna Darkshade, Sorrow Slough and Zeke Rockenstone. Both cats returned safely; closing note places Aelindra at Lion’s Pride Inn. Thalendir Duskfang was added to the approved illustration artistically, not established by the original screenshot."
   ],
-  "next_story_handoff": "Light’s Hope Chapel. Sylthara hunted outdoors, Felthara accompanied Aelindra in Stratholme. Working toward 1,000 commerce coins for Engineer.",
+  "next_story_handoff": "Begin at Lion’s Pride Inn, Goldshire, as recorded in handwritten closing note; check first new logs for actual starting position. Aelindra is Honored with both Argent Dawn and Azeroth Commerce Authority, has acquired Cutthroat’s Signet, and is still pursuing Engineer. Sylthara remains outdoor hunting companion; Felthara is dungeon companion. Reconcile any remaining artisan writs, Headmaster’s Records and plague-record turn-in against primary quest records. Full December 23 chat and Social Diary coverage unavailable.",
   "updated_through": {
-    "story_date": "2026-12-22",
-    "quest_records": "17:04 ET"
+    "story_date": "2026-12-23",
+    "quest_records": "December 23 session (exact final timestamp unverified)"
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 22 story complete.",
+  "status": "December 23 story complete.",
   "next_session_review": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "timezone": "America/New_York",
     "status": "awaiting new session evidence",
-    "prior_published_through": "2026-12-22"
+    "prior_published_through": "2026-12-23"
   }
 }

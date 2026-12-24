@@ -3,25 +3,28 @@
   "character": "Roric Stonehearth",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-20",
-    "title": "Chapter II — A Road Worth Walking",
-    "path": "RP/Roric/journal/2026-12-20/index.html"
+    "date": "2026-12-24",
+    "title": "Chapter III — A Small Life Worth Saving",
+    "path": "RP/Roric/journal/2026-12-24/index.html"
   },
   "last_reconciled_session": {
-    "story_date": "2026-12-20",
+    "story_date": "2026-12-24",
     "sources": [
-      "Player account and correction"
+      "ForeverJournal",
+      "Road to Sixty",
+      "Frostmane Hold screenshots",
+      "Player corrections"
     ],
-    "scope": "Quest completion, journey, tabard and level 6 training. No new log review."
+    "scope": "Through 16:29 ET. No dated handwritten note or matching combat log. Full chat unavailable."
   },
   "last_known_position": {
     "zone": "Dun Morogh",
-    "location": "Kharanos",
-    "confidence": "Player account. Thunderbrew Distillery is the narrative ending."
+    "location": "Kharanos near Thunderbrew Distillery",
+    "confidence": "Final coordinates consistent with inn area."
   },
   "last_interaction": {
-    "name": "Level 6 paladin training",
-    "confidence": "Player confirmed training. Trainer and spells are narrative details."
+    "name": "Apprentice Blacksmithing training, Kharanos",
+    "confidence": "Recorded 16:23 ET, last confirmed training."
   },
   "confirmed_completed_quests": [
     "Dwarven Outfitters",
@@ -35,21 +38,60 @@
     "Bring Back the Mug",
     "The Troll Cave",
     "A Refugee's Quandary",
-    "The Stolen Journal"
+    "The Stolen Journal",
+    "Senir's Observations (both steps)",
+    "The Adventurer",
+    "The Great Outdoors",
+    "Supplies to Tannok",
+    "Tools for Steelgrill",
+    "Stocking Jetsteam",
+    "Beer Basted Boar Ribs",
+    "Secure the Mountain (three steps)",
+    "Camping 101: Cooking",
+    "The Grizzled Den",
+    "Ammo for Rumbleshot",
+    "Flintfire's Shipment",
+    "Dawn in the Mountains",
+    "A Visitor to Dun Morogh",
+    "Farsen's Watch",
+    "Finding Warmth",
+    "Rime's Wrath (both steps)",
+    "Treacherous Cold",
+    "Camping 101: Fishing",
+    "Evershine",
+    "Camping 101: First Aid",
+    "Frostmane Hold",
+    "Distracting Jarven",
+    "Bitter Rivals",
+    "Operation Recombobulation"
   ],
-  "confirmed_accepted_not_completed": [],
-  "quest_status_needs_recheck": [],
+  "confirmed_accepted_not_completed": [
+    "Senir’s report to Ironforge",
+    "Dark Iron spies",
+    "Yarr Hammerstone camping instruction",
+    "Thunder Ale to Marleth",
+    "Shimmerweed",
+    "Shimmer Stout delivery",
+    "Rejold’s hunting request"
+  ],
+  "quest_status_needs_recheck": [
+    "Return to Bellowfiz",
+    "Frosthowl"
+  ],
   "confirmed_progress": [
     "Level 5, 11 turn-ins, 60 kills, 0 recorded deaths.",
     "Apprentice Mining 3/75, Find Minerals, Smelt Copper. Blacksmithing not yet learned in this chapter.",
     "Devotion Aura, Blessing of Might, Judgement, Seal of Righteousness.",
-    "Level 6 training completed. Received Mid Life Aggro tabard by mail."
+    "Level 6 training completed. Received Mid Life Aggro tabard by mail.",
+    "December 24: Level 11 at Frostmane Hold. Swords and two-handed swords, Journeyman Fishing, Apprentice Cooking, First Aid and Blacksmithing. Birchwood Maul."
   ],
   "character_continuity": [
     "Former Ironforge Airfield mechanic. His nephew Brenn’s death on a caravan run led him to the Silver Hand. Brenn’s knife remains on the workshop shelf.",
-    "Roric sees the value of Felix’s salvaged hardware. His promise to watch over the roads starts in Coldridge Valley."
+    "Roric sees the value of Felix’s salvaged hardware. His promise to watch over the roads starts in Coldridge Valley.",
+    "Player canon: Roric rescued Grimjaw, a baby crocolisk, in Stormwind after Aelindra slew the Sewer Beast. Rescue dramatized.",
+    "Cornelius was dead in the Grizzled Den. Finding him brought back grief for Brenn."
   ],
-  "next_story_handoff": "Kharanos, wearing guild colors. The Stolen Journal was completed at the start of Chapter II.",
-  "updated_through": "2026-12-20",
+  "next_story_handoff": "Level 11 in Kharanos with Grimjaw. Senir’s report awaits delivery to Senator Barin Redstone. Check outstanding errands before assuming completion.",
+  "updated_through": "2026-12-24",
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory."
 }

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="../../favicon.png">
+<title>1–60 Retribution Paladin Leveling Guide — Roric Stonehearth</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; min-height: 100%; }
+  body {
+    background: #0f1419 url('./roric-bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    color: #e8eef5;
+    line-height: 1.65;
+  }
+  .overlay {
+    background: rgba(10, 15, 22, 0.68);
+    min-height: 100vh;
+    padding: 2rem 1rem;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: rgba(18, 24, 32, 0.82);
+    border: 1px solid rgba(160, 175, 190, 0.28);
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.55);
+  }
+  h1 {
+    font-family: 'Palatino', 'Georgia', serif;
+    font-size: 2.6rem;
+    text-align: center;
+    color: #d4e0ea;
+    margin: 0 0 0.3rem 0;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+    letter-spacing: 0.5px;
+  }
+  .subtitle {
+    text-align: center;
+    font-style: italic;
+    color: #b0c0d0;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+  }
+  h2 {
+    color: #c5d5e5;
+    border-bottom: 1px solid rgba(180, 200, 220, 0.35);
+    padding-bottom: 0.4rem;
+    margin-top: 2.2rem;
+    font-size: 1.6rem;
+  }
+  p { margin: 0.9rem 0; }
+  .intro { font-size: 1.15rem; text-align: center; margin-bottom: 1.5rem; color: #d0dce8; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    background: rgba(0,0,0,0.28);
+  }
+  th, td {
+    padding: 0.55rem 0.8rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(160, 180, 200, 0.18);
+  }
+  th { color: #c8d8e8; font-weight: normal; width: 28%; }
+  .trp {
+    background: rgba(0,0,0,0.22);
+    padding: 1rem;
+    border-left: 3px solid #a8c0d8;
+    margin: 1rem 0;
+  }
+  .footer {
+    text-align: center;
+    margin-top: 3rem;
+    font-size: 0.9rem;
+    color: #90a0b0;
+    font-style: italic;
+  }
+  @media (max-width: 600px) {
+    .container { padding: 1.5rem 1rem; }
+    h1 { font-size: 2rem; }
+  }
+
+  a { color:#b8e8f8; }
+  strong { color:#d4e0ea; }
+  ul, ol { margin:.5rem 0 1rem 1.5rem;padding-left:.3rem; }
+  li { margin:.4rem 0; }
+  h3 { color:#c8d8e8; margin-top:1.6rem; }
+  .note { background:rgba(0,0,0,.25);border-left:4px solid #a8c0d8;padding:.8rem 1rem;margin:1rem 0; }
+  .build-summary { display:flex;flex-wrap:wrap;gap:.75rem;margin:1rem 0; }
+  .build-summary div { flex:1 1 130px;padding:1rem;background:rgba(0,0,0,.25);border:1px solid rgba(160,175,190,.3);border-radius:6px;text-align:center; }
+  .build-summary strong { display:block;font-size:1.7rem; }
+  .table-wrap { overflow-x:auto; }
+  .table-wrap th { width:auto; }
+  .guide-nav { font-size:.95rem;display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin-bottom:1.5rem; }
+  .guide-nav [aria-current="page"] { color:#d4e0ea;font-weight:bold;text-decoration:none; }
+  .source-list { font-size:.95rem; }
+</style>
+</head>
+<body>
+<div class="overlay"><main class="container">
+<nav class="guide-nav" aria-label="Paladin talent guides"><a href="./index.html">← Roric’s Character Sheet</a><a href="./paladin-leveling.html" aria-current="page">Retribution Leveling (1–60)</a><a href="./paladin-shockadin.html">Shockadin (DPS)</a><a href="./paladin-holy.html">Holy (Healing)</a></nav>
+<h1>1–60 Retribution Paladin Leveling Guide</h1>
+<div class="subtitle">Roric Stonehearth · Solo questing and dungeon DPS · WoW Forever</div>
+<p><strong>Plan:</strong> keep Roric in Retribution while leveling. At 60, reset his main specialization into <a href="./paladin-shockadin.html">Shockadin</a> and maintain a separate <a href="./paladin-holy.html">Holy healing build</a>. Retribution offers reliable weapon damage, mana sustain, and simple questing before the full Shockadin hybrid becomes available.</p>
+<div class="build-summary"><div>Holy<strong>12</strong></div><div>Protection<strong>8</strong></div><div>Retribution<strong>31</strong></div></div>
+<p class="note"><strong>First talent: Benediction 1/5 at level 10.</strong> Continue investing here through level 14. If Roric has the Talented Legacy perk, follow the same order using his available points earlier. The table assumes the ordinary one-point-per-level schedule from 10 to 60.</p>
+<h2>Talent progression</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Level</th><th scope="col">Tree</th><th scope="col">Talent</th><th scope="col">Rank after spending</th><th scope="col">Purpose</th></tr></thead><tbody><tr><td>10–14</td><td>Retribution</td><td>Benediction</td><td>5/5</td><td>Reduce the mana cost of instant abilities.</td></tr>
+<tr><td>15–16</td><td>Retribution</td><td>Improved Judgement</td><td>2/2</td><td>Less time between Judgements.</td></tr>
+<tr><td>17–19</td><td>Retribution</td><td>Sanctified Judgement</td><td>3/3</td><td>Restore mana through Judgement.</td></tr>
+<tr><td>20</td><td>Retribution</td><td>Seal of Command</td><td>1/1</td><td>Use with a slow two-handed weapon.</td></tr>
+<tr><td>21–22</td><td>Retribution</td><td>Pursuit of Justice</td><td>2/2</td><td>Travel and reposition more quickly.</td></tr>
+<tr><td>23–24</td><td>Retribution</td><td>Conviction</td><td>2/3</td><td>Begin increasing critical strike chance.</td></tr>
+<tr><td>25</td><td>Retribution</td><td>Sacred Arbiter</td><td>1/1</td><td>Improve Holy Strike.</td></tr>
+<tr><td>26–28</td><td>Retribution</td><td>Two-Handed Weapon Specialization</td><td>3/3</td><td>Improve two-handed damage.</td></tr>
+<tr><td>29</td><td>Retribution</td><td>Conviction</td><td>3/3</td><td>Finish the critical strike talent.</td></tr>
+<tr><td>30–32</td><td>Retribution</td><td>Vengeance</td><td>3/3</td><td>Build damage after critical strikes.</td></tr>
+<tr><td>33</td><td>Retribution</td><td>Repentance</td><td>1/1</td><td>Gain a control option.</td></tr>
+<tr><td>34</td><td>Retribution</td><td>Unyielding Faith</td><td>1/2</td><td>One defensive point before the final tier.</td></tr>
+<tr><td>35–39</td><td>Retribution</td><td>Champion of the Light</td><td>5/5</td><td>Gain spell damage from Intellect.</td></tr>
+<tr><td>40</td><td>Retribution</td><td>Unsealed Wrath</td><td>1/1</td><td>Complete the Retribution capstone.</td></tr>
+<tr><td>41–45</td><td>Holy</td><td>Divine Strength</td><td>5/5</td><td>Improve Strength.</td></tr>
+<tr><td>46–50</td><td>Holy</td><td>Improved Seals</td><td>5/5</td><td>Improve seal and Judgement damage.</td></tr>
+<tr><td>51–52</td><td>Holy</td><td>Holy Conduit</td><td>2/2</td><td>Reduce the cost of several Holy damage spells.</td></tr>
+<tr><td>53–57</td><td>Protection</td><td>Divine Intellect</td><td>5/5</td><td>Expand mana and support Intellect scaling.</td></tr>
+<tr><td>58–60</td><td>Protection</td><td>Precision</td><td>3/3</td><td>Improve chance to hit.</td></tr></tbody></table></div>
+<h2>Field routine</h2>
+<ul><li>Use a strong slow two-handed axe, mace, or sword that Roric has trained; upgrade it when practical.</li><li>Before level 20, maintain Seal of Righteousness. At level 20, choose Seal of Command for a slow weapon; keep Judgement and Holy Strike in regular use.</li><li>Keep an appropriate blessing and aura active. Use Consecration on multiple enemies when the mana and situation justify it.</li><li>Heal between or during fights as needed. Hammer of Justice can interrupt or create breathing room. Keep resurrection and group support spells trained for dungeons.</li><li>At level 40, unlock dual specialization if desired and start building Holy for dungeon healing. Continue the Retribution primary until 60.</li></ul>
+<h2>At level 60</h2><p>Replace the leveling build with Shockadin 21/0/30. Holy is the dedicated healer, not a requirement for solo leveling. Carry separate damage and healing gear if keeping both.</p>
+<h2>References</h2>
+<ul class="source-list"><li><a href="https://www.wowhead.com/forever/guide/classes/paladin/retribution/dps-leveling-tips">Wowhead — Retribution Paladin leveling, live Forever</a></li><li><a href="https://talentsforever.com/paladin/leveling/course/l/last-talents/">Talents Forever — final leveling points (confirms Precision 3/3)</a></li><li><a href="https://talentsforever.com/paladin/talents">Talents Forever — Paladin calculator</a></li></ul>
+<p class="note">This is a recommended plan, not a record of talents already learned or a live-tested speed-leveling benchmark. Recheck in-game after patches.</p>
+<footer class="footer">Roric Stonehearth · Progress over perfection.<br><a href="./index.html">Character sheet</a><br>WoW Forever 1.60.1 · Prepared December 24, 2026.
+<div class="ai-attribution" style="margin-top:1.5rem;padding-top:1rem;border-top:1px solid currentColor;opacity:.85;font-size:.85rem;line-height:1.5"><strong>AI Research and Editorial Assistance</strong><p style="margin:.55rem 0 0;text-align:left">This document was developed with research, editorial, and writing assistance from ChatGPT (OpenAI) and Grok (xAI). AI-generated material was reviewed, revised, and incorporated by the author. Historical and lore claims are supported by separately identified sources wherever available.</p></div>
+</footer>
+</main></div>
+<script src="../../reader-mode.js" defer></script>
+</body>
+</html>

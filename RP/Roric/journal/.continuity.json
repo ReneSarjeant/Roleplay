@@ -3,28 +3,27 @@
   "character": "Roric Stonehearth",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-24",
-    "title": "Chapter III — A Small Life Worth Saving",
-    "path": "RP/Roric/journal/2026-12-24/index.html"
+    "date": "2026-12-25",
+    "title": "Chapter IV — A Gift for Winter Veil",
+    "path": "RP/Roric/journal/2026-12-25/index.html"
   },
   "last_reconciled_session": {
-    "story_date": "2026-12-24",
+    "story_date": "2026-12-25",
     "sources": [
       "ForeverJournal",
       "Road to Sixty",
-      "Frostmane Hold screenshots",
-      "Player corrections"
+      "Dun Morogh screenshot"
     ],
-    "scope": "Through 16:29 ET. No dated handwritten note or matching combat log. Full chat unavailable."
+    "scope": "Through 12:15 ET. No matching combat log or dated handwritten note. Recheck prior quest list before continuing."
   },
   "last_known_position": {
     "zone": "Dun Morogh",
-    "location": "Kharanos near Thunderbrew Distillery",
-    "confidence": "Final coordinates consistent with inn area."
+    "location": "Outside Ironforge",
+    "confidence": "Final Road to Sixty coordinates near the gates."
   },
   "last_interaction": {
-    "name": "Apprentice Blacksmithing training, Kharanos",
-    "confidence": "Recorded 16:23 ET, last confirmed training."
+    "name": "Auction House purchase and equipment change in Ironforge",
+    "confidence": "Recorded after Redemption training, before returning to Dun Morogh."
   },
   "confirmed_completed_quests": [
     "Dwarven Outfitters",
@@ -83,15 +82,17 @@
     "Apprentice Mining 3/75, Find Minerals, Smelt Copper. Blacksmithing not yet learned in this chapter.",
     "Devotion Aura, Blessing of Might, Judgement, Seal of Righteousness.",
     "Level 6 training completed. Received Mid Life Aggro tabard by mail.",
-    "December 24: Level 11 at Frostmane Hold. Swords and two-handed swords, Journeyman Fishing, Apprentice Cooking, First Aid and Blacksmithing. Birchwood Maul."
+    "December 24: Level 11 at Frostmane Hold. Swords and two-handed swords, Journeyman Fishing, Apprentice Cooking, First Aid and Blacksmithing. Birchwood Maul.",
+    "December 25: Journeyman Blacksmithing 150, South Gate Pass into Loch Modan, level 12 at Helm’s Bed Lake, mining training and smelting tin and bronze. Rank 2 Blessing of Might, Holy Strike and Seal of the Crusader. Redemption in the Hall of Mysteries."
   ],
   "character_continuity": [
     "Former Ironforge Airfield mechanic. His nephew Brenn’s death on a caravan run led him to the Silver Hand. Brenn’s knife remains on the workshop shelf.",
     "Roric sees the value of Felix’s salvaged hardware. His promise to watch over the roads starts in Coldridge Valley.",
     "Player canon: Roric rescued Grimjaw, a baby crocolisk, in Stormwind after Aelindra slew the Sewer Beast. Rescue dramatized.",
-    "Cornelius was dead in the Grizzled Den. Finding him brought back grief for Brenn."
+    "Cornelius was dead in the Grizzled Den. Finding him brought back grief for Brenn.",
+    "Grimjaw traveled with Roric on Winter Veil. His reflections on Redemption and Brenn and the instructor dialogue are dramatized."
   ],
-  "next_story_handoff": "Level 11 in Kharanos with Grimjaw. Senir’s report awaits delivery to Senator Barin Redstone. Check outstanding errands before assuming completion.",
-  "updated_through": "2026-12-24",
+  "next_story_handoff": "Level 12 in Dun Morogh with Grimjaw. Check current quest records before assuming outstanding errands from December 24 are still active.",
+  "updated_through": "2026-12-25",
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory."
 }

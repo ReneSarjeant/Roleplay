@@ -3,33 +3,31 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-24",
-    "title": "The Patience of an Engineer",
-    "path": "RP/Aelindra/journal/2026-12-24/index.html"
+    "date": "2026-12-25",
+    "title": "A Ranger's Winter Veil",
+    "path": "RP/Aelindra/journal/2026-12-25/index.html"
   },
   "last_reconciled_session": {
     "live_dates": [
-      "2026-12-24"
+      "2026-12-25"
     ],
-    "story_date": "2026-12-24",
+    "story_date": "2026-12-25",
     "sources": [
-      "ForeverJournal (handwritten, quest, recipe and item records)",
+      "ForeverJournal",
       "Road to Sixty",
-      "QuestieTrace (session metadata only)",
-      "Spoken location lore",
-      "Available screenshots",
-      "Player-confirmed eastern Plaguelands farming",
-      "Player-approved story and artwork"
+      "Chat log",
+      "Lion’s Pride screenshots",
+      "Author confirmation"
     ],
-    "scope": "Goldshire to Three Corners, Alterac Mountains, Chillwind Camp, eastern Plaguelands hunting and Gahrron's Withering, second Three Corners visit, repeated checks in Everlook and overnight at Stonefire Tavern. No matching December 24 combat log; QuestieTrace encoded events not decoded. Receipt/use of Powerful Seaforium Charge schematic not verified; illustration is an artistic reconstruction."
+    "scope": "Ironforge through overnight in Everlook. No matching combat log. Dialogue dramatized."
   },
   "last_known_position": {
-    "zone": "Stonefire Tavern, Ironforge, Dun Morogh",
-    "confidence": "Handwritten ForeverJournal note at 16:44:58 ET; Road to Sixty logout at 16:45:28 ET in Ironforge."
+    "zone": "Everlook, Winterspring",
+    "confidence": "Road to Sixty final logout and author confirmation."
   },
   "last_interaction": {
-    "name": "Closing note at Stonefire Tavern: Spending the night at the Stonefire Tavran in Ironforge to get an early start on hunting tomorrow. Lots of peope beginning to haunt my hunting grounds.",
-    "time_local": "2026-12-24 16:44:58 ET"
+    "name": "Sammie stayed close when Aelindra tossed a pebble in Everlook.",
+    "time_local": "2026-12-25 18:46:46 ET"
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -702,7 +700,8 @@
     "Dec 21: Friendly with Azeroth Commerce Authority. Learned Minor Recombobulator. Three Stratholme runs, two Rivendare kills.",
     "December 22 — Learned nine engineering schematics and received Seal of the Dawn.",
     "December 23 — Honored with the Azeroth Commerce Authority and Argent Dawn; thirty Merchant’s Favors from three completed artisan contracts. First successful Scholomance expedition, including Kirtonos, Rattlegore, Ras Frostwhisper and Darkmaster Gandling. Headmaster’s Records and a green Winter Veil hat recovered. Purchased Cutthroat’s Signet from Pix Xizzix for 75 Tarnished Undermine Reals; delivered plague records.",
-    "December 24 — 26 A Sealed Crate turn-ins to Marcy Baker (12 early, 14 later); learned Compact Critter Carrier and Powerful Anti-Venom; turned in Corruptor’s and Invader’s Scourgestones; acquired Engineering Certification at 08:58:38 ET. Farmed Ironweb Silk and bear leather in eastern Plaguelands per author; Pristine Hides and Engraved Bracers of the Bandit recorded. Schematic: Powerful Seaforium Charge sought from Xizzer Fizzbolt, purchase not verified."
+    "December 24 — 26 A Sealed Crate turn-ins to Marcy Baker (12 early, 14 later); learned Compact Critter Carrier and Powerful Anti-Venom; turned in Corruptor’s and Invader’s Scourgestones; acquired Engineering Certification at 08:58:38 ET. Farmed Ironweb Silk and bear leather in eastern Plaguelands per author; Pristine Hides and Engraved Bracers of the Bandit recorded. Schematic: Powerful Seaforium Charge sought from Xizzer Fizzbolt, purchase not verified.",
+    "December 25 — Hunted near the Weeping Cave with Sylthara. Six A Sealed Crate deliveries at Three Corners earned 95 Merchant’s Favor. Learned Wicked Smoothie. Two Everlook visits separated by Winter Veil at the Lion’s Pride Inn."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -765,19 +764,20 @@
     "December 20 — Sylthara accompanied Aelindra. Remember Arafel Starwind and their extended conversation about hunter tactics.",
     "Felthara killed Rivendare in the last run. Stabled in Ironforge with Ulbrek Firehand. Thalendir present. Stable dialogue imagined.",
     "December 23 — Sylthara and little Sammie accompanied Aelindra on the outdoor hunt. Stratholme Living party: Venora Azuresol, Lykant Lunarglow, Elovastus Highvale and Lil Mae. Felthara fell in the Scarlet stronghold, was revived, and fought through Willey, Galford and Balnazzar; 14:52 ET victory screenshot verified. Scholomance party: Ceridwyn Silverleaf, Daezuna Darkshade, Sorrow Slough and Zeke Rockenstone. Both cats returned safely; closing note places Aelindra at Lion’s Pride Inn. Thalendir Duskfang was added to the approved illustration artistically, not established by the original screenshot.",
-    "December 24 — Aelindra acquired the Engineering Certification, a significant personal milestone as a Ranger and artisan. Her approved illustration depicts Sylthara and Sammie beside her at Xizzer's workshop; companion placement there is artistic. Crowded hunting grounds motivate an early start from Stonefire Tavern."
+    "December 24 — Aelindra acquired the Engineering Certification, a significant personal milestone as a Ranger and artisan. Her approved illustration depicts Sylthara and Sammie beside her at Xizzer's workshop; companion placement there is artistic. Crowded hunting grounds motivate an early start from Stonefire Tavern.",
+    "December 25 — Aelindra knelt to ask Sylthara’s forgiveness after a fight. Sylthara leaned in. Sammie accompanied them. The Goldshire entry preceded the return to Winterspring."
   ],
-  "next_story_handoff": "Begin at Stonefire Tavern, Ironforge, unless new records show otherwise. Aelindra obtained Engineering Certification (08:58:38 ET), taught recipes Compact Critter Carrier and Powerful Anti-Venom, completed 26 crates and two scourgestone turn-ins; verify whether title was redeemed/equipped and whether Powerful Seaforium Charge was purchased or learned. She plans an early hunt because her Plaguelands grounds are growing crowded. Check new journal/logs before narrating.",
+  "next_story_handoff": "Begin in Everlook, Winterspring. Aelindra returned by teleporter after writing her Goldshire note. Check for Powerful Seaforium Charge schematic acquisition before assuming success.",
   "updated_through": {
-    "story_date": "2026-12-24",
-    "quest_records": "December 24 session through 16:45:28 ET; quest turn-ins independently matched in ForeverJournal and Road to Sixty"
+    "story_date": "2026-12-25",
+    "quest_records": "Six A Sealed Crate completions confirmed by journal and chat."
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 24 story complete.",
+  "status": "December 25 story complete.",
   "next_session_review": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "timezone": "America/New_York",
     "status": "awaiting new session evidence",
-    "prior_published_through": "2026-12-24"
+    "prior_published_through": "2026-12-25"
   }
 }

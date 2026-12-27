@@ -3,31 +3,33 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-25",
-    "title": "A Ranger's Winter Veil",
-    "path": "RP/Aelindra/journal/2026-12-25/index.html"
+    "date": "2026-12-26",
+    "title": "Fourteen Was Enough",
+    "path": "RP/Aelindra/journal/2026-12-26/index.html"
   },
   "last_reconciled_session": {
     "live_dates": [
-      "2026-12-25"
+      "2026-12-26"
     ],
-    "story_date": "2026-12-25",
+    "story_date": "2026-12-26",
     "sources": [
       "ForeverJournal",
       "Road to Sixty",
       "Chat log",
-      "Lion’s Pride screenshots",
+      "WoWCombatLog-122626_131103.txt",
+      "WoWCombatLog-122626_145035.txt",
       "Author confirmation"
     ],
-    "scope": "Ironforge through overnight in Everlook. No matching combat log. Dialogue dramatized."
+    "scope": "Everlook before dawn, Plaguelands hunt, Light's Hope Chapel, both sides of Stratholme, Ironforge and return to Everlook. Combat logs confirm 17 boss victories, one Aelindra death and two Felthara deaths. Dialogue and illustration dramatized."
   },
   "last_known_position": {
     "zone": "Everlook, Winterspring",
-    "confidence": "Road to Sixty final logout and author confirmation."
+    "time_local": "2026-12-26 16:32:58 ET",
+    "confidence": "Final recorded Road to Sixty logout and author's confirmation of camp in Winterspring."
   },
   "last_interaction": {
-    "name": "Sammie stayed close when Aelindra tossed a pebble in Everlook.",
-    "time_local": "2026-12-25 18:46:46 ET"
+    "name": "Thanked the undead-side party and shared the Beaststalker's Pants acquisition with Mid Life Aggro.",
+    "time_local": "2026-12-26 15:35:17 ET"
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -546,7 +548,8 @@
     "Scourge: Undead Menace or Misunderstood?",
     "A Study of the Light",
     "The Flesh Does Not Lie",
-    "The Active Agent"
+    "The Active Agent",
+    "The Great Ezra Grimm"
   ],
   "confirmed_accepted_not_completed": [
     "Oh Brother...",
@@ -580,7 +583,8 @@
     "In Demand - Blackrock Legal Records",
     "Barov Family Fortune",
     "A Plague Upon Thee",
-    "Jail Break!"
+    "Jail Break!",
+    "Plagued Hatchlings"
   ],
   "quest_status_needs_recheck": [
     "Wetlands Excavation Site cleared November 15. Recheck the separate In Search of the Excavation Team quest state.",
@@ -606,7 +610,8 @@
     "December 9: Sunderbark objective accepted; completion not established. Ketharas's untainted seeds, owl eggs and spare-part delivery accepted; precise quest titles and completion need recheck. Chat and combat logs unavailable.",
     "December 10: Sunderbark, seeds, eggs, spare part completed; Praise and You're Hired! accepted, completion unverified. Primary chat and combat logs inaccessible.",
     "December 23: three artisan contracts fulfilled and plague records delivered to Pix Xizzix per approved story. Fire Protection Potions delivered to Durganon and Greater Fire Protection Potions to Gorzeeki Wildeyes; recheck exact quest IDs/titles and Marcy Baker’s contract, separate Felcloth Boots writ delivery to Egan, and any remaining writ materials. Do not mark exact quest completions without matching quest records.",
-    "December 24 — Powerful Seaforium Charge purchase/learning is not confirmed. No contemporaneous combat log; QuestieTrace compressed events not decoded. Recheck outstanding writs from prior days."
+    "December 26 resolves prior schematic uncertainty: learned Powerful Seaforium Charge at 04:29 ET after an Auction House purchase, confirmed by chat, Road to Sixty and author. Recheck outstanding writs from prior days.",
+    "December 26 — Plagued Hatchlings accepted, completion unverified. Jail Break! still outstanding per Aelindra’s guild conversation."
   ],
   "confirmed_progress": [
     "Joined Mid Life Aggro",
@@ -701,7 +706,8 @@
     "December 22 — Learned nine engineering schematics and received Seal of the Dawn.",
     "December 23 — Honored with the Azeroth Commerce Authority and Argent Dawn; thirty Merchant’s Favors from three completed artisan contracts. First successful Scholomance expedition, including Kirtonos, Rattlegore, Ras Frostwhisper and Darkmaster Gandling. Headmaster’s Records and a green Winter Veil hat recovered. Purchased Cutthroat’s Signet from Pix Xizzix for 75 Tarnished Undermine Reals; delivered plague records.",
     "December 24 — 26 A Sealed Crate turn-ins to Marcy Baker (12 early, 14 later); learned Compact Critter Carrier and Powerful Anti-Venom; turned in Corruptor’s and Invader’s Scourgestones; acquired Engineering Certification at 08:58:38 ET. Farmed Ironweb Silk and bear leather in eastern Plaguelands per author; Pristine Hides and Engraved Bracers of the Bandit recorded. Schematic: Powerful Seaforium Charge sought from Xizzer Fizzbolt, purchase not verified.",
-    "December 25 — Hunted near the Weeping Cave with Sylthara. Six A Sealed Crate deliveries at Three Corners earned 95 Merchant’s Favor. Learned Wicked Smoothie. Two Everlook visits separated by Winter Veil at the Lion’s Pride Inn."
+    "December 25 — Hunted near the Weeping Cave with Sylthara. Six A Sealed Crate deliveries at Three Corners earned 95 Merchant’s Favor. Learned Wicked Smoothie. Two Everlook visits separated by Winter Veil at the Lion’s Pride Inn.",
+    "December 26 — Learned Powerful Seaforium Charge in Everlook at 04:29 ET after purchasing its schematic at the Auction House. Farmed hides and silks in the Plaguelands, completed The Great Ezra Grimm for Smokey’s Lighter, accepted Plagued Hatchlings, defeated nine Scarlet-side and eight undead-side Stratholme bosses. First recorded Stonespine victory. Won Beaststalker's Pants from Baron Rivendare with a Need roll of 14 at 15:33 ET; needed for Tier 0.5 upgrade. No upgrade completion established."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -765,19 +771,20 @@
     "Felthara killed Rivendare in the last run. Stabled in Ironforge with Ulbrek Firehand. Thalendir present. Stable dialogue imagined.",
     "December 23 — Sylthara and little Sammie accompanied Aelindra on the outdoor hunt. Stratholme Living party: Venora Azuresol, Lykant Lunarglow, Elovastus Highvale and Lil Mae. Felthara fell in the Scarlet stronghold, was revived, and fought through Willey, Galford and Balnazzar; 14:52 ET victory screenshot verified. Scholomance party: Ceridwyn Silverleaf, Daezuna Darkshade, Sorrow Slough and Zeke Rockenstone. Both cats returned safely; closing note places Aelindra at Lion’s Pride Inn. Thalendir Duskfang was added to the approved illustration artistically, not established by the original screenshot.",
     "December 24 — Aelindra acquired the Engineering Certification, a significant personal milestone as a Ranger and artisan. Her approved illustration depicts Sylthara and Sammie beside her at Xizzer's workshop; companion placement there is artistic. Crowded hunting grounds motivate an early start from Stonefire Tavern.",
-    "December 25 — Aelindra knelt to ask Sylthara’s forgiveness after a fight. Sylthara leaned in. Sammie accompanied them. The Goldshire entry preceded the return to Winterspring."
+    "December 25 — Aelindra knelt to ask Sylthara’s forgiveness after a fight. Sylthara leaned in. Sammie accompanied them. The Goldshire entry preceded the return to Winterspring.",
+    "December 26 — Felthara fell at 15:08 to a Rockwing Screecher and at 15:16 to a Thuzadin Shadowcaster; revived and fought through Baron Rivendare. Additional Thuzadin forces joined the second encounter; exact pull cause uncertain. Aelindra died to a Crimson Gallant during the Scarlet-side run. Undead-side party: Mina Sunlace, Melindhra Moonclaw, Loralei Moonfable and New Cifer. Excited about winning Beaststalker's Pants. Returning to Everlook to seek a merchant-priced schematic copy to resell and recover gold spent at the Auction House; author's confirmation."
   ],
-  "next_story_handoff": "Begin in Everlook, Winterspring. Aelindra returned by teleporter after writing her Goldshire note. Check for Powerful Seaforium Charge schematic acquisition before assuming success.",
+  "next_story_handoff": "Begin camped near Everlook in Winterspring. Powerful Seaforium Charge is learned; she is still watching Xizzer Fizzbolt for a lower-priced copy to resell and recoup her Auction House expenditure. Beaststalker's Pants won December 26; verify the Tier 0.5 upgrade quest progress separately. Felthara survived the day despite two deaths and revivals. Plagued Hatchlings and Jail Break! remain outstanding.",
   "updated_through": {
-    "story_date": "2026-12-25",
-    "quest_records": "Six A Sealed Crate completions confirmed by journal and chat."
+    "story_date": "2026-12-26",
+    "quest_records": "The Great Ezra Grimm completed and Plagued Hatchlings accepted."
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 25 story complete.",
+  "status": "December 26 story complete.",
   "next_session_review": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "timezone": "America/New_York",
     "status": "awaiting new session evidence",
-    "prior_published_through": "2026-12-25"
+    "prior_published_through": "2026-12-26"
   }
 }

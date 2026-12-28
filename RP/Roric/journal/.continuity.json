@@ -3,34 +3,34 @@
   "character": "Roric Stonehearth",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-26",
-    "title": "Chapter V — The Pilot Who Never Returned",
-    "path": "RP/Roric/journal/2026-12-26/index.html"
+    "date": "2026-12-27",
+    "title": "Chapter VI — A Knight, a Jar of Snow, and a Sack of Ears",
+    "path": "RP/Roric/journal/2026-12-27/index.html"
   },
   "last_reconciled_session": {
-    "story_date": "2026-12-26",
+    "story_date": "2026-12-27",
     "live_dates": [
-      "2026-12-26"
+      "2026-12-27"
     ],
     "sources": [
-      "ForeverJournal handwritten note and milestone",
-      "Road to Sixty",
-      "Chat log",
-      "Spoken quest and place reference",
-      "North Gate Outpost and level 13 screenshots"
+      "ForeverJournal handwritten note and character/account records",
+      "Road to Sixty character and account records",
+      "WoWChatLog.txt and BetterForeverChat",
+      "Spoken quest and place references",
+      "Grizzlepaw Ridge screenshot"
     ],
-    "scope": "16:33–17:13 ET. From Dun Morogh through North Gate Outpost and Loch Modan to Stormwind, then hearthstone return to Thelsamar. The day's combat logs cover Aelindra's earlier Stratholme sessions only; no standalone log overlaps Roric's play."
+    "scope": "16:26–17:30 ET. Started in Thelsamar; four gryphon courier turn-ins via Ironforge and Thelsamar; hunted Tunnel Rat kobolds and wildlife, mined copper, fished at a hut on the western shore of The Loch, then explored Grizzlepaw Ridge and returned toward Thelsamar. Aelindra's December 27 combat log ended at 15:59 ET, before this session. No overlapping separate combat log."
   },
   "last_known_position": {
     "zone": "Loch Modan",
-    "location": "Stoutlager Inn, Thelsamar",
-    "time_local": "2026-12-26 17:13:20 ET",
-    "confidence": "Handwritten journal records hearthstone set to Stoutlager Inn; chat confirms home and hearthstone return, Road to Sixty confirms final logout."
+    "location": "Thelsamar; likely Stoutlager Inn",
+    "time_local": "2026-12-27 17:29:44 ET",
+    "confidence": "Final Road to Sixty coordinates closely match the start at Thelsamar; Roric made a cosy spot for Grimjaw at 17:29:09. Hearthstone home established December 26. No handwritten closing note, so the inn is inferred rather than confirmed."
   },
   "last_interaction": {
-    "name": "Delivered Mountaineer Stormpike's shield request to Furen Longbeard in Stormwind.",
-    "time_local": "2026-12-26 17:09:42 ET",
-    "confidence": "Quest completion in chat and Road to Sixty; subsequently returned to Thelsamar."
+    "name": "Made a cosy spot for Grimjaw (baby crocolisk) to curl up; Grimjaw stayed close.",
+    "time_local": "2026-12-27 17:29:09 ET",
+    "confidence": "Recorded emote in live chat and BetterForeverChat."
   },
   "confirmed_completed_quests": [
     "Dwarven Outfitters",
@@ -73,7 +73,11 @@
     "The Lost Pilot",
     "A Pilot's Revenge",
     "Stout to Kadrell",
-    "Stormpike's Order"
+    "Stormpike's Order",
+    "Honor Students",
+    "Ride to Ironforge",
+    "Gryth Thurden",
+    "Return to Brock"
   ],
   "confirmed_accepted_not_completed": [
     "Senir’s report to Ironforge",
@@ -83,11 +87,15 @@
     "Shimmerweed",
     "Rejold’s hunting request",
     "Filthy Paws",
-    "Rat Catching"
+    "Rat Catching",
+    "Thelsamar Blood Sausages",
+    "Snowbound",
+    "Ironband's Excavation"
   ],
   "quest_status_needs_recheck": [
     "Return to Bellowfiz",
-    "Frosthowl"
+    "Frosthowl",
+    "December 27: Rat Catching progressed (Tunnel Rat ears recovered); no turn-in established. Filthy Paws, Thelsamar Blood Sausages, Snowbound and Ironband's Excavation not verified completed; no evidence that Roric actually gathered snow or visited the excavation."
   ],
   "confirmed_progress": [
     "Level 5, 11 turn-ins, 60 kills, 0 recorded deaths.",
@@ -96,7 +104,8 @@
     "Level 6 training completed. Received Mid Life Aggro tabard by mail.",
     "December 24: Level 11 at Frostmane Hold. Swords and two-handed swords, Journeyman Fishing, Apprentice Cooking, First Aid and Blacksmithing. Birchwood Maul.",
     "December 25: Journeyman Blacksmithing 150, South Gate Pass into Loch Modan, level 12 at Helm’s Bed Lake, mining training and smelting tin and bronze. Rank 2 Blessing of Might, Holy Strike and Seal of the Crusader. Redemption in the Hall of Mysteries.",
-    "December 26: Discovered North Gate Outpost and completed Explore Dun Morogh achievement. Found Mori Hildelve and recovered his journal and Siege Brigade Vest; defeated Mangeclaw and received Craftsman's Dagger. Reached level 13 at 16:49:17 ET after slaying Scarred Crag Boar. Mining 69, Two-Handed Maces 60. Passed into Loch Modan, discovered Algaz Station and Silver Stream Mine. Completed Stout to Kadrell and Stormpike's Order. Set Stoutlager Inn as hearthstone home."
+    "December 26: Discovered North Gate Outpost and completed Explore Dun Morogh achievement. Found Mori Hildelve and recovered his journal and Siege Brigade Vest; defeated Mangeclaw and received Craftsman's Dagger. Reached level 13 at 16:49:17 ET after slaying Scarred Crag Boar. Mining 69, Two-Handed Maces 60. Passed into Loch Modan, discovered Algaz Station and Silver Stream Mine. Completed Stout to Kadrell and Stormpike's Order. Set Stoutlager Inn as hearthstone home.",
+    "December 27: remained level 13. Completed Honor Students, Ride to Ironforge, Gryth Thurden, and Return to Brock (delivered honorary picks at 16:43:22 ET). Accepted Thelsamar Blood Sausages, Snowbound (ceramic jar received), and Ironband's Excavation. First Aid 30, Fishing 112, Mining 72, Defense 64 per chat. Recovered Rodentia Flint Axe, Hunting Bow, Tigerseye and Pyrite. Discovered The Loch and Grizzlepaw Ridge. Handwritten note at 17:06:17 ET: stopped at the fisherman's hut to fish in the Loch."
   ],
   "character_continuity": [
     "Former Ironforge Airfield mechanic. His nephew Brenn’s death on a caravan run led him to the Silver Hand. Brenn’s knife remains on the workshop shelf.",
@@ -104,9 +113,10 @@
     "Player canon: Roric rescued Grimjaw, a baby crocolisk, in Stormwind after Aelindra slew the Sewer Beast. Rescue dramatized.",
     "Cornelius was dead in the Grizzled Den. Finding him brought back grief for Brenn.",
     "Grimjaw traveled with Roric on Winter Veil. His reflections on Redemption and Brenn and the instructor dialogue are dramatized.",
-    "December 26 — Grimjaw accompanied Roric. The siege engine at North Gate Outpost recalls his former airfield work; Hildelve's death brings back his grief for Brenn. Roric fulfilled Hildelve's last request by defeating Mangeclaw. His thoughts and dialogue are dramatized; North Gate illustration is a recreation of the screenshot."
+    "December 26 — Grimjaw accompanied Roric. The siege engine at North Gate Outpost recalls his former airfield work; Hildelve's death brings back his grief for Brenn. Roric fulfilled Hildelve's last request by defeating Mangeclaw. His thoughts and dialogue are dramatized; North Gate illustration is a recreation of the screenshot.",
+    "December 27 — Grimjaw accompanied Roric and is visible beside him and the defeated Grizzled Black Bear in the 17:21:10 ET screenshot. Roric tossed a pebble for Grimjaw, spotted a campfire from his gryphon, thanked an unidentified helpful adventurer, and made a cosy spot for Grimjaw before ending the day. His frustration with mundane sausage, snow, and rat-catching tasks and the irony of being taught air travel are approved literary embellishments. The Old Knight of Grizzlepaw Ridge is a screenshot-inspired illustration, not a literal capture."
   ],
-  "next_story_handoff": "Begin level 13 at the Stoutlager Inn in Thelsamar with Grimjaw. Filthy Paws and Rat Catching were accepted and remain outstanding; prior outstanding errands require recheck. Stormpike's Order delivered in Stormwind and Stout to Kadrell complete.",
-  "updated_through": "2026-12-26",
+  "next_story_handoff": "Begin level 13 at Thelsamar, likely the Stoutlager Inn; confirm with next recorded position. Grimjaw remains his companion. Thelsamar Blood Sausages, Snowbound, Ironband's Excavation, Filthy Paws and Rat Catching accepted but not completed in the reviewed record. Honorary Picks chain finished. Verify earlier outstanding quests separately. Fishing at the western-shore hut is an established preference.",
+  "updated_through": "2026-12-27",
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory."
 }

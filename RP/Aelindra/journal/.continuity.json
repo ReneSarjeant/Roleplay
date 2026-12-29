@@ -3,32 +3,35 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-27",
-    "title": "Of Wind, Ash, and Fellowship",
-    "path": "RP/Aelindra/journal/2026-12-27/index.html"
+    "date": "2026-12-28",
+    "title": "The Dragon Behind the Crown",
+    "path": "RP/Aelindra/journal/2026-12-28/index.html"
   },
   "last_reconciled_session": {
+    "story_date": "2026-12-28",
     "live_dates": [
-      "2026-12-27"
+      "2026-12-28"
     ],
-    "story_date": "2026-12-27",
     "sources": [
-      "ForeverJournal handwritten entry and both records",
+      "ForeverJournal handwritten notes and both character/account records",
       "Road to Sixty",
-      "Chat log",
-      "December 27 combat logs",
-      "Spoken lore"
+      "WoWChatLog.txt and BetterForeverChat",
+      "December 28 BRD combat log",
+      "Spoken quest and place lore",
+      "Manufactory victory screenshot 13:37:24 ET and Felthara reference"
     ],
-    "scope": "Morning hunt with Sylthara in the Western Plaguelands, Zephras Isle, Stratholme (10 boss victories, 12:09–13:08 ET), Stormwind, Scholomance (11 boss victories, 14:19–15:56 ET; two failed encounters), Chillwind, likely Goldshire. No Aelindra screenshot dated December 27; approved illustration based on earlier verified screenshots."
+    "scope": "04:37:26–15:56:07 ET. Morning Everlook and Eastern Plaguelands hunt with Sylthara; accepted An Earnest Proposition; Blackrock Depths party with Felthara, four confirmed boss victories and successful Jail Break! (completed 14:11:51 ET); Stormwind Rendezvous, The Great Masquerade, Windsor's death and Onyxia's escape; traveled to Winterspring, climbed the hills behind the Cavern of Mazthoril to reach Haleh; completed The Dragon's Eye and accepted Drakefire Amulet; returned to Lion's Pride Inn per handwritten note."
   },
   "last_known_position": {
-    "zone": "Likely Lion's Pride Inn, Goldshire, Elwynn Forest",
-    "time_local": "2026-12-27 16:23:40 ET",
-    "confidence": "High inference from the hearthstone at 16:23:27, Road to Sixty coordinates immediately afterward, and Tarly Shadowstone bedtime lore at 16:24:16. No handwritten closing note; actual logout location not explicitly verified."
+    "zone": "Elwynn Forest",
+    "location": "Lion's Pride Inn, Goldshire",
+    "time_local": "2026-12-28 15:56:07 ET",
+    "confidence": "Handwritten ForeverJournal closing note: ‘Ended day at Lion's Inn.’ This is the recorded story ending, not necessarily the next login position."
   },
   "last_interaction": {
-    "name": "Thanked Scholomance companions: 'Fun run'; final hearthstone emote and bedtime lore followed.",
-    "time_local": "2026-12-27 15:57:34 ET"
+    "name": "Haleh received Fragment of the Dragon's Eye at 15:16:10 ET and assigned Drakefire Amulet at 15:17:02; Aelindra informed guild of plans for Lower and then Upper Blackrock Spire at 15:22:02.",
+    "time_local": "2026-12-28 15:22:02 ET",
+    "confidence": "Quest completions/acceptances and guild chat confirmed; no subsequent meaningful interaction established before the handwritten closing note."
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -550,7 +553,11 @@
     "The Active Agent",
     "The Great Ezra Grimm",
     "Aurius' Reckoning",
-    "Barov Family Fortune"
+    "Barov Family Fortune",
+    "Jail Break!",
+    "Stormwind Rendezvous",
+    "The Great Masquerade",
+    "The Dragon's Eye"
   ],
   "confirmed_accepted_not_completed": [
     "Oh Brother...",
@@ -583,8 +590,9 @@
     "Craftsman's Writ: Masterwork Target Dummy",
     "In Demand - Blackrock Legal Records",
     "A Plague Upon Thee",
-    "Jail Break!",
-    "Plagued Hatchlings"
+    "Plagued Hatchlings",
+    "An Earnest Proposition",
+    "Drakefire Amulet"
   ],
   "quest_status_needs_recheck": [
     "Wetlands Excavation Site cleared November 15. Recheck the separate In Search of the Excavation Team quest state.",
@@ -612,7 +620,8 @@
     "December 23: three artisan contracts fulfilled and plague records delivered to Pix Xizzix per approved story. Fire Protection Potions delivered to Durganon and Greater Fire Protection Potions to Gorzeeki Wildeyes; recheck exact quest IDs/titles and Marcy Baker’s contract, separate Felcloth Boots writ delivery to Egan, and any remaining writ materials. Do not mark exact quest completions without matching quest records.",
     "December 26 resolves prior schematic uncertainty: learned Powerful Seaforium Charge at 04:29 ET after an Auction House purchase, confirmed by chat, Road to Sixty and author. Recheck outstanding writs from prior days.",
     "December 26 — Plagued Hatchlings accepted, completion unverified. Jail Break! still outstanding per Aelindra’s guild conversation.",
-    "December 27 — Barov Family Fortune and Aurius' Reckoning completed. Plagued Hatchlings and Jail Break! remain outstanding; Beaststalker's Boots and Pants acquired but no Tier 0.5 upgrade completion verified. Exact boot enchant application unverified."
+    "December 27 — Barov Family Fortune and Aurius' Reckoning completed. Plagued Hatchlings and Jail Break! remain outstanding; Beaststalker's Boots and Pants acquired but no Tier 0.5 upgrade completion verified. Exact boot enchant application unverified.",
+    "December 28 resolves prior Jail Break! uncertainty: completed at 14:11:51 ET; Stormwind Rendezvous, The Great Masquerade, and The Dragon's Eye also confirmed completed. Drakefire Amulet accepted but General Drakkisath's blood not obtained. An Earnest Proposition accepted at 07:50:45; turn-in and Tier 0.5 upgrade unverified. Plagued Hatchlings remains pending. Morning journal explicitly identifies Eastern Plaguelands as hunting grounds; two automatic death records separately identify Western Plaguelands (Andorhal 04:56:23 and Weeping Cave 06:14:02). Do not conflate these with hunting location. The author confirmed the Mazthoril approach was over the hills behind the cavern, not through it."
   ],
   "confirmed_progress": [
     "Joined Mid Life Aggro",
@@ -709,7 +718,8 @@
     "December 24 — 26 A Sealed Crate turn-ins to Marcy Baker (12 early, 14 later); learned Compact Critter Carrier and Powerful Anti-Venom; turned in Corruptor’s and Invader’s Scourgestones; acquired Engineering Certification at 08:58:38 ET. Farmed Ironweb Silk and bear leather in eastern Plaguelands per author; Pristine Hides and Engraved Bracers of the Bandit recorded. Schematic: Powerful Seaforium Charge sought from Xizzer Fizzbolt, purchase not verified.",
     "December 25 — Hunted near the Weeping Cave with Sylthara. Six A Sealed Crate deliveries at Three Corners earned 95 Merchant’s Favor. Learned Wicked Smoothie. Two Everlook visits separated by Winter Veil at the Lion’s Pride Inn.",
     "December 26 — Learned Powerful Seaforium Charge in Everlook at 04:29 ET after purchasing its schematic at the Auction House. Farmed hides and silks in the Plaguelands, completed The Great Ezra Grimm for Smokey’s Lighter, accepted Plagued Hatchlings, defeated nine Scarlet-side and eight undead-side Stratholme bosses. First recorded Stonespine victory. Won Beaststalker's Pants from Baron Rivendare with a Need roll of 14 at 15:33 ET; needed for Tier 0.5 upgrade. No upgrade completion established.",
-    "December 27 — Swift Umber Greatstrider deferred at 180 gold, not purchased. Beaststalker's Boots won from Nerub'enkan with Need roll 26 at 12:38:47 ET. Aurius' Reckoning completed for Will of the Martyr at 13:08:59 and Barov Family Fortune at 16:02:52. Additional repeat scourgestone turn-ins to Argent Officer Pureheart. Ten Stratholme boss victories and eleven Scholomance boss victories; Aelindra fell twice and Felthara fell twice in Scholomance, both recovered."
+    "December 27 — Swift Umber Greatstrider deferred at 180 gold, not purchased. Beaststalker's Boots won from Nerub'enkan with Need roll 26 at 12:38:47 ET. Aurius' Reckoning completed for Will of the Martyr at 13:08:59 and Barov Family Fortune at 16:02:52. Additional repeat scourgestone turn-ins to Argent Officer Pureheart. Ten Stratholme boss victories and eleven Scholomance boss victories; Aelindra fell twice and Felthara fell twice in Scholomance, both recovered.",
+    "December 28 — An Earnest Proposition accepted 07:50:45 ET. Four confirmed Blackrock Depths victories: Ring of Law (12:59:01), General Angerforge (13:28:55), Golem Lord Argelmach (13:37:22), and Lord Roccor (13:56:50). Jail Break! accepted (13:40:39), escort escaped (14:04:22), turned in (14:11:51). Stormwind Rendezvous completed 14:27:29, The Great Masquerade completed 14:37:07, The Dragon's Eye completed 15:16:10. Drakefire Amulet accepted 15:17:02, outstanding. Level 60."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -775,19 +785,20 @@
     "December 24 — Aelindra acquired the Engineering Certification, a significant personal milestone as a Ranger and artisan. Her approved illustration depicts Sylthara and Sammie beside her at Xizzer's workshop; companion placement there is artistic. Crowded hunting grounds motivate an early start from Stonefire Tavern.",
     "December 25 — Aelindra knelt to ask Sylthara’s forgiveness after a fight. Sylthara leaned in. Sammie accompanied them. The Goldshire entry preceded the return to Winterspring.",
     "December 26 — Felthara fell at 15:08 to a Rockwing Screecher and at 15:16 to a Thuzadin Shadowcaster; revived and fought through Baron Rivendare. Additional Thuzadin forces joined the second encounter; exact pull cause uncertain. Aelindra died to a Crimson Gallant during the Scarlet-side run. Undead-side party: Mina Sunlace, Melindhra Moonclaw, Loralei Moonfable and New Cifer. Excited about winning Beaststalker's Pants. Returning to Everlook to seek a merchant-priced schematic copy to resell and recover gold spent at the Auction House; author's confirmation.",
-    "December 27 — Greeted Oakos and teased Officer Katrana; discussed the agility weapon enchant with Essie and Sunshine. Sylthara and Sammie accompanied the morning adventures, Felthara the dungeon parties. Stratholme companions Trac Skye, Arn Coalbiter, Thalyssra Evenshade and Autumn Ruse; Scholomance companions Stellanora Spellweaver, Mithia Fury, Azradan Telguard and Dia Alhambra. Aelindra helped Aloroman Hillmont locate guild recruitment channels; joining not verified. Kokori Duskthorn assisted with boot enchant discussion and trade; exact application unverified. Aelindra fell at 14:44:12 and 15:19:19; Felthara at 14:49:24 and 14:56:08, revived and fought through the end. Goldshire ending inferred; approved illustration is a reconstruction based on older character screenshots."
+    "December 27 — Greeted Oakos and teased Officer Katrana; discussed the agility weapon enchant with Essie and Sunshine. Sylthara and Sammie accompanied the morning adventures, Felthara the dungeon parties. Stratholme companions Trac Skye, Arn Coalbiter, Thalyssra Evenshade and Autumn Ruse; Scholomance companions Stellanora Spellweaver, Mithia Fury, Azradan Telguard and Dia Alhambra. Aelindra helped Aloroman Hillmont locate guild recruitment channels; joining not verified. Kokori Duskthorn assisted with boot enchant discussion and trade; exact application unverified. Aelindra fell at 14:44:12 and 15:19:19; Felthara at 14:49:24 and 14:56:08, revived and fought through the end. Goldshire ending inferred; approved illustration is a reconstruction based on older character screenshots.",
+    "December 28 — Sylthara accompanied morning hunt and Stormwind; Felthara accompanied Blackrock Depths party (Basilia Pantafica, Nativefool Bearchicken, Kareeda Akiyama, Baskier Starsong). Baskier clapped for and patted Felthara at 13:11. Companions recovered Windsor's lost information from Angerforge and Argelmach. Windsor recovered his gear, freed Tobias and escaped, returned to Stormwind, revealed Lady Katrana Prestor as Onyxia and died at 14:36:27; Onyxia escaped. Bolvar gave Aelindra the Fragment of the Dragon's Eye, delivered to Haleh via hills behind Mazthoril. Aelindra's reflections and atmosphere are literary; artwork 'Victory in the Manufactory' is a hyper-realistic recreation from the actual 13:37:24 screenshot and Felthara's green/red-striped reference."
   ],
-  "next_story_handoff": "Begin from likely Goldshire after Aelindra's hearthstone and bedtime lore; verify next session's first recorded position. Felthara recovered; Beaststalker's Boots and Pants acquired, Tier 0.5 progress unverified. Swift Umber Greatstrider not purchased at 180g. Plagued Hatchlings and Jail Break! remain outstanding.",
+  "next_story_handoff": "Begin from verified December 28 journal ending at Lion's Pride Inn, Goldshire; check the next session's first position and do not assume no intervening play. Onyxia attunement nearly complete: Drakefire Amulet pending Blood of the Black Dragon Champion from General Drakkisath in UBRS. Aelindra intends to run LBRS first for a quest and Beaststalker's shoulders, then UBRS. An Earnest Proposition and Plagued Hatchlings remain pending. Sylthara and Felthara remain her outdoor and dungeon companions respectively; no Tier 0.5 upgrade completion established.",
   "updated_through": {
-    "story_date": "2026-12-27",
-    "quest_records": "Aurius' Reckoning and Barov Family Fortune completed; additional repeat scourgestone turn-ins."
+    "story_date": "2026-12-28",
+    "quest_records": "Jail Break!, Stormwind Rendezvous, The Great Masquerade, and The Dragon's Eye completed. Drakefire Amulet and An Earnest Proposition accepted, not turned in."
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 27 story complete.",
+  "status": "December 28 story complete.",
   "next_session_review": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "timezone": "America/New_York",
-    "status": "awaiting new session evidence",
-    "prior_published_through": "2026-12-27"
+    "status": "awaiting reconciliation of subsequent session evidence",
+    "prior_published_through": "2026-12-28"
   }
 }

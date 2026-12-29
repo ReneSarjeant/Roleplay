@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beast Mastery Hunting &amp; Dungeon Build — Aelindra &amp; Felthara</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; min-height: 100%; }
+  body {
+    background: #0c1a28 url('./aelindra-bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    color: #e8f4f8;
+    line-height: 1.65;
+  }
+  .overlay {
+    background: rgba(8, 20, 32, 0.72);
+    min-height: 100vh;
+    padding: 2rem 1rem;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: rgba(12, 28, 42, 0.86);
+    border: 1px solid rgba(120, 190, 220, 0.35);
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.55);
+  }
+  h1 {
+    font-family: 'Palatino', 'Georgia', serif;
+    font-size: 2.4rem;
+    text-align: center;
+    color: #b8e8f8;
+    margin: 0 0 0.3rem 0;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+    letter-spacing: 0.5px;
+  }
+  .subtitle {
+    text-align: center;
+    font-style: italic;
+    color: #a0d0e0;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+  }
+  h2 {
+    color: #7ec8e0;
+    border-bottom: 1px solid rgba(126, 200, 224, 0.4);
+    padding-bottom: 0.4rem;
+    margin-top: 2.2rem;
+    font-size: 1.6rem;
+  }
+  p { margin: 0.9rem 0; }
+  ul, ol { margin: 0.5rem 0 1rem 1.5rem; }
+  li { margin: 0.4rem 0; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    background: rgba(0,0,0,0.25);
+  }
+  th, td {
+    padding: 0.55rem 0.8rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(120, 190, 220, 0.25);
+  }
+  th { color: #7ec8e0; font-weight: normal; }
+  .note {
+    background: rgba(0,0,0,0.25);
+    border-left: 4px solid #7ec8e0;
+    padding: 0.8rem 1rem;
+    margin: 1rem 0;
+  }
+  .footer {
+    text-align: center;
+    margin-top: 3rem;
+    font-size: 0.9rem;
+    color: #90b8c8;
+    font-style: italic;
+  }
+  a { color: #7ec8e0; }
+  strong { color: #b8e8f8; }
+  @media (max-width: 600px) {
+    .container { padding: 1.5rem 1rem; }
+    h1 { font-size: 1.9rem; }
+  }
+  .build-summary { display:flex; flex-wrap:wrap; gap:.75rem; }
+  .build-summary div { flex:1 1 130px; padding:1rem; background:rgba(0,0,0,.25); border:1px solid rgba(120,190,220,.3); border-radius:6px; text-align:center; }
+  .build-summary strong { display:block; font-size:1.7rem; }
+  pre { white-space:pre-wrap; overflow-wrap:anywhere; background:rgba(0,0,0,.3); padding:1rem; border-radius:6px; }
+  .table-wrap { overflow-x:auto; }
+</style>
+</head>
+<body>
+<div class="overlay"><main class="container">
+<nav aria-label="Character guides"><a href="./index.html">← Return to Aelindra Sarjeant</a> · <a href="./hunter-leveling.html">Beast Mastery leveling guide</a> · <a href="./hunter-raid.html">Beast Mastery raid build</a></nav>
+<h1>Beast Mastery Hunting &amp; Dungeon Build</h1>
+<div class="subtitle">Aelindra &amp; Felthara · Level 60 · WoW Forever · December 29, Year 25</div>
+<p>The everyday level-60 Beast Mastery build for hunting, farming, reputation work and five-player dungeons. It preserves every pet talent from Aelindra’s current 31/20/0 specialization and exchanges just one talent point in Marksmanship for greater ranged damage.</p>
+<div class="build-summary"><div>Beast Mastery<strong>31</strong></div><div>Marksmanship<strong>20</strong></div><div>Survival<strong>0</strong></div></div>
+<p class="note"><strong>Proposed everyday specialization.</strong> The baseline talents were verified against Aelindra’s December 29 armory snapshot. The only change is Efficiency 4/5 → 3/5 and Trueshot Aura 0/1 → 1/1. The separate <a href="./hunter-raid.html">raid build</a> changes two Beast Mastery points as well.</p>
+<h2>Talent allocation</h2>
+<h3>Beast Mastery — 31 points</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">Talent</th><th scope="col">Rank</th><th scope="col">Purpose</th></tr></thead><tbody>
+<tr><td>Deadly Aspects</td><td>1/5</td><td>2% chance for Auto Shot to grant 30% ranged attack speed for 12 seconds.</td></tr>
+<tr><td>Endurance Training</td><td>5/5</td><td>+15% pet health and armor; prioritizes Felthara’s durability.</td></tr>
+<tr><td>Focused Fire</td><td>2/2</td><td>+2% damage for Aelindra and Felthara while the pet is active.</td></tr>
+<tr><td>Improved Revive Pet</td><td>2/2</td><td>Revive Pet casts in 4 seconds, costs 40% less mana, and restores an additional 30% health.</td></tr>
+<tr><td>Bestial Swiftness</td><td>1/1</td><td>+30% pet movement speed.</td></tr>
+<tr><td>Unleashed Fury</td><td>5/5</td><td>+15% damage from pets and summoned hawks.</td></tr>
+<tr><td>Ferocity</td><td>5/5</td><td>+10% critical strike chance for pets and hawks.</td></tr>
+<tr><td>Summon Hawk</td><td>1/1</td><td>Summons an attacking hawk; shares a cooldown with Arcane Shot.</td></tr>
+<tr><td>Intimidation</td><td>1/1</td><td>Pet stun and threat ability.</td></tr>
+<tr><td>Bestial Discipline</td><td>2/2</td><td>+20% pet focus regeneration; 50% mana regeneration continues while casting.</td></tr>
+<tr><td>Frenzy</td><td>5/5</td><td>Each pet critical strike grants a 30% attack-speed increase for 8 seconds.</td></tr>
+<tr><td>Bestial Wrath</td><td>1/1</td><td>+50% pet damage for 18 seconds; 2-minute cooldown.</td></tr>
+</tbody></table></div>
+<h3>Marksmanship — 20 points</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">Talent</th><th scope="col">Rank</th><th scope="col">Purpose</th></tr></thead><tbody>
+<tr><td>Lethal Attacks</td><td>5/5</td><td>+5% critical strike chance.</td></tr>
+<tr><td>Efficiency</td><td>3/5</td><td>Reduces mana costs of shots, stings and melee abilities by 9%.</td></tr>
+<tr><td>Careful Aim</td><td>5/5</td><td>Intellect contributes 100% of its value as attack power.</td></tr>
+<tr><td>Rapid Killing</td><td>2/2</td><td>Shorter Rapid Fire cooldown; qualifying kills empower the next Shot.</td></tr>
+<tr><td>Trueshot Aura</td><td>1/1</td><td>At maximum trained rank, grants +90 ranged attack power to nearby raid members.</td></tr>
+<tr><td>Mortal Shots</td><td>4/5</td><td>+24% ranged critical-strike damage bonus.</td></tr>
+</tbody></table></div>
+<p><strong>Total:</strong> 51/51 points.</p>
+
+<h2>One change from the current build</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Talent</th><th scope="col">Current</th><th scope="col">Proposed</th></tr></thead><tbody>
+<tr><td>Efficiency</td><td>4/5</td><td>3/5</td></tr>
+<tr><td>Trueshot Aura</td><td>0/1</td><td>1/1</td></tr>
+</tbody></table></div>
+<ul><li><strong>Gain:</strong> +90 ranged attack power with maximum-rank Trueshot Aura when no equivalent aura is already active.</li><li><strong>Trade-off:</strong> Mana cost reduction for shots, stings and melee abilities decreases from 12% to 9%.</li><li><strong>Unchanged:</strong> Felthara retains the full +15% health and armor from Endurance Training, 2/2 Improved Revive Pet, 5/5 Frenzy, and all current pet damage talents.</li></ul>
+<h2>Hunting and dungeon fieldcraft</h2>
+<ul><li>Maintain Aspect of the Hawk and Trueshot Aura. Verify the maximum trained aura rank.</li><li>Preserve Felthara's focus for Bite by controlling Claw manually when appropriate.</li><li>Use pet positioning and stance controls to prevent unintended dungeon pulls.</li><li>Before switching to the dedicated raid build, use its separate guide as the reference for the 3/5 Deadly Aspects and 3/5 Endurance Training adjustment.</li></ul>
+<h2>References and revision notes</h2>
+<ul>
+<li><a href="https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/talent-builds-pve-dps">Wowhead — Forever Beast Mastery raid talents</a></li>
+<li><a href="https://www.method.gg/wow-forever/class-guides/beast-mastery-hunter/talents">Method — Forever Beast Mastery talents</a></li>
+<li><a href="https://www.warcrafttavern.com/forever/guides/beast-mastery-hunter/">Warcraft Tavern — Forever Beast Mastery guide</a></li>
+<li><a href="https://www.icy-veins.com/wow-forever/beast-mastery-hunter-ranged-dps-pve-spec-builds-talents">Icy Veins — Forever Beast Mastery builds</a></li>
+<li><a href="https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-1-2026">Blizzard — Forever December hotfixes</a></li>
+</ul>
+
+<p class="note">Prepared December 29, 2026. The 51-point allocation is a reference for a planned talent change, not confirmation that Aelindra has already respecced. Recheck talent tooltips after patches.</p>
+<footer class="footer">Aelindra Sarjeant · <a href="./index.html">Character sheet</a> · <a href="./hunter-raid.html">Beast Mastery raid build</a><div class="ai-attribution" style="margin-top:1.5rem;padding-top:1rem;border-top:1px solid currentColor;opacity:.85;font-size:.85rem;line-height:1.5"><strong>AI Research and Editorial Assistance</strong><p style="margin:.55rem 0 0;text-align:left">This guide was prepared with research and editorial assistance from ChatGPT (OpenAI).</p></div></footer>
+</main></div>
+<script src="../../reader-mode.js" defer></script>
+</body>
+</html>

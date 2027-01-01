@@ -3,34 +3,33 @@
   "character": "Roric Stonehearth",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-31",
-    "title": "Chapter VIII — Beneath the Watch of Kings",
-    "path": "RP/Roric/journal/2026-12-31/index.html"
+    "date": "2027-01-01",
+    "title": "Chapter IX — Beneath the Mountain of Kings",
+    "path": "RP/Roric/journal/2027-01-01/index.html"
   },
   "last_reconciled_session": {
-    "story_date": "2026-12-31",
+    "story_date": "2027-01-01",
     "live_dates": [
-      "2026-12-31"
+      "2027-01-01"
     ],
     "sources": [
-      "ForeverJournal handwritten note and character/account records",
-      "Road to Sixty character and account records",
-      "WoWChatLog.txt and BetterForeverChat",
-      "Spoken quest and place references",
-      "Stonesplinter Valley death screenshot, character-selection reference, and social diary"
+      "ForeverJournal character notes",
+      "BetterForeverChat",
+      "Road to Sixty",
+      "Hall of Thanes combat log and High Seat screenshot"
     ],
-    "scope": "15:32:53–17:07:44 ET. Departed Thelsamar for Stonesplinter Valley; defeated by Stonesplinter Scout, recovered and completed In Defense of the King's Lands (first stage) and The Trogg Threat. Accepted next stage from Gravelgaw. Recovered four Miners' Gear and completed Filthy Paws at Algaz Station. Flew to Ironforge, acquired Mo'grosh Can Opener and trained, flew to Stormwind, turned in Rumi of Gnomeregan: The Collected Works, returned to Ironforge by Deeprun Tram. Handwritten note confirms Stonefire Tavern. Combat logs on the date ended by 12:22:40 ET, before Roric's session."
+    "scope": "Roric through his return to Loch Modan after a second trip to Ironforge for training."
   },
   "last_known_position": {
-    "zone": "Ironforge",
-    "location": "Stonefire Tavern",
-    "time_local": "2026-12-31 17:07:44 ET",
-    "confidence": "Handwritten note at 17:05:10 confirms staying at Stonefire Tavern. Road to Sixty final position matches the note."
+    "zone": "Loch Modan",
+    "location": "Thelsamar, Stoutlager Inn",
+    "time_local": "2027-01-01 13:24 ET",
+    "confidence": "Journal names the inn. Travel records confirm return to Loch Modan."
   },
   "last_interaction": {
-    "name": "Garion Wendell accepted Rumi of Gnomeregan: The Collected Works; Chelmael Remar offered a blessing in Silver Stream Mine, Roric thanked them. Final handwritten note at Stonefire Tavern.",
-    "time_local": "2026-12-31 16:57:01 ET",
-    "confidence": "Quest turn-in and chat-supported blessing confirmed; final lodging directly recorded by player."
+    "name": "Roric told of the Dark Iron plot after returning to Thelsamar.",
+    "time_local": "2027-01-01 13:23 ET",
+    "confidence": "Local speech recorded. No particular listener identified."
   },
   "confirmed_completed_quests": [
     "Dwarven Outfitters",
@@ -84,7 +83,14 @@
     "In Defense of the King's Lands (first stage; Cobbleflint)",
     "The Trogg Threat",
     "Filthy Paws",
-    "Rumi of Gnomeregan: The Collected Works"
+    "Rumi of Gnomeregan: The Collected Works",
+    "The Public Servant",
+    "The Quarry’s Smith",
+    "An Ancient Grudge",
+    "Important Heirlooms",
+    "The Restless Dead",
+    "Old Ironforge Incursion",
+    "The Treaty of Understanding"
   ],
   "confirmed_accepted_not_completed": [
     "Senir’s report to Ironforge",
@@ -94,7 +100,8 @@
     "Shimmerweed",
     "Rejold’s hunting request",
     "Ironband's Excavation",
-    "In Defense of the King's Lands (next stage; Gravelgaw, 10 Stonesplinter Skullthumpers and 10 Stonesplinter Seers)"
+    "In Defense of the King's Lands (next stage; Gravelgaw, 10 Stonesplinter Skullthumpers and 10 Stonesplinter Seers)",
+    "Stolen Blasting Powder"
   ],
   "quest_status_needs_recheck": [
     "Return to Bellowfiz",
@@ -111,7 +118,8 @@
     "December 26: Discovered North Gate Outpost and completed Explore Dun Morogh achievement. Found Mori Hildelve and recovered his journal and Siege Brigade Vest; defeated Mangeclaw and received Craftsman's Dagger. Reached level 13 at 16:49:17 ET after slaying Scarred Crag Boar. Mining 69, Two-Handed Maces 60. Passed into Loch Modan, discovered Algaz Station and Silver Stream Mine. Completed Stout to Kadrell and Stormpike's Order. Set Stoutlager Inn as hearthstone home.",
     "December 27: remained level 13. Completed Honor Students, Ride to Ironforge, Gryth Thurden, and Return to Brock (delivered honorary picks at 16:43:22 ET). Accepted Thelsamar Blood Sausages, Snowbound (ceramic jar received), and Ironband's Excavation. First Aid 30, Fishing 112, Mining 72, Defense 64 per chat. Recovered Rodentia Flint Axe, Hunting Bow, Tigerseye and Pyrite. Discovered The Loch and Grizzlepaw Ridge. Handwritten note at 17:06:17 ET: stopped at the fisherman's hut to fish in the Loch.",
     "December 28: completed Thelsamar Blood Sausages at 16:08:07 ET; died to Tunnel Rat Forager at 16:16:35; discovered Stonewrought Dam at 16:19:49; reached level 14 at 16:21:03; completed Rat Catching at 16:31:43 and received Cavalier's Boots; First Aid 40. Gathered snow at South Gate Pass at 16:42:10; accepted In Defense of the King's Lands and The Trogg Threat at 16:43:38 and 16:44:41; delivered Snowbound at 16:53:47. Handwritten note at 16:54:33: 'Went fishing here at Norric Lockthane’s dock.' Fishing increased 112 to 118. Hearthstoned to Thelsamar at 17:00:46.",
-    "December 31: remained level 14. Discovered Stonesplinter Valley, defeated by Stonesplinter Scout at 15:40:11 ET; completed first-stage In Defense of the King's Lands, The Trogg Threat, Filthy Paws, and Rumi of Gnomeregan: The Collected Works. Received Cheese Knife, Ironheart Chain; acquired and equipped Mo'grosh Can Opener. Trained Axes and Two-Handed Axes; Blessing of Wisdom Rank 1, Holy Light Rank 3, Minor Healing Potion and Heavy Linen Bandage. Ended at Stonefire Tavern, Ironforge."
+    "December 31: remained level 14. Discovered Stonesplinter Valley, defeated by Stonesplinter Scout at 15:40:11 ET; completed first-stage In Defense of the King's Lands, The Trogg Threat, Filthy Paws, and Rumi of Gnomeregan: The Collected Works. Received Cheese Knife, Ironheart Chain; acquired and equipped Mo'grosh Can Opener. Trained Axes and Two-Handed Axes; Blessing of Wisdom Rank 1, Holy Light Rank 3, Minor Healing Potion and Heavy Linen Bandage. Ended at Stonefire Tavern, Ironforge.",
+    "January 1, Year 26 — Level 15 at Gol’Bolar and 16 at the High Seat. Learned Rough Copper Chain Boots. Won Treads of the Protector Golem with a roll of 97."
   ],
   "character_continuity": [
     "Former Ironforge Airfield mechanic. His nephew Brenn’s death on a caravan run led him to the Silver Hand. Brenn’s knife remains on the workshop shelf.",
@@ -124,7 +132,7 @@
     "December 28 — Campfire company with Nubadak Thebarbarian, Zachariah Stonefist, Margot Ruby (gifted bear meat), and Shivette Sneakypants. Roric enjoyed the companionship and played with Grimjaw; his mechanic's appreciation of collective effort, clan craftsmanship and the indignities of sausage-making, kobold ears and trogg dentistry are literary reflections. The approved level-up illustration is screenshot-inspired, with royal-blue guild tabard with gold laurel wreath and pale green scale armor as confirmed by the supplied character selection reference.",
     "December 31 — Grimjaw accompanied Roric; the crocolisk's burp and Roric's recovery emote, “Lucky shot. It won't get another,” recorded. Roric's reflections on the Valley of Kings, War of the Three Hammers, protection of travelers, Gnomeregan, and Deeprun Tram machinery are literary interpretations. Roric received a blessing from Chelmael Remar and thanked them. Chapter illustration is a hyper-realistic portrayal based on the supplied December 31 character model: green scale mail, blue and gold laurel tabard, white beard, axe and baby crocolisk under ancient dwarven king statues; not a gameplay screenshot."
   ],
-  "next_story_handoff": "Begin January 1, Year 26, level 14, Stonefire Tavern, Ironforge. Player's handwritten note: plans to reach level 15 and enter the Hall of Thanes. Do not treat either as already accomplished. Follow-up In Defense of the King's Lands assigned by Gravelgaw; Ironband's Excavation objectives apparently ready; Old Ironforge Incursion still outstanding. Grimjaw remains his companion.",
-  "updated_through": "2026-12-31",
+  "next_story_handoff": "Resume at level 16 in Thelsamar after returning from Ironforge. Roric delivered the treaty to King Magni. Remember the missing Dark Iron signature and his wish to go fishing.",
+  "updated_through": "2027-01-01",
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory."
 }

@@ -3,37 +3,31 @@
   "character": "Aelindra Sarjeant",
   "purpose": "Private editorial bookmark (unlinked from site navigation). Read before writing a subsequent gameplay story; update ONLY after journal/log review and story publication. This dotfile is still visible in a public GitHub repository.",
   "last_published_story": {
-    "date": "2026-12-31",
-    "title": "A Toast Above the Clouds",
-    "path": "RP/Aelindra/journal/2026-12-31/index.html"
+    "date": "2027-01-01",
+    "title": "A Kindred Spirit Across the Fire",
+    "path": "RP/Aelindra/journal/2027-01-01/index.html"
   },
   "last_reconciled_session": {
-    "story_date": "2026-12-31",
+    "story_date": "2027-01-01",
     "live_dates": [
-      "2026-12-31"
+      "2027-01-01"
     ],
     "sources": [
-      "ForeverJournal account and Aelindra character records (handwritten closing entry confirmed)",
-      "Road to Sixty",
-      "WoWChatLog and BetterForeverChat",
-      "Both December 31 Scholomance combat logs",
-      "Social Diary",
-      "Spoken location lore",
-      "Verified morning hunting, Viewing Room death, second Gandling victory, and afternoon harbor screenshots"
+      "Character journal",
+      "BetterForeverChat",
+      "Combat log"
     ],
-    "scope": "Road to Sixty records Aelindra's sessions 03:09:34–15:29:51 ET. Winterspring then northern Azshara hunt with Sylthara; returned to the Western Plaguelands to hunt diseased bears and spiders. First Scholomance combat log 08:29:16–09:44:37, second 10:39:54–12:22:40; both defeated Gandling. Revered with Argent Dawn at 11:18:21. Light's Hope Chapel quest and scourgestone turn-ins, then New Year's Eve roleplay at The Drunken Dwarf in the Wetlands ~13:19–14:02. Stormwind festive mugs, transit via Darkshore, Wetlands, Dustwallow Marsh, Barrens, Durotar and Stranglethorn; acquired Howler's Furs and supply crates; returned via Ratchet and Menethil, replenished Ice Threaded Arrows and completed Mantles of the Dawn at Chillwind Camp. Verified handwritten closing note at Lion's Pride Inn at 15:28:08."
+    "scope": "Hyjal, two Scholomance expeditions, campfire, Darkreaver and return to Elwynn"
   },
   "last_known_position": {
     "zone": "Elwynn Forest",
-    "location": "Lion's Pride Inn, Goldshire",
-    "time_local": "2026-12-31 15:28:08 ET (handwritten closing entry); Road to Sixty logout 15:29:51 ET",
-    "confidence": "Confirmed by both account and character ForeverJournal records and Road to Sixty hearth coordinates."
+    "location": "Goldshire, Lion’s Pride Inn in the story",
+    "time_local": "2027-01-01 17:17 ET",
+    "confidence": "Hearthstone and Elwynn confirmed, precise lodging inferred."
   },
   "last_interaction": {
-    "name": "Naya Sparkmender, Haralachan Crowley, Lager Lifesaver, Jhaerith Duskwood and Whiskael Amberweave",
-    "interaction": "New Year's Eve celebration at The Drunken Dwarf; Naya proposed the tavern as the guild clubhouse and wished for a year of dragon-slaying. Aelindra exchanged good wishes and departed for Goldshire. Later brief encounters in transit were not narratively consequential.",
-    "time_local": "2026-12-31 13:19–14:02 ET",
-    "confidence": "Recorded WoWChatLog, BetterForeverChat and Social Diary. Subsequent quest activity confirmed at 15:23; no later significant named interaction established."
+    "name": "Farewell to Ekalf Wonsa and company after Herring confirmed the deed.",
+    "time_local": "2027-01-01 17:02 ET"
   },
   "confirmed_completed_quests": [
     "Coming of Age",
@@ -729,7 +723,8 @@
     "December 28 — An Earnest Proposition accepted 07:50:45 ET. Four confirmed Blackrock Depths victories: Ring of Law (12:59:01), General Angerforge (13:28:55), Golem Lord Argelmach (13:37:22), and Lord Roccor (13:56:50). Jail Break! accepted (13:40:39), escort escaped (14:04:22), turned in (14:11:51). Stormwind Rendezvous completed 14:27:29, The Great Masquerade completed 14:37:07, The Dragon's Eye completed 15:16:10. Drakefire Amulet accepted 15:17:02, outstanding. Level 60.",
     "December 29 — Dawn Armor (item 252483) from Bram Copperkeep received 06:13:49 ET in Southshore; equipped 06:14:10. Stormwind retraining and abilities recorded 12:44–12:55, including Sniper Shot, Trueshot Aura, Summon Hawk, Bestial Wrath, Intimidation, Careful Aim and Focused Fire (not necessarily all newly learned; exact final build unverified). Theramore Expeditionary Force Neutral at 12:59:04. Eleven boss victories in each of two Scholomance runs: Kirtonos, Jandice Barov, Rattlegore, Ras Frostwhisper (combat log spelling Frostwhisperer), Lady Illucia Barov, Lord Alexei Barov, The Ravenian, Lorekeeper Polkelt, Doctor Theolen Krastinov, Instructor Malicia and Darkmaster Gandling (15:01:32.672 and 16:46:47.996). Healthy Dragon Scale accepted at 15:13:12; completion unverified. Corruptor's Scourgestone won at 16:47:05; no Beaststalker's Cap documented.",
     "December 30 — repeat Invader's Scourgestones and Corruptor's Scourgestones completed at 04:07:10 and 04:07:21 ET; additional Argent Dawn Valor Tokens recorded later. Two six-encounter Stratholme Undead victories (Baroness Anastari, Nerub'enkan, Maleki the Pallid, Magistrate Barthilas, Ramstein the Gorger and Baron Rivendare); final victories at 13:30:33 and 14:37:13 ET. Aelindra fell once at 13:09:38 to a Shrieking Banshee; Felthara did not die in the combat log. Second run deathless, as verified by screenshot. Engineering 300, Hunter level 60. Delicate Arcanite Converter crafted for Brunhilda at 16:19:51. No new rare engineering schematic or targeted armor acquisition confirmed.",
-    "December 31 — Revered with Argent Dawn at 11:18:21 ET during the second Jandice Barov victory; Healthy Dragon Scale and repeat Minion's, Invader's and three Corruptor's Scourgestone quests completed at Light's Hope Chapel. Mantles of the Dawn completed at 15:23:05 ET. First Scholomance clear: 11 boss victories, Gandling at 09:43:28; second: 13 boss victories including Marduk Blackpool and Vectus, Gandling at 12:20:21. Two deaths of Aelindra (08:40:29 Risen Protector; 11:45:23 Scholomance Student) and three Felthara deaths (08:39:59, 08:59:19, 11:44:47); both recovered. Howler's Furs received at 14:44:15, three Damaged Undermine Supply Crates acquired, Ice Threaded Arrows replenished. Hunter and both cats remain level 60. No Beaststalker's Cap acquisition documented."
+    "December 31 — Revered with Argent Dawn at 11:18:21 ET during the second Jandice Barov victory; Healthy Dragon Scale and repeat Minion's, Invader's and three Corruptor's Scourgestone quests completed at Light's Hope Chapel. Mantles of the Dawn completed at 15:23:05 ET. First Scholomance clear: 11 boss victories, Gandling at 09:43:28; second: 13 boss victories including Marduk Blackpool and Vectus, Gandling at 12:20:21. Two deaths of Aelindra (08:40:29 Risen Protector; 11:45:23 Scholomance Student) and three Felthara deaths (08:39:59, 08:59:19, 11:44:47); both recovered. Howler's Furs received at 14:44:15, three Damaged Undermine Supply Crates acquired, Ice Threaded Arrows replenished. Hunter and both cats remain level 60. No Beaststalker's Cap acquisition documented.",
+    "January 1, Year 26 — Learned Dimensional Transporter – Mt. Hyjal. Repeated Healthy Dragon Scale and scourgestone turn-ins. Ekalf revived Aelindra after Corruption in the Great Ossuary. Teagrim received Darkreaver’s head."
   ],
   "character_continuity": [
     "High Order hunter, true name Aelindra Ser'jaen'thal. Blue Gale and Zephyr tattoos and her mother's pearls.",
@@ -799,19 +794,20 @@
     "December 28 — Sylthara accompanied morning hunt and Stormwind; Felthara accompanied Blackrock Depths party (Basilia Pantafica, Nativefool Bearchicken, Kareeda Akiyama, Baskier Starsong). Baskier clapped for and patted Felthara at 13:11. Companions recovered Windsor's lost information from Angerforge and Argelmach. Windsor recovered his gear, freed Tobias and escaped, returned to Stormwind, revealed Lady Katrana Prestor as Onyxia and died at 14:36:27; Onyxia escaped. Bolvar gave Aelindra the Fragment of the Dragon's Eye, delivered to Haleh via hills behind Mazthoril. Aelindra's reflections and atmosphere are literary; artwork 'Victory in the Manufactory' is a hyper-realistic recreation from the actual 13:37:24 screenshot and Felthara's green/red-striped reference.",
     "December 29 — Sylthara and little Sammie accompanied the morning adventure. Everlook transporter malfunction killed Aelindra at 03:17:05. She shared the Weeping Cave with Nahlira Summermoon, telling her ‘You can do what you need, it appears to me to be plenty to go around’; Nahlira later noted she was still there, and Aelindra replied ‘Came back’ at 06:48:45. Bram Copperkeep sent Dawn Armor; Aelindra shared ‘Looks pretty’ at 06:15:08. Helcular's Remains killed her at 06:16:50 in Southshore, at 2% boss health in death screenshot, no victory established. She knelt and asked Sylthara's forgiveness at 06:17:55. Switched to Felthara at 12:24. First Scholomance party: Brunhilda Ironthighs, Naya Sparkmender, Rawbo Lock and Thalendir Duskfang (a player, distinct from the corrupted kitten). Aelindra fell to a Risen Guard at 13:43:17; Felthara fell at 13:55:04 after Shadow Bolt from a Scholomance Necrolyte, revived at 13:56:37. Second party: Brunhilda, Naya, Haralachan Crowley and Greta Grandbolts; no deaths of Aelindra or Felthara. Aelindra's hoped-for helm was not documented. Artwork ‘Victory Beneath Caer Darrow’ is an artistic hyper-realistic reconstruction from the 16:46:50 second Gandling screenshot and character references. Hearth to Goldshire inferred; closing emote ‘Back tomorrow. Tell them to wait.’",
     "December 30 — morning Western Plaguelands hunts with Sylthara, whom Aelindra praised at 04:47 and 05:59. Frostwhisper Gorge snowstorm at 07:21–07:35, screenshot confirms Sylthara alongside Aelindra. First Stratholme party: Nattsu Frostmoon, Hurion Thaurdagnir, Pod Madhuvan and Nonprophet Stromrage; Aelindra died once and recovered. Second: Thorc Brickbeard, Dainn Stormbeard, Demi Featherwind and Magistrix Thalyssra; Felthara survived both runs. Aelindra congratulated the party. Later searched Winterspring and Mount Hyjal for a rare vendor/schematics (author confirmed), reunited with Brunhilda Ironthighs at Stormwind’s anvil, crafted the Delicate Arcanite Converter, and learned its use in Brunhilda's Tier 0.5 quest chain. They exchanged thanks and farewells. Artwork ‘The Snows of Frostwhisper Gorge’ is the approved artistic hyper-realistic reconstruction of the 07:35:17 screenshot, with interpretation of clothing and landscape.",
-    "December 31 — Sylthara accompanied the outdoor hunts; Felthara accompanied both Scholomance expeditions. First party: Brunhilda Ironthighs, Malakar Earthshaper, Essie Valios, Oldman Beans. First wipe involved a reported lower-floor pull; exact cause uncertain. Second party: Brunhilda, Du Track, Aryiea Christophe and Darsheeva Doomwhisper; Lark Waywright replaced Aryiea after the Viewing Room wipe and brought Dawn's Gambit. Aelindra accepted Naya Sparkmender's New Year's Eve invitation to Agriel Firebrew's Drunken Dwarf tavern, a former dwarven lookout in the Wetlands. Shared drinks and jokes with Naya, Lager Lifesaver, Haralachan Crowley, Jhaerith Duskwood and Whiskael Amberweave. Naya briefly fell from the overlook and returned; credited feathers. Aelindra described Goldshire as home and Naya proposed a guild clubhouse. Celebration occurred in the early afternoon, not a confirmed midnight gathering. The handwritten closing entry places her at Lion's Pride Inn. Approved artwork ‘The Final Lesson of Year 25’ is an artistic hyper-realistic reconstruction based on the 12:20:23 screenshot; the approved artwork was uploaded and linked in the journal."
+    "December 31 — Sylthara accompanied the outdoor hunts; Felthara accompanied both Scholomance expeditions. First party: Brunhilda Ironthighs, Malakar Earthshaper, Essie Valios, Oldman Beans. First wipe involved a reported lower-floor pull; exact cause uncertain. Second party: Brunhilda, Du Track, Aryiea Christophe and Darsheeva Doomwhisper; Lark Waywright replaced Aryiea after the Viewing Room wipe and brought Dawn's Gambit. Aelindra accepted Naya Sparkmender's New Year's Eve invitation to Agriel Firebrew's Drunken Dwarf tavern, a former dwarven lookout in the Wetlands. Shared drinks and jokes with Naya, Lager Lifesaver, Haralachan Crowley, Jhaerith Duskwood and Whiskael Amberweave. Naya briefly fell from the overlook and returned; credited feathers. Aelindra described Goldshire as home and Naya proposed a guild clubhouse. Celebration occurred in the early afternoon, not a confirmed midnight gathering. The handwritten closing entry places her at Lion's Pride Inn. Approved artwork ‘The Final Lesson of Year 25’ is an artistic hyper-realistic reconstruction based on the 12:20:23 screenshot; the approved artwork was uploaded and linked in the journal.",
+    "Ekam Xytier, Horde Skyborne, flirted by the fire outside Scholomance. Aelindra declined and defended the High Order. The Skyborne helped in Hyjal was not identified as Ekam."
   ],
-  "next_story_handoff": "Start from the confirmed Lion's Pride Inn closing position at 15:28:08 ET and logout at 15:29:51 on December 31, Year 25. Sylthara remains the outdoor companion; Felthara the dungeon companion. Revered with Argent Dawn. Healthy Dragon Scale and Mantles of the Dawn are complete. Beaststalker's Cap, An Earnest Proposition, Drakefire Amulet and Plagued Hatchlings remain pending or unverified. Naya's Drunken Dwarf clubhouse proposal is a roleplay suggestion, not a verified official guild decision. Confirm any new Year 26 gameplay independently.",
+  "next_story_handoff": "Resume in Elwynn after the January 1 hearth. Ekam and Ekalf are different people. The fireside argument remains unresolved.",
   "updated_through": {
-    "story_date": "2026-12-31",
+    "story_date": "2027-01-01",
     "quest_records": "Healthy Dragon Scale and Mantles of the Dawn confirmed complete; repeat Minion's, Invader's and Corruptor's Scourgestones completed. Other outstanding quests require recheck."
   },
   "update_rule": "After a story is approved and committed, record its date/path, last VERIFIED interaction/location, completed and outstanding quests, relationships, moral or personality changes, and any uncertainty. Do not mark an unverified event completed. Read existing character sheet for static backstory.",
-  "status": "December 31 story complete; approved artwork uploaded and linked.",
+  "status": "January 1, Year 26 story and campfire illustration linked.",
   "next_session_review": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "timezone": "America/New_York",
     "status": "awaiting reconciliation of subsequent session evidence",
-    "prior_published_through": "2026-12-31"
+    "prior_published_through": "2027-01-01"
   }
 }
